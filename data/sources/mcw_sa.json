@@ -1,0 +1,2267 @@
+[
+  {
+    "hijri_year": 1430,
+    "hijri_month_num": 10,
+    "hijri_month_name": "Shawwal",
+    "conjunction_utc": "Septmeber 18, 2009 (Friday) at 18:44 UT",
+    "decision_evening": "2009-09-19",
+    "sighted_on_29th": true,
+    "first_of_month_gregorian": "2009-09-20",
+    "observer_cities": [
+      "Cape Town",
+      "Durban"
+    ],
+    "url": "https://www.moonsighting.com/1430shw.html",
+    "raw_note": "South Africa: Seen: Rashid Motala (MCW member) from Durban reported: The Hilaal was sighted this evening from many locations in S. Africa. I observed it in Durban at about 18:15. Eid Mubaruk to all. Seen: Dr. Abdurrazak "
+  },
+  {
+    "hijri_year": 1430,
+    "hijri_month_num": 11,
+    "hijri_month_name": "Dhul Qadah",
+    "conjunction_utc": "October 18, 2009 (Sunday) at 5:33 UT",
+    "decision_evening": "2009-10-18",
+    "sighted_on_29th": false,
+    "first_of_month_gregorian": "2009-10-20",
+    "observer_cities": [
+      "Cape Town",
+      "Durban"
+    ],
+    "url": "https://www.moonsighting.com/1430zqd.html",
+    "raw_note": "South Africa: Not Seen: Rashid Motala (MCW member) from Durban reported: The Hilaal for Zul-Qa'dah was not sighted this evening (Sunday, Oct 18) in S. Africa. Not Seen: Dr. Abdurrazak Ebrahim (MCW member) from Cape Town "
+  },
+  {
+    "hijri_year": 1430,
+    "hijri_month_num": 12,
+    "hijri_month_name": "Dhul Hijjah",
+    "conjunction_utc": "November 16, 2009 (Monday) at 19:14 UT",
+    "decision_evening": "2009-11-17",
+    "sighted_on_29th": true,
+    "first_of_month_gregorian": "2009-11-18",
+    "observer_cities": [
+      "Bakoven",
+      "Cape Town",
+      "Durban",
+      "Signal Hill"
+    ],
+    "url": "https://www.moonsighting.com/1430zhj.html",
+    "raw_note": "South Africa: Seen: Dr. Abdurrazak Ebrahim (MCW member) from Cape Town reported: The Dhul Hijjah Hilaal was sighted by naked eye from Signal Hill and Bakoven in Cape Town this Tuesday evening at 20:15 [17 November 2009 a"
+  },
+  {
+    "hijri_year": 1431,
+    "hijri_month_num": 2,
+    "hijri_month_name": "Safar",
+    "conjunction_utc": "15 January 2010 (Friday) at 7:11 UT",
+    "decision_evening": "2010-01-15",
+    "sighted_on_29th": false,
+    "first_of_month_gregorian": "2010-01-17",
+    "observer_cities": [
+      "Cape Town",
+      "Durban"
+    ],
+    "url": "https://www.moonsighting.com/1431sfr.html",
+    "raw_note": "South Africa: Not Seen: Rashid Motala (MCW member) from Durban reported: The Hilaal was not sighted this evening, Friday, 15 January 2010 in South Africa. Not Seen: Dr. Abdurrazak Ebrahim (MCW member) from Cape Town repo"
+  },
+  {
+    "hijri_year": 1431,
+    "hijri_month_num": 3,
+    "hijri_month_name": "Rabi al-Awwal",
+    "conjunction_utc": "14 February 2010 (Sunday) at 2:51 UT",
+    "decision_evening": "2010-02-14",
+    "sighted_on_29th": false,
+    "first_of_month_gregorian": "2010-02-16",
+    "observer_cities": [
+      "Cape Town",
+      "Durban"
+    ],
+    "url": "https://www.moonsighting.com/1431rba.html",
+    "raw_note": "South Africa: Not Seen: Rashid Motala (MCW member) from Durban reported: No sighting report on Sunday,Feb 14, from anywhere i South Africa. Not Seen: Dr. Abdurrazak Ebrahim (MCW member) from Cape Town reported: Negative "
+  },
+  {
+    "hijri_year": 1431,
+    "hijri_month_num": 4,
+    "hijri_month_name": "Rabi al-Thani",
+    "conjunction_utc": "15 March 2010 (Monday) at 21:01 UT",
+    "decision_evening": "2010-03-16",
+    "sighted_on_29th": false,
+    "first_of_month_gregorian": "2010-03-18",
+    "observer_cities": [
+      "Durban"
+    ],
+    "url": "https://www.moonsighting.com/1431rbt.html",
+    "raw_note": "South Africa: Not Seen: Rashid Motala (MCW member) from Durban reported: The crescent moon was not sighted this evening in S. Africa, the 4th straight month with no sighting on 29th day."
+  },
+  {
+    "hijri_year": 1431,
+    "hijri_month_num": 5,
+    "hijri_month_name": "Jumada al-Ula",
+    "conjunction_utc": "14 April 2010 (Wednesday) at 12:29 UT",
+    "decision_evening": "2010-04-15",
+    "sighted_on_29th": false,
+    "first_of_month_gregorian": "2010-04-17",
+    "observer_cities": [
+      "Cape Town",
+      "Durban",
+      "Johannesburg"
+    ],
+    "url": "https://www.moonsighting.com/1431jmo.html",
+    "raw_note": "South Africa: Not Seen: Rashid Motala (MCW member) from Durban reported: The Hilaal was not sighted in S. Africa this evening, the 5th straight month on non-sighting. Quite unusual. Not Seen: Dr. Abdurrazak Ebrahim (MCW "
+  },
+  {
+    "hijri_year": 1431,
+    "hijri_month_num": 6,
+    "hijri_month_name": "Jumada al-Akhirah",
+    "conjunction_utc": "14 May 2010 (Friday) at 1:04 UT",
+    "decision_evening": "2010-05-15",
+    "sighted_on_29th": true,
+    "first_of_month_gregorian": "2010-05-16",
+    "observer_cities": [
+      "Cape Town",
+      "Durban"
+    ],
+    "url": "https://www.moonsighting.com/1431jmt.html",
+    "raw_note": "South Africa: Seen: Rashid Motala (MCW member) from Durban reported: The Hilaal was sighted this evening in several locations of South Africa; an easy sighting. Seen: Dr. Abdurrazak Ebrahim (MCW member) from Cape Town re"
+  },
+  {
+    "hijri_year": 1431,
+    "hijri_month_num": 7,
+    "hijri_month_name": "Rajab",
+    "conjunction_utc": "12 June 2010 (Saturday) at 11:14 UT",
+    "decision_evening": "2010-06-13",
+    "sighted_on_29th": true,
+    "first_of_month_gregorian": "2010-06-14",
+    "observer_cities": [
+      "Cape Town",
+      "Durban",
+      "Johannesburg"
+    ],
+    "url": "https://www.moonsighting.com/1431rjb.html",
+    "raw_note": "South Africa: Seen: Rashid Motala (MCW member) from Durban reported: The Hilaal for Rajab was sighted in Johannesburg this evening, June 13 (Sunday). Durban was overcast. Seen: Dr. Abdurrazak Ebrahim (MCW member) from Ca"
+  },
+  {
+    "hijri_year": 1431,
+    "hijri_month_num": 8,
+    "hijri_month_name": "Shaban",
+    "conjunction_utc": "11 July 2010 (Sunday) at 19:40 UT",
+    "decision_evening": "2010-07-12",
+    "sighted_on_29th": true,
+    "first_of_month_gregorian": "2010-07-13",
+    "observer_cities": [
+      "Bakoven",
+      "Cape Town",
+      "Durban",
+      "Signal Hill",
+      "Three Anchor Bay"
+    ],
+    "url": "https://www.moonsighting.com/1431shb.html",
+    "raw_note": "South Africa: Seen: Dr. Abdurrazak Ebrahim (MCW member) from Cape Town reported: The Shabaan 1431 AH Hilaal was seen by naked-eye this Monday evening [12 July 2010 and the end of 29 Rajab 1431 AH]. It was sighted from my"
+  },
+  {
+    "hijri_year": 1431,
+    "hijri_month_num": 9,
+    "hijri_month_name": "Ramadan",
+    "conjunction_utc": "August 10, 2010 (Tuesday) at 3:08 UT",
+    "decision_evening": "2010-08-10",
+    "sighted_on_29th": false,
+    "first_of_month_gregorian": "2010-08-12",
+    "observer_cities": [
+      "Cape Town",
+      "Durban"
+    ],
+    "url": "https://www.moonsighting.com/1431rmd.html",
+    "raw_note": "South Africa: Not Seen: Rashid Motala (MCW member) from Durban reported: The Hilaal for Ramadhan was not sighted this evening in S. Africa. Thursday will be the 1st. Ramadhan Mubaruk to all of you. May Allah shower his u"
+  },
+  {
+    "hijri_year": 1431,
+    "hijri_month_num": 10,
+    "hijri_month_name": "Shawwal",
+    "conjunction_utc": "September 8, 2010 (Wednesday) at 10:30 UT",
+    "decision_evening": "2010-09-09",
+    "sighted_on_29th": true,
+    "first_of_month_gregorian": "2010-09-10",
+    "observer_cities": [
+      "Cape Town",
+      "Durban",
+      "Pietermaritzburg"
+    ],
+    "url": "https://www.moonsighting.com/1431shw.html",
+    "raw_note": "South Africa: Seen: Rashid Motala (MCW member) from Durban reported: On Sep 9, the Hilaal was sighted in many locations in S. Africa this evening. An easy sighting. Seen: Dr. Abdurrazak Ebrahim (MCW member) from Cape Tow"
+  },
+  {
+    "hijri_year": 1431,
+    "hijri_month_num": 11,
+    "hijri_month_name": "Dhul Qadah",
+    "conjunction_utc": "7 October 2010 (Thursday) at 18:44 UT",
+    "decision_evening": "2010-10-08",
+    "sighted_on_29th": true,
+    "first_of_month_gregorian": "2010-10-09",
+    "observer_cities": [
+      "Cape Town",
+      "Durban",
+      "Johannesburg",
+      "Signal Hill"
+    ],
+    "url": "https://www.moonsighting.com/1431zqd.html",
+    "raw_note": "South Africa: Seen: Rashid Motala (MCW member) from Durban reported: Today (Friday, 08 October 2010, the Hilaal was sighted this evening in several locations in S. Africa. Easy sightings. Seen: Dr. Abdurrazak Ebrahim (MC"
+  },
+  {
+    "hijri_year": 1431,
+    "hijri_month_num": 12,
+    "hijri_month_name": "Dhul Hijjah",
+    "conjunction_utc": "November 6, 2010 (Saturday) at 4:52 UT",
+    "decision_evening": "2010-11-06",
+    "sighted_on_29th": false,
+    "first_of_month_gregorian": "2010-11-08",
+    "observer_cities": [
+      "Cape Town",
+      "Durban"
+    ],
+    "url": "https://www.moonsighting.com/1431zhj.html",
+    "raw_note": "South Africa: Not Seen: Rashid Motala (MCW member) from Durban reported: The Hilaal was not sighted this evening in Durban, S. Africa. Monday will be the 1st. Not Seen: Dr. Abdurrazak Ebrahim (MCW member) from Cape Town "
+  },
+  {
+    "hijri_year": 1432,
+    "hijri_month_num": 2,
+    "hijri_month_name": "Safar",
+    "conjunction_utc": "January 4, 2011 (Tuesday) at 9:03 UT",
+    "decision_evening": null,
+    "sighted_on_29th": false,
+    "first_of_month_gregorian": null,
+    "observer_cities": [
+      "Cape Town",
+      "Durban"
+    ],
+    "url": "https://www.moonsighting.com/1432sfr.html",
+    "raw_note": "South Africa: Not Seen: Dr. Abdurrazak Ebrahim (MCW member) from Cape Town reported: The Safar Hilaal was not seen in Cape Town this Tuesday evening [04/01/2011 and the end of the 29th Muharrum 1432 AH]. The official fir"
+  },
+  {
+    "hijri_year": 1432,
+    "hijri_month_num": 3,
+    "hijri_month_name": "Rabi al-Awwal",
+    "conjunction_utc": "Thursday February 3 at 2:31 UT",
+    "decision_evening": "2011-02-03",
+    "sighted_on_29th": false,
+    "first_of_month_gregorian": "2011-02-05",
+    "observer_cities": [
+      "Cape Town",
+      "Durban"
+    ],
+    "url": "https://www.moonsighting.com/1432rba.html",
+    "raw_note": "South Africa: Not Seen: Dr. Abdurrazak Ebrahim (MCW member) from Cape Town reported: The Hilaal was not sighted in Cape Town this Thursday evening, the 3rd February 2011 (corresponding to the end of the 29th day of Safar"
+  },
+  {
+    "hijri_year": 1432,
+    "hijri_month_num": 4,
+    "hijri_month_name": "Rabi al-Thani",
+    "conjunction_utc": "Friday, March 4, 2011 at 20:46 UT",
+    "decision_evening": "2011-03-05",
+    "sighted_on_29th": false,
+    "first_of_month_gregorian": "2011-03-07",
+    "observer_cities": [
+      "Cape Town",
+      "Durban"
+    ],
+    "url": "https://www.moonsighting.com/1432rbt.html",
+    "raw_note": "South Africa: Not Seen: Dr. Abdurrazak Ebrahim (MCW member) from Cape Town reported: The Hilaal was not sighted in Cape Town. The official first day of Rabi-ul Thani will correspond to Monday, 7 March 2011. Not Seen: Ras"
+  },
+  {
+    "hijri_year": 1432,
+    "hijri_month_num": 5,
+    "hijri_month_name": "Jumada al-Ula",
+    "conjunction_utc": "April 3, 2011 (Sunday) at 14:32 UT",
+    "decision_evening": "2011-04-04",
+    "sighted_on_29th": false,
+    "first_of_month_gregorian": "2011-04-06",
+    "observer_cities": [
+      "Cape Town",
+      "Durban"
+    ],
+    "url": "https://www.moonsighting.com/1432jmo.html",
+    "raw_note": "South Africa: Not Seen: Rashid Motala (MCW member) from Durban reported: The Hilaal was not sighted this evening, Monday, April 4 in S. Africa, although it was a +25 hour moon. Not Seen: Dr. Abdurrazak Ebrahim (MCW membe"
+  },
+  {
+    "hijri_year": 1432,
+    "hijri_month_num": 6,
+    "hijri_month_name": "Jumada al-Akhirah",
+    "conjunction_utc": "May 3, 2011 (Tuesday) at 6:51 UT",
+    "decision_evening": "2011-05-04",
+    "sighted_on_29th": false,
+    "first_of_month_gregorian": "2011-05-06",
+    "observer_cities": [
+      "Cape Town"
+    ],
+    "url": "https://www.moonsighting.com/1432jmt.html",
+    "raw_note": "South Africa: Not Seen: Rashid Motala (MCW member) from Cape Town reported: Contrary to expectations, the Hilaal was not sighted on May 4th evening in S. Africa. Weather was clear in Cape Town. Not Seen: Dr. Abdurrazak E"
+  },
+  {
+    "hijri_year": 1432,
+    "hijri_month_num": 7,
+    "hijri_month_name": "Rajab",
+    "conjunction_utc": "June 1, 2011 (Wednesday) at 21:02 UT",
+    "decision_evening": "2011-06-03",
+    "sighted_on_29th": true,
+    "first_of_month_gregorian": "2011-06-04",
+    "observer_cities": [
+      "Durban"
+    ],
+    "url": "https://www.moonsighting.com/1432rjb.html",
+    "raw_note": "South Africa: Seen: Rashid Motala (MCW member) from Durban reported: The Hilaal was sighted in many locations in S. Africa this evening, June 3, 2011. It was very clear."
+  },
+  {
+    "hijri_year": 1432,
+    "hijri_month_num": 8,
+    "hijri_month_name": "Shaban",
+    "conjunction_utc": "July 1, 2011 (Friday) at 8:54 UT",
+    "decision_evening": "2011-07-02",
+    "sighted_on_29th": true,
+    "first_of_month_gregorian": "2011-07-03",
+    "observer_cities": [
+      "Cape Town",
+      "Durban"
+    ],
+    "url": "https://www.moonsighting.com/1432shb.html",
+    "raw_note": "South Africa: Seen: Rashid Motala (MCW member) from Durban reported: The Hilaal was sighted this evening in many places. An easy sighting. Allahuma-Baarik-Lanaa-Fee-Rajaba-Wa-Sha'baan, Wa-Baligh-Na- Ramadaan. Ameen. Seen"
+  },
+  {
+    "hijri_year": 1432,
+    "hijri_month_num": 9,
+    "hijri_month_name": "Ramadan",
+    "conjunction_utc": "July 30, 2011 (Saturday) at 18:40 UT",
+    "decision_evening": "2011-07-31",
+    "sighted_on_29th": true,
+    "first_of_month_gregorian": "2011-08-01",
+    "observer_cities": [
+      "Cape Town",
+      "Durban"
+    ],
+    "url": "https://www.moonsighting.com/1432rmd.html",
+    "raw_note": "South Africa: Seen: Rashid Motala (MCW member) from Durban reported: The Hilaal was sighted in many places in S. Africa on July 31, Sunday. Ramadaan Mubaruk to all. Allah Most High will most certainly shower His abundant"
+  },
+  {
+    "hijri_year": 1432,
+    "hijri_month_num": 10,
+    "hijri_month_name": "Shawwal",
+    "conjunction_utc": "August 29, 2011 (Monday) at 3:04 UT",
+    "decision_evening": "2011-08-29",
+    "sighted_on_29th": false,
+    "first_of_month_gregorian": "2011-08-31",
+    "observer_cities": [
+      "Cape Town",
+      "Durban"
+    ],
+    "url": "https://www.moonsighting.com/1432shw.html",
+    "raw_note": "South Africa: Not Seen (Clouds): Ammar Tahir (MCW member) from Cape Town reported: Today, Monday 29th August 2011, I, Ammar Tahir, together with 3 other Muslim brothers have gone in front of the Mouille Point lighthouse "
+  },
+  {
+    "hijri_year": 1432,
+    "hijri_month_num": 12,
+    "hijri_month_name": "Dhul Hijjah",
+    "conjunction_utc": "October 26, 2011 (Wednesday) at 19:56 UT",
+    "decision_evening": "2011-10-27",
+    "sighted_on_29th": true,
+    "first_of_month_gregorian": "2011-10-28",
+    "observer_cities": [
+      "Cape Town",
+      "Johannesburg"
+    ],
+    "url": "https://www.moonsighting.com/1432zhj.html",
+    "raw_note": "South Africa: Seen: Rashid Motala (MCW member) from South Africa reported: The Hilaal was sighted this evening in the Cape Town. Eid-ul-Adha will be Sunday, 6th November. May Allah Most High accept the Haj of all the Huj"
+  },
+  {
+    "hijri_year": 1433,
+    "hijri_month_num": 1,
+    "hijri_month_name": "Muharram",
+    "conjunction_utc": "November 25, 2011 (Friday) at 6:10 UT",
+    "decision_evening": "2011-11-25",
+    "sighted_on_29th": false,
+    "first_of_month_gregorian": "2011-11-27",
+    "observer_cities": [
+      "Cape Town",
+      "Durban"
+    ],
+    "url": "https://www.moonsighting.com/1433muh.html",
+    "raw_note": "South Africa: Not Seen: Rashid Motala (MCW member) from Durban reported: The Hilaal was not sighted this evening, Friday, Nov 25; A very young moon. Sunday will be the 1st Muharram. Not Seen: Dr. Abdurrazak Ebrahim (MCW "
+  },
+  {
+    "hijri_year": 1433,
+    "hijri_month_num": 2,
+    "hijri_month_name": "Safar",
+    "conjunction_utc": "December 24, 2011 (Saturday) at 18:06 UT",
+    "decision_evening": "2011-12-25",
+    "sighted_on_29th": false,
+    "first_of_month_gregorian": "2011-12-27",
+    "observer_cities": [
+      "Durban"
+    ],
+    "url": "https://www.moonsighting.com/1433sfr.html",
+    "raw_note": "South Africa: Not Seen: Rashid Motala (MCW member) from Durban reported: The Hilaal was not sighted in S. Africa this evening, Dec 25, Sunday. We are counting 30 days for Muharram."
+  },
+  {
+    "hijri_year": 1433,
+    "hijri_month_num": 3,
+    "hijri_month_name": "Rabi al-Awwal",
+    "conjunction_utc": "January 23, 2012 (Monday) at 7:39 UT",
+    "decision_evening": "2012-01-24",
+    "sighted_on_29th": false,
+    "first_of_month_gregorian": "2012-01-26",
+    "observer_cities": [
+      "Cape Town",
+      "Durban"
+    ],
+    "url": "https://www.moonsighting.com/1433rba.html",
+    "raw_note": "South Africa: Seen: Rashid Motala (MCW member) from Durban reported: The Hilaal for Rabi-ul-Awwal has been sighted this evening (Tuesday, January 24) - reports from the North East of the country. Seen: Dr. Abdurrazak Ebr"
+  },
+  {
+    "hijri_year": 1433,
+    "hijri_month_num": 4,
+    "hijri_month_name": "Rabi al-Thani",
+    "conjunction_utc": "February 21, 2012 (Tuesday) at 22:35 UT",
+    "decision_evening": "2012-02-22",
+    "sighted_on_29th": false,
+    "first_of_month_gregorian": "2012-02-24",
+    "observer_cities": [
+      "Cape Town",
+      "Durban",
+      "Johannesburg"
+    ],
+    "url": "https://www.moonsighting.com/1433rbt.html",
+    "raw_note": "South Africa: Not Seen: Rashid Motala (MCW member) from Durban reported: No sighting of the Hilaal this evening, Johannesburg, Cape Town, Durban, all negative."
+  },
+  {
+    "hijri_year": 1433,
+    "hijri_month_num": 5,
+    "hijri_month_name": "Jumada al-Ula",
+    "conjunction_utc": "March 22, 2012 (Thursday) at 14:37 UT",
+    "decision_evening": "2012-03-23",
+    "sighted_on_29th": false,
+    "first_of_month_gregorian": "2012-03-25",
+    "observer_cities": [
+      "Durban"
+    ],
+    "url": "https://www.moonsighting.com/1433jmo.html",
+    "raw_note": "South Africa: Not Seen: Rashid Motala (MCW member) from Durban reported: The Hilaal was not sighted this evening (March 23) in S. Africa. 30 days would be completed for the current month."
+  },
+  {
+    "hijri_year": 1433,
+    "hijri_month_num": 6,
+    "hijri_month_name": "Jumada al-Akhirah",
+    "conjunction_utc": "April 21, 2012 (Saturday) at 7:18 UT",
+    "decision_evening": "2012-04-22",
+    "sighted_on_29th": true,
+    "first_of_month_gregorian": "2012-04-23",
+    "observer_cities": [
+      "Cape Town",
+      "Durban",
+      "Johannesburg",
+      "Rustenburg"
+    ],
+    "url": "https://www.moonsighting.com/1433jmt.html",
+    "raw_note": "South Africa: Seen: Dr. Abdurrazak Ebrahim (MCW member) from Cape Town reported: The Hilaal was sighted by naked eye in Johannesburg and Rustenburg. The first day of Rabiul Thani 1433 AH will correspond to Monday, 23 Apr"
+  },
+  {
+    "hijri_year": 1433,
+    "hijri_month_num": 7,
+    "hijri_month_name": "Rajab",
+    "conjunction_utc": "May 20, 2012 (Sunday) at 23:47 UT",
+    "decision_evening": "2012-05-21",
+    "sighted_on_29th": false,
+    "first_of_month_gregorian": "2012-05-23",
+    "observer_cities": [
+      "Cape Town",
+      "Durban"
+    ],
+    "url": "https://www.moonsighting.com/1433rjb.html",
+    "raw_note": "South Africa: Not Seen: Rashid Motala (MCW member) from Durban reported: The Hilaal was not sighted in S. Africa this evening, Monday, May 21, 2012. Wednesday will be the 1st Rajab. Not Seen: Dr. Abdurrazak Ebrahim (MCW "
+  },
+  {
+    "hijri_year": 1433,
+    "hijri_month_num": 8,
+    "hijri_month_name": "Shaban",
+    "conjunction_utc": "June 19, 2012 (Tuesday) at 15:02 UT",
+    "decision_evening": "2012-06-20",
+    "sighted_on_29th": true,
+    "first_of_month_gregorian": "2012-06-21",
+    "observer_cities": [
+      "Cape Town",
+      "Durban",
+      "Signal Hill"
+    ],
+    "url": "https://www.moonsighting.com/1433shb.html",
+    "raw_note": "South Africa: Seen: Dr. Abdurrazak Ebrahim (MCW member) from Signal Hill reported: The Hilaal for Shabaan was sighted from Signal Hill at 18h19 this evening (Wednesday, 20/6/2012 and the end of the 29th day of Rajab). Th"
+  },
+  {
+    "hijri_year": 1433,
+    "hijri_month_num": 9,
+    "hijri_month_name": "Ramadan",
+    "conjunction_utc": "July 19, 2012 (Thursday) at 4:24 UT",
+    "decision_evening": "2012-07-19",
+    "sighted_on_29th": false,
+    "first_of_month_gregorian": "2012-07-21",
+    "observer_cities": [
+      "Cape Town"
+    ],
+    "url": "https://www.moonsighting.com/1433rmd.html",
+    "raw_note": "South Africa: Not Seen: Ammar Tahir (MCW member) from Cape Town reported: I just returned from trying to sight the Ramadhan Hilaal by the beach front on July 19. There were 4 of us Muslims (1 female and 3 males). We used"
+  },
+  {
+    "hijri_year": 1433,
+    "hijri_month_num": 10,
+    "hijri_month_name": "Shawwal",
+    "conjunction_utc": "August 17, 2012 (Friday) at 15:54 UT",
+    "decision_evening": "2012-08-18",
+    "sighted_on_29th": true,
+    "first_of_month_gregorian": "2012-08-19",
+    "observer_cities": [
+      "Cape Town"
+    ],
+    "url": "https://www.moonsighting.com/1433shw.html",
+    "raw_note": "South Africa: Seen: Dr. Abdurrazak Ebrahim (MCW member) from Cape Town reported: The Shawwaal Hilaal was easily visible to the naked eye this Sat. evening (end of 29th Ramadaan � 18/8/2012). Eid-ul Fitr will be observed "
+  },
+  {
+    "hijri_year": 1433,
+    "hijri_month_num": 11,
+    "hijri_month_name": "Dhul Qadah",
+    "conjunction_utc": "September 16, 2012 (Sunday) at 2:11 UT",
+    "decision_evening": "2012-09-16",
+    "sighted_on_29th": false,
+    "first_of_month_gregorian": "2012-09-18",
+    "observer_cities": [
+      "Cape Town",
+      "Durban"
+    ],
+    "url": "https://www.moonsighting.com/1433zqd.html",
+    "raw_note": "South Africa: Not Seen: Dr. Abdurrazak Ebrahim (MCW member) from Cape Town reported: The Dhul Qada Hilaal was not sighted by naked-eye this Sunday evening (end of 29th Shawaal / 16 September 2012) in Cape Town, or anywhe"
+  },
+  {
+    "hijri_year": 1433,
+    "hijri_month_num": 12,
+    "hijri_month_name": "Dhul Hijjah",
+    "conjunction_utc": "October 15, 2012 (Monday) at 12:02 UT",
+    "decision_evening": "2012-10-16",
+    "sighted_on_29th": true,
+    "first_of_month_gregorian": "2012-10-17",
+    "observer_cities": [
+      "Durban"
+    ],
+    "url": "https://www.moonsighting.com/1433zhj.html",
+    "raw_note": "South Africa: Seen: Rashid Motala (MCW member) from Durban reported: On Tuesday 16th October 2012, the Hilaal was sighted in S. Africa (in the Gauteng Province). Zul-Hijjah 1433 will commence from Wednesday 17th October "
+  },
+  {
+    "hijri_year": 1434,
+    "hijri_month_num": 1,
+    "hijri_month_name": "Muharram",
+    "conjunction_utc": "Tuesday November 13, 2012 at 22:08 UT",
+    "decision_evening": "2012-11-14",
+    "sighted_on_29th": true,
+    "first_of_month_gregorian": "2012-11-15",
+    "observer_cities": [
+      "Cape Town",
+      "Durban"
+    ],
+    "url": "https://www.moonsighting.com/1434muh.html",
+    "raw_note": "South Africa: Seen: Dr. Abdurrazak Ebrahim (MCW member) from Cape Town reported: The Muharrum Hilaal was sighted per naked-eye from Cape Town this evening (19h45), Wednesday, 14 November 2012 (end of 29th Dhul Hijjah 143"
+  },
+  {
+    "hijri_year": 1434,
+    "hijri_month_num": 2,
+    "hijri_month_name": "Safar",
+    "conjunction_utc": "December 13, 2012 (Thursday) at 8:41 UT",
+    "decision_evening": "2012-12-13",
+    "sighted_on_29th": false,
+    "first_of_month_gregorian": "2012-12-15",
+    "observer_cities": [
+      "Cape Town",
+      "Durban"
+    ],
+    "url": "https://www.moonsighting.com/1434sfr.html",
+    "raw_note": "South Africa: Not Seen: Rashid Motala (MCW member) from Durban reported: On Thursday, 13th December 2012, the Hilaal was NOT sighted in South Africa. Safar 1434 will commence from Saturday 15th December 2012. Not Seen: M"
+  },
+  {
+    "hijri_year": 1434,
+    "hijri_month_num": 3,
+    "hijri_month_name": "Rabi al-Awwal",
+    "conjunction_utc": "January 11, 2013 (Friday) at 19:43 UT",
+    "decision_evening": "2013-01-12",
+    "sighted_on_29th": false,
+    "first_of_month_gregorian": "2013-01-14",
+    "observer_cities": [
+      "Cape Town",
+      "Durban"
+    ],
+    "url": "https://www.moonsighting.com/1434rba.html",
+    "raw_note": "South Africa: Not Seen: Rashid Motala (MCW member) from Durban reported: On Saturday 12th January 2013, the Hilaal was NOT sighted in South Africa. Rabi-ul-Awwal 1434 will commence from Monday 14th January 2013. Not Seen"
+  },
+  {
+    "hijri_year": 1434,
+    "hijri_month_num": 4,
+    "hijri_month_name": "Rabi al-Thani",
+    "conjunction_utc": "February 10, 2013 (Sunday) at 7:20 UT",
+    "decision_evening": "2013-02-11",
+    "sighted_on_29th": false,
+    "first_of_month_gregorian": "2013-02-13",
+    "observer_cities": [
+      "Cape Town",
+      "Durban"
+    ],
+    "url": "https://www.moonsighting.com/1434rbt.html",
+    "raw_note": "South Africa: Not Seen: Rashid Motala (MCW member) from Durban reported: On Monday 11th February 2013, the Hilaal was NOT sighted in South Africa. Rabi-us-Thaani 1434 will commence from Wednesday 13th February 2013. Not "
+  },
+  {
+    "hijri_year": 1434,
+    "hijri_month_num": 5,
+    "hijri_month_name": "Jumada al-Ula",
+    "conjunction_utc": "March 11, 2013 (Monday) at 19:51 UT",
+    "decision_evening": "2013-03-12",
+    "sighted_on_29th": false,
+    "first_of_month_gregorian": "2013-03-14",
+    "observer_cities": [
+      "Durban"
+    ],
+    "url": "https://www.moonsighting.com/1434jmo.html",
+    "raw_note": "South Africa: Not Seen: Rashid Motala (MCW member) from Durban reported: On Tuesday 12th March 2013, the Hilaal was NOT sighted in South Africa. Jumad-al-Ula 1434 will commence from Thursday 14th March 2013."
+  },
+  {
+    "hijri_year": 1434,
+    "hijri_month_num": 6,
+    "hijri_month_name": "Jumada al-Akhirah",
+    "conjunction_utc": "April 10, 2013 (Wednesday) at 9:20 UT",
+    "decision_evening": "2013-04-11",
+    "sighted_on_29th": false,
+    "first_of_month_gregorian": "2013-04-13",
+    "observer_cities": [
+      "Cape Town",
+      "Durban"
+    ],
+    "url": "https://www.moonsighting.com/1434jmt.html",
+    "raw_note": "South Africa: Not Seen: Rashid Motala (MCW member) from Durban reported: On Thursday 11th April 2013, the Hilaal was NOT sighted in South Africa. Jumad-as-Thaani 1434 will commence from Saturday, 13th April 2013. Seen w/"
+  },
+  {
+    "hijri_year": 1434,
+    "hijri_month_num": 7,
+    "hijri_month_name": "Rajab",
+    "conjunction_utc": "May 10, 2013 (Friday) at 00:28 UT",
+    "decision_evening": "2013-05-11",
+    "sighted_on_29th": true,
+    "first_of_month_gregorian": "2013-05-12",
+    "observer_cities": [
+      "Cape Town",
+      "Durban"
+    ],
+    "url": "https://www.moonsighting.com/1434rjb.html",
+    "raw_note": "South Africa: Seen: Rashid Motala (MCW member) from Durban reported: On the evening of Saturday 11th May 2013, the Hilaal was sighted in South Africa. The 1st Rajab 1434 corresponds to Sunday, 12th May 2013. Seen: Dr. Ab"
+  },
+  {
+    "hijri_year": 1434,
+    "hijri_month_num": 8,
+    "hijri_month_name": "Shaban",
+    "conjunction_utc": "June 8, 2013 (Saturday) at 15:56 UT",
+    "decision_evening": "2013-06-09",
+    "sighted_on_29th": true,
+    "first_of_month_gregorian": "2013-06-10",
+    "observer_cities": [
+      "Cape Town",
+      "Durban",
+      "Johannesburg"
+    ],
+    "url": "https://www.moonsighting.com/1434shb.html",
+    "raw_note": "South Africa: Seen: Rashid Motala (MCW member) from Durban reported: On the evening of Sunday 9th June 2013, the Hilaal was sighted in Johannesburg (Waterval) and Cape Town. The 1st Sha'baan 1434 corresponds to Monday, 1"
+  },
+  {
+    "hijri_year": 1434,
+    "hijri_month_num": 9,
+    "hijri_month_name": "Ramadan",
+    "conjunction_utc": "July 8, 2013 (Monday) at 7:14 UT",
+    "decision_evening": "2013-07-08",
+    "sighted_on_29th": false,
+    "first_of_month_gregorian": "2013-07-10",
+    "observer_cities": [
+      "Cape Town",
+      "Durban"
+    ],
+    "url": "https://www.moonsighting.com/1434rmd.html",
+    "raw_note": "South Africa: Not Seen: Dr. Abdurrazak Ebrahim (MCW member) from Cape Town reported: On Monday, July 8, negative sighting in Southern Africa (from all areas south of the equator) at the end of the 29th Shabaan. The 1st d"
+  },
+  {
+    "hijri_year": 1434,
+    "hijri_month_num": 10,
+    "hijri_month_name": "Shawwal",
+    "conjunction_utc": "August 6, 2013 (Tuesday) at 21:51 UT",
+    "decision_evening": "2013-08-07",
+    "sighted_on_29th": false,
+    "first_of_month_gregorian": "2013-08-09",
+    "observer_cities": [
+      "Cape Town",
+      "Durban",
+      "Witbank"
+    ],
+    "url": "https://www.moonsighting.com/1434shw.html",
+    "raw_note": "South Africa: Not Seen: Shakil Vayani (MCW member) from Witbank reported: At 6.15pm 7th August 2013, in Witbank, South Africa, the Moon has NOT been sighted. Not Seen: Dr. Abdurrazak Ebrahim (MCW member) from Cape Town r"
+  },
+  {
+    "hijri_year": 1434,
+    "hijri_month_num": 11,
+    "hijri_month_name": "Dhul Qadah",
+    "conjunction_utc": "September 5, 2013 (Thursday) at 11:36 UT",
+    "decision_evening": "2013-09-06",
+    "sighted_on_29th": true,
+    "first_of_month_gregorian": "2013-09-07",
+    "observer_cities": [
+      "Cape Town",
+      "Durban"
+    ],
+    "url": "https://www.moonsighting.com/1434zqd.html",
+    "raw_note": "South Africa: Seen: Dr. Abdurrazak Ebrahim (MCW member) from Cape Town reported: The Hilaal was easily seen by naked-eye in the Cape Town western sky this Friday evening, 06 September 2013 [the end of 29th Shawwaal 1424 "
+  },
+  {
+    "hijri_year": 1434,
+    "hijri_month_num": 12,
+    "hijri_month_name": "Dhul Hijjah",
+    "conjunction_utc": "October 5, 2013 (Saturday) at 0:35 UT",
+    "decision_evening": "2013-10-05",
+    "sighted_on_29th": false,
+    "first_of_month_gregorian": "2013-10-07",
+    "observer_cities": [
+      "Durban"
+    ],
+    "url": "https://www.moonsighting.com/1434zhj.html",
+    "raw_note": "South Africa: Not Seen: Rashid Motala (MCW member) from Durban reported: On the evening of Saturday 5th October 2013, the Hilaal was NOT sighted in South Africa. The 1st Zul Hijjah 1434 corresponds to Monday, 7th October"
+  },
+  {
+    "hijri_year": 1435,
+    "hijri_month_num": 1,
+    "hijri_month_name": "Muharram",
+    "conjunction_utc": "Sunday November 3, 2013 at 12:50 UT",
+    "decision_evening": "2013-11-04",
+    "sighted_on_29th": true,
+    "first_of_month_gregorian": "2013-11-05",
+    "observer_cities": [
+      "Durban"
+    ],
+    "url": "https://www.moonsighting.com/1435muh.html",
+    "raw_note": "South Africa: Seen: Rashid Motala (MCW member) from Durban reported: On the evening of Monday 4th November 2013, the Hilaal was sighted in South Africa. The 1st Muharram 1435 corresponds to Tuesday, 5th November 2013."
+  },
+  {
+    "hijri_year": 1435,
+    "hijri_month_num": 2,
+    "hijri_month_name": "Safar",
+    "conjunction_utc": "Tuesday, December 3, 2013 at 0:22 UT",
+    "decision_evening": "2013-12-03",
+    "sighted_on_29th": false,
+    "first_of_month_gregorian": "2013-12-05",
+    "observer_cities": [
+      "Durban"
+    ],
+    "url": "https://www.moonsighting.com/1435sfr.html",
+    "raw_note": "South Africa: Not Seen: Rashid Motala (MCW member) from Durban reported: DATE OF SIGHTING EFFORT: Tuesday, 3 December 2013 LOCATION OF SIGHTING: All South Africa SKY CONDITIONS: Not available TIME OF SIGHTING EFFORT: Not"
+  },
+  {
+    "hijri_year": 1435,
+    "hijri_month_num": 3,
+    "hijri_month_name": "Rabi al-Awwal",
+    "conjunction_utc": "Wednesday January 1, 2014 at 11:14 UT",
+    "decision_evening": "2014-01-02",
+    "sighted_on_29th": true,
+    "first_of_month_gregorian": "2014-01-03",
+    "observer_cities": [
+      "Durban",
+      "Johannesburg"
+    ],
+    "url": "https://www.moonsighting.com/1435rba.html",
+    "raw_note": "South Africa: Seen: Rashid Motala (MCW member) from Durban reported: SEEN OR NOT SEEN: Seen Naked eye DATE OF SIGHTING EFFORT: Thursday, 2 January 2014 LOCATION OF SIGHTING: South Africa: Waterval, Johannesburg, Many Pla"
+  },
+  {
+    "hijri_year": 1435,
+    "hijri_month_num": 4,
+    "hijri_month_name": "Rabi al-Thani",
+    "conjunction_utc": "Thursday, January 30, 2014 at 21:38 UT",
+    "decision_evening": "2014-01-31",
+    "sighted_on_29th": false,
+    "first_of_month_gregorian": "2014-02-02",
+    "observer_cities": [
+      "Durban"
+    ],
+    "url": "https://www.moonsighting.com/1435rbt.html",
+    "raw_note": "South Africa: Not Seen: Rashid Motala (MCW member) from Durban reported: DATE OF SIGHTING EFFORT: Friday, 31 January 2014 LOCATION OF SIGHTING: All Major Centres, South Africa SKY CONDITIONS: Cloudy TIME OF SIGHTING EFFO"
+  },
+  {
+    "hijri_year": 1435,
+    "hijri_month_num": 5,
+    "hijri_month_name": "Jumada al-Ula",
+    "conjunction_utc": "Saturday March 1, 2014 at 8:00 UT",
+    "decision_evening": "2014-03-02",
+    "sighted_on_29th": true,
+    "first_of_month_gregorian": "2014-03-03",
+    "observer_cities": [
+      "Durban",
+      "Port Elizabeth"
+    ],
+    "url": "https://www.moonsighting.com/1435jmo.html",
+    "raw_note": "South Africa: Seen: Rashid Motala (MCW member) from Durban reported: DATE OF SIGHTING EFFORT: Sunday, 02 March 2014 LOCATION OF SIGHTING: Port Elizabeth, South Africa SKY CONDITIONS: Most parts of the country cloudy TIME"
+  },
+  {
+    "hijri_year": 1435,
+    "hijri_month_num": 6,
+    "hijri_month_name": "Jumada al-Akhirah",
+    "conjunction_utc": "Sunday March 30, 2014 at 18:44 UT",
+    "decision_evening": "2014-03-31",
+    "sighted_on_29th": false,
+    "first_of_month_gregorian": "2014-04-02",
+    "observer_cities": [
+      "Durban"
+    ],
+    "url": "https://www.moonsighting.com/1435jmt.html",
+    "raw_note": "South Africa: Not Seen: Rashid Motala (MCW member) from Durban reported: DATE OF SIGHTING EFFORT: Monday, 31 March 2014 LOCATION OF SIGHTING: Different locations in South Africa NO. OF PEOPLE WHO SAW OR TRIED: Many, seve"
+  },
+  {
+    "hijri_year": 1435,
+    "hijri_month_num": 7,
+    "hijri_month_name": "Rajab",
+    "conjunction_utc": "Tuesday April 29, 2014 at 6:14 UT",
+    "decision_evening": "2014-04-30",
+    "sighted_on_29th": true,
+    "first_of_month_gregorian": "2014-05-01",
+    "observer_cities": [
+      "Durban",
+      "Johannesburg",
+      "Port Elizabeth"
+    ],
+    "url": "https://www.moonsighting.com/1435rjb.html",
+    "raw_note": "South Africa: Seen: Rashid Motala (MCW member) from Durban reported: DATE OF SIGHTING EFFORT: Wednesday, 30 April 2014 LOCATION OF SIGHTING: Johannesburg, Port Elizabeth, many other places SKY CONDITIONS: Clear TIME OF S"
+  },
+  {
+    "hijri_year": 1435,
+    "hijri_month_num": 8,
+    "hijri_month_name": "Shaban",
+    "conjunction_utc": "Wednesday May 28, 2014 at 18:40 UT",
+    "decision_evening": "2014-05-29",
+    "sighted_on_29th": false,
+    "first_of_month_gregorian": "2014-05-31",
+    "observer_cities": [
+      "Durban",
+      "Witbank"
+    ],
+    "url": "https://www.moonsighting.com/1435shb.html",
+    "raw_note": "South Africa: Not Seen: Rashid Motala (MCW member) from Durban reported: SEEN OR NOT SEEN: Not Seen DATE OF SIGHTING EFFORT: Thursday, 29 May 2014 SKY CONDITIONS: Cloudy TIME OF SIGHTING EFFORT: NO. OF PEOPLE WHO SAW OR "
+  },
+  {
+    "hijri_year": 1435,
+    "hijri_month_num": 9,
+    "hijri_month_name": "Ramadan",
+    "conjunction_utc": "Friday June 27, 2014 at 8:08 UT",
+    "decision_evening": "2014-06-27",
+    "sighted_on_29th": false,
+    "first_of_month_gregorian": "2014-06-29",
+    "observer_cities": [
+      "Cape Town",
+      "Durban",
+      "Johannesburg",
+      "Lagoon Beach"
+    ],
+    "url": "https://www.moonsighting.com/1435rmd.html",
+    "raw_note": "South Africa: Not Seen: Abdullah Salie (MCW member) from Cape Town reported: DATE OF SIGHTING EFFORT: Friday, 27 June 2014 LOCATION OF SIGHTING: Lagoon Beach, Western Cape, South Africa. S33� 53.4585' E18�29.960' SKY CON"
+  },
+  {
+    "hijri_year": 1435,
+    "hijri_month_num": 10,
+    "hijri_month_name": "Shawwal",
+    "conjunction_utc": "Saturday July 26, 2014 at 22:42 UT",
+    "decision_evening": "2014-07-27",
+    "sighted_on_29th": false,
+    "first_of_month_gregorian": "2014-07-29",
+    "observer_cities": [
+      "Cape Town",
+      "Durban",
+      "Johannesburg",
+      "Lagoon Beach"
+    ],
+    "url": "https://www.moonsighting.com/1435shw.html",
+    "raw_note": "South Africa: Not Seen: Dr. Husain Sayanvala (MCW member) from Johannesburg reported: DATE OF SIGHTING EFFORT: Sunday 27 July 2014 LOCATION OF SIGHTING: Johannesburg, Gauteng, South Africa SKY CONDITIONS: Clear skies TIM"
+  },
+  {
+    "hijri_year": 1435,
+    "hijri_month_num": 11,
+    "hijri_month_name": "Dhul Qadah",
+    "conjunction_utc": "Monday August 25, 2014 at 14:13 UT",
+    "decision_evening": "2014-08-25",
+    "sighted_on_29th": false,
+    "first_of_month_gregorian": "2014-08-27",
+    "observer_cities": [],
+    "url": "https://www.moonsighting.com/1435zqd.html",
+    "raw_note": "South Africa: Not Seen:"
+  },
+  {
+    "hijri_year": 1435,
+    "hijri_month_num": 12,
+    "hijri_month_name": "Dhul Hijjah",
+    "conjunction_utc": "Wednesday September 24, 2014 at 6:14 UT",
+    "decision_evening": "2014-09-24",
+    "sighted_on_29th": false,
+    "first_of_month_gregorian": "2014-09-26",
+    "observer_cities": [
+      "Cape Town",
+      "Durban",
+      "Malabar",
+      "Port Elizabeth",
+      "Witbank"
+    ],
+    "url": "https://www.moonsighting.com/1435zhj.html",
+    "raw_note": "South Africa: Not Seen: M. Choonara (MCW member) from Malabar, Port Elizabeth reported: Myself and 8 other Muslim males adults tried to sight it but couldn't. Age of moon approx 11 hours. Horizon cloudy. Not Seen: Shakil"
+  },
+  {
+    "hijri_year": 1436,
+    "hijri_month_num": 1,
+    "hijri_month_name": "Muharram",
+    "conjunction_utc": "October 23, 2014 (Thursday) at 21:56 UT",
+    "decision_evening": "2014-10-24",
+    "sighted_on_29th": false,
+    "first_of_month_gregorian": "2014-10-26",
+    "observer_cities": [
+      "Durban",
+      "Malabar",
+      "Port Elizabeth"
+    ],
+    "url": "https://www.moonsighting.com/1436muh.html",
+    "raw_note": "South Africa: Not Seen: MCW member Mr. Muhammad Choonara from Malabar, Port Elizabeth reported: On Friday, October 24, myself and 2 other Muslim male adults tried to sight the moon in Malabar, Port Elizabeth, South Afric"
+  },
+  {
+    "hijri_year": 1436,
+    "hijri_month_num": 2,
+    "hijri_month_name": "Safar",
+    "conjunction_utc": "November 22, 2014 (Saturday) at 12:32 UT",
+    "decision_evening": "2014-11-23",
+    "sighted_on_29th": true,
+    "first_of_month_gregorian": "2014-11-24",
+    "observer_cities": [],
+    "url": "https://www.moonsighting.com/1436sfr.html",
+    "raw_note": "South Africa: Seen:"
+  },
+  {
+    "hijri_year": 1436,
+    "hijri_month_num": 3,
+    "hijri_month_name": "Rabi al-Awwal",
+    "conjunction_utc": "December 22, 2014 (Monday) at 1:36 UT",
+    "decision_evening": "2014-12-22",
+    "sighted_on_29th": false,
+    "first_of_month_gregorian": "2014-12-24",
+    "observer_cities": [
+      "Cape Town",
+      "Durban",
+      "Malabar",
+      "Port Elizabeth"
+    ],
+    "url": "https://www.moonsighting.com/1436rba.html",
+    "raw_note": "South Africa: Not Seen: MCW member Mr. Rashid Motala from Durban reported: On Monday 22nd December 2014, the Hilaal was NOT sighted in South Africa. Rabi-ul-Awwal 1436 will commence on Wednesday, 24th December 2014 in So"
+  },
+  {
+    "hijri_year": 1436,
+    "hijri_month_num": 4,
+    "hijri_month_name": "Rabi al-Thani",
+    "conjunction_utc": "January 20, 2015 (Tuesday) at 13:14 UT",
+    "decision_evening": "2015-01-21",
+    "sighted_on_29th": false,
+    "first_of_month_gregorian": "2015-01-23",
+    "observer_cities": [
+      "Durban",
+      "Pretoria"
+    ],
+    "url": "https://www.moonsighting.com/1436rbt.html",
+    "raw_note": "South Africa: Not Seen: MCW member Mr. Rashid Motala from Durban reported: On Wednesday 21st January 2015, the Hilaal was NOT sighted in South Africa. Rabi-us-Thaani 1436 will commence on Friday, 23rd January 2015 in Sou"
+  },
+  {
+    "hijri_year": 1436,
+    "hijri_month_num": 5,
+    "hijri_month_name": "Jumada al-Ula",
+    "conjunction_utc": "Febraury 18, 2015 (Wednesday) at 23:47 UT",
+    "decision_evening": null,
+    "sighted_on_29th": false,
+    "first_of_month_gregorian": "2015-02-21",
+    "observer_cities": [
+      "Bloemfontein",
+      "Cape Town",
+      "Durban",
+      "Johannesburg",
+      "Pretoria"
+    ],
+    "url": "https://www.moonsighting.com/1436jmo.html",
+    "raw_note": "South Africa: Not Seen: MCW member Dr. Abdurrazak Ebrahim from Cape Town reported: The 1436 H Jamadal Ula Hilaal was not sighted in Southern Africa on this evening of 19 February 2015 (end of 29 Rabiul Thani). 1st Jamada"
+  },
+  {
+    "hijri_year": 1436,
+    "hijri_month_num": 6,
+    "hijri_month_name": "Jumada al-Akhirah",
+    "conjunction_utc": "March 20, 2015 (Friday) at 9:36 UT",
+    "decision_evening": "2015-03-21",
+    "sighted_on_29th": true,
+    "first_of_month_gregorian": "2015-03-22",
+    "observer_cities": [
+      "Durban"
+    ],
+    "url": "https://www.moonsighting.com/1436jmt.html",
+    "raw_note": "South Africa: Seen: MCW member Mr. Rashid Motala from Durban reported: On the evening of Saturday 21st March 2015, the Hilaal was sighted in South Africa. Jumad-as-Thaani 1436 commenced on Sunday, 22nd March 2015 in Sout"
+  },
+  {
+    "hijri_year": 1436,
+    "hijri_month_num": 7,
+    "hijri_month_name": "Rajab",
+    "conjunction_utc": "April 18, 2015 (Saturday) at 18:56 UT",
+    "decision_evening": "2015-04-19",
+    "sighted_on_29th": false,
+    "first_of_month_gregorian": "2015-04-21",
+    "observer_cities": [
+      "Durban",
+      "Laudium",
+      "Pretoria"
+    ],
+    "url": "https://www.moonsighting.com/1436rjb.html",
+    "raw_note": "South Africa: Not Seen: MCW member Molvi Ashraf Dockrat from Pretoria reported: On April 19, the Hilal was not sighted at Masjid Darus Salaam Laudium Pretoria. UUCSA (United Ulama Council of South Africa) have announced "
+  },
+  {
+    "hijri_year": 1436,
+    "hijri_month_num": 8,
+    "hijri_month_name": "Shaban",
+    "conjunction_utc": "May 18, 2015 (Monday) at 4:13 UT",
+    "decision_evening": "2015-05-19",
+    "sighted_on_29th": true,
+    "first_of_month_gregorian": "2015-05-20",
+    "observer_cities": [
+      "Durban",
+      "Pretoria"
+    ],
+    "url": "https://www.moonsighting.com/1436shb.html",
+    "raw_note": "South Africa: Seen: MCW member Molvi Ashraf Dockrat from Pretoria reported: The hilal of Shabaan 1436 has been sighted under clear conditions from Pretoria South Africa. We await the official announcement from UUCSA. See"
+  },
+  {
+    "hijri_year": 1438,
+    "hijri_month_num": 4,
+    "hijri_month_name": "Rabi al-Thani",
+    "conjunction_utc": "December 29, 2016 (Thursday) at 6:53 UT",
+    "decision_evening": "2016-12-29",
+    "sighted_on_29th": false,
+    "first_of_month_gregorian": "2016-12-31",
+    "observer_cities": [
+      "Cape Town"
+    ],
+    "url": "https://www.moonsighting.com/1438rbt.html",
+    "raw_note": "South Africa: Not Seen: MCW member Dr Abdurrazak Ebrahim from Cape Town reported: Hilaal not sighted in South Africa December 29. The 1st of Rabi �2� will correspond with Saturday, 31/12/16"
+  },
+  {
+    "hijri_year": 1438,
+    "hijri_month_num": 5,
+    "hijri_month_name": "Jumada al-Ula",
+    "conjunction_utc": "January 28, 2017 (Saturday) at 0:06 UT",
+    "decision_evening": "2017-01-28",
+    "sighted_on_29th": false,
+    "first_of_month_gregorian": "2017-01-30",
+    "observer_cities": [
+      "Cape Town"
+    ],
+    "url": "https://www.moonsighting.com/1438jmo.html",
+    "raw_note": "South Africa: Not Seen: MCW member Dr Abdurrazak Ebrahim from Cape Town reported: On January 28 2017 Hilal was not sighted in South Africa. The 1st of Jamadal OOla corresponds with Monday, 30/01/17."
+  },
+  {
+    "hijri_year": 1438,
+    "hijri_month_num": 6,
+    "hijri_month_name": "Jumada al-Akhirah",
+    "conjunction_utc": "February 26, 2017 (Sunday) at 14:58 UT",
+    "decision_evening": "2017-02-27",
+    "sighted_on_29th": true,
+    "first_of_month_gregorian": "2017-02-28",
+    "observer_cities": [
+      "Cape Town",
+      "Durban"
+    ],
+    "url": "https://www.moonsighting.com/1438jmt.html",
+    "raw_note": "South Africa: Not Seen: MCW member Dr Abdurrazak Ebrahim from Cape Town reported: Hilaal not sighted in South Africa. The 1st of Jamadi �2� will correspond with Wednesday (1/March/2017) Seen: MCW member Mr Rashid Motala "
+  },
+  {
+    "hijri_year": 1438,
+    "hijri_month_num": 7,
+    "hijri_month_name": "Rajab",
+    "conjunction_utc": "March 28, 2017 (Tuesday) at 2:57 UT",
+    "decision_evening": "2017-03-28",
+    "sighted_on_29th": false,
+    "first_of_month_gregorian": "2017-03-30",
+    "observer_cities": [
+      "Cape Town",
+      "Durban"
+    ],
+    "url": "https://www.moonsighting.com/1438rjb.html",
+    "raw_note": "South Africa: Not Seen: MCW member Mr Rashid Motala from Durban reported: On the evening of Tuesday 28th March 2017, the Hilaal was NOT sighted in South Africa. Therefore Rajab 1438 will commence on Thursday, 30th March "
+  },
+  {
+    "hijri_year": 1438,
+    "hijri_month_num": 8,
+    "hijri_month_name": "Shaban",
+    "conjunction_utc": "April 26, 2017 (Wednesday) at 12:15 UT",
+    "decision_evening": "2017-04-27",
+    "sighted_on_29th": true,
+    "first_of_month_gregorian": "2017-04-28",
+    "observer_cities": [
+      "Durban"
+    ],
+    "url": "https://www.moonsighting.com/1438shb.html",
+    "raw_note": "South Africa: Seen: MCW member Mr Rashid Motala from Durban reported: On the evening of Thursday 27th April 2017, the Hilaal WAS sighted in South Africa (many locations). Therefore Sha'baan 1438 will commence on Friday, "
+  },
+  {
+    "hijri_year": 1438,
+    "hijri_month_num": 9,
+    "hijri_month_name": "Ramadan",
+    "conjunction_utc": "Thursday May 25, 2017 at 19:44 UT",
+    "decision_evening": "2017-05-26",
+    "sighted_on_29th": true,
+    "first_of_month_gregorian": "2017-05-27",
+    "observer_cities": [
+      "Cape Town",
+      "Durban"
+    ],
+    "url": "https://www.moonsighting.com/1438rmd.html",
+    "raw_note": "South Africa: Seen: MCW member Mr Rashid Motala from Durban reported: On the evening of Friday 26th May 2017, the Hilaal WAS sighted in South Africa (many locations). Therefore Ramadaan 1438 will commence on Saturday, 27"
+  },
+  {
+    "hijri_year": 1438,
+    "hijri_month_num": 10,
+    "hijri_month_name": "Shawwal",
+    "conjunction_utc": "Saturday June 24, 2017 at 2:31 UT",
+    "decision_evening": "2017-06-24",
+    "sighted_on_29th": false,
+    "first_of_month_gregorian": "2017-06-26",
+    "observer_cities": [
+      "Cape Town",
+      "Durban",
+      "Witbank"
+    ],
+    "url": "https://www.moonsighting.com/1438shw.html",
+    "raw_note": "South Africa: Not Seen: MCW member Mr Shakil Vayani from Witbank reported: Today, June 24, moon was not sighted in South Africa. No one in South Africa reported any sighting either. Eid UL fitr will be on Monday 26 June "
+  },
+  {
+    "hijri_year": 1438,
+    "hijri_month_num": 11,
+    "hijri_month_name": "Dhul Qadah",
+    "conjunction_utc": "July 23, 2017 (Sunday) at 9:45 UT",
+    "decision_evening": "2017-07-24",
+    "sighted_on_29th": true,
+    "first_of_month_gregorian": "2017-07-25",
+    "observer_cities": [
+      "Cape Town",
+      "Durban"
+    ],
+    "url": "https://www.moonsighting.com/1438zqd.html",
+    "raw_note": "South Africa: Seen: MCW member Dr Abdurrazak Ebrahim from Cape Town reported: The Dhul Qada Hilaal was sighted per naked-eye this Monday evening (24/7/17) from Cape Town. Seen: MCW member Mr Rashid Motala from Durban rep"
+  },
+  {
+    "hijri_year": 1438,
+    "hijri_month_num": 12,
+    "hijri_month_name": "Dhul Hijjah",
+    "conjunction_utc": "Monday August 21, 2017 at 18:30 UT",
+    "decision_evening": "2017-08-22",
+    "sighted_on_29th": true,
+    "first_of_month_gregorian": "2017-08-23",
+    "observer_cities": [
+      "Cape Town",
+      "Durban",
+      "Johannesburg"
+    ],
+    "url": "https://www.moonsighting.com/1438zhj.html",
+    "raw_note": "South Africa: Seen: MCW member Mr Rashid Motala from Durban reported: On the evening of Tuesday 22nd August 2017, the Hilaal WAS sighted in South Africa, at many locations. Therefore Zul-Hijjah 1438 will commence on Wedn"
+  },
+  {
+    "hijri_year": 1439,
+    "hijri_month_num": 1,
+    "hijri_month_name": "Muharram",
+    "conjunction_utc": "September 20, 2017 (Wednesday) at 5:30 UT",
+    "decision_evening": "2017-09-20",
+    "sighted_on_29th": true,
+    "first_of_month_gregorian": "2017-09-22",
+    "observer_cities": [
+      "Cape Town",
+      "Durban"
+    ],
+    "url": "https://www.moonsighting.com/1439muh.html",
+    "raw_note": "South Africa: Not Seen: MCW member Mr Rashid Motala from Durban reported: On the evening of Tuesday 20th September 2017, the Hilaal was NOT sighted in South Africa. Therefore Muharram 1439 will commence on Friday, 22nd S"
+  },
+  {
+    "hijri_year": 1439,
+    "hijri_month_num": 2,
+    "hijri_month_name": "Safar",
+    "conjunction_utc": "October 19, 2017 (Thursday) at 19:12 UT",
+    "decision_evening": "2017-10-20",
+    "sighted_on_29th": false,
+    "first_of_month_gregorian": "2017-10-22",
+    "observer_cities": [
+      "Cape Town",
+      "Durban",
+      "Johannesburg"
+    ],
+    "url": "https://www.moonsighting.com/1439sfr.html",
+    "raw_note": "South Africa: Not Seen: MCW member Mr Rashid Motala from Durban reported: On the evening of Friday 20th October 2017, the Hilaal was NOT sighted in South Africa. Therefore Safar 1439 will commence on Sunday, 22nd October"
+  },
+  {
+    "hijri_year": 1439,
+    "hijri_month_num": 3,
+    "hijri_month_name": "Rabi al-Awwal",
+    "conjunction_utc": "November 18, 2017 (Saturday) at 11:42 UT",
+    "decision_evening": "2017-11-19",
+    "sighted_on_29th": true,
+    "first_of_month_gregorian": "2017-11-20",
+    "observer_cities": [
+      "Cape Town",
+      "Durban"
+    ],
+    "url": "https://www.moonsighting.com/1439rba.html",
+    "raw_note": "South Africa: Seen: MCW member Mr Rashid Motala from Durban reported: On the evening of Sunday 19th November 2017, the Hilaal WAS sighted in South Africa. Therefore Rabi-ul-Awwal 1439 will commence on Monday, 20th Novemb"
+  },
+  {
+    "hijri_year": 1439,
+    "hijri_month_num": 4,
+    "hijri_month_name": "Rabi al-Thani",
+    "conjunction_utc": "December 18, 2017 (Monday) at 6:30 UT",
+    "decision_evening": "2017-12-18",
+    "sighted_on_29th": false,
+    "first_of_month_gregorian": "2017-12-20",
+    "observer_cities": [
+      "Cape Town",
+      "Durban"
+    ],
+    "url": "https://www.moonsighting.com/1439rbt.html",
+    "raw_note": "South Africa: Not Seen: MCW member Mr Rashid Motala from Durban reported: On the evening of Monday 18th December 2017, the Hilaal was NOT sighted in South Africa. Therefore Rabi-us-Thaani 1439 will commence on Wednesday "
+  },
+  {
+    "hijri_year": 1439,
+    "hijri_month_num": 5,
+    "hijri_month_name": "Jumada al-Ula",
+    "conjunction_utc": "January 17, 2018 (Wednesday) at 2:17 UT",
+    "decision_evening": "2018-01-17",
+    "sighted_on_29th": true,
+    "first_of_month_gregorian": "2018-01-19",
+    "observer_cities": [
+      "Cape Town",
+      "Durban"
+    ],
+    "url": "https://www.moonsighting.com/1439jmo.html",
+    "raw_note": "South Africa: Not Seen: MCW member Mr Rashid Motala from Durban reported: On the evening of Wednesday 17th January 2018, the Hilaal was NOT sighted in South Africa. Therefore Jumad-ul-Ula 1439 will commence on Friday 19t"
+  },
+  {
+    "hijri_year": 1439,
+    "hijri_month_num": 6,
+    "hijri_month_name": "Jumada al-Akhirah",
+    "conjunction_utc": "February 15, 2018 (Thursday) at 21:05 UT",
+    "decision_evening": "2018-02-16",
+    "sighted_on_29th": true,
+    "first_of_month_gregorian": "2018-02-17",
+    "observer_cities": [
+      "Bakoven",
+      "Cape Town",
+      "Durban"
+    ],
+    "url": "https://www.moonsighting.com/1439jmt.html",
+    "raw_note": "South Africa: Seen: MCW member Mr Rashid Motala from Durban reported: On the evening of Friday 16th February 2018, the Hilaal was sighted in South Africa. Sighting point was Bakoven, Cape Town. This was by an experienced"
+  },
+  {
+    "hijri_year": 1439,
+    "hijri_month_num": 7,
+    "hijri_month_name": "Rajab",
+    "conjunction_utc": "March 17, 2018 (Saturday) at 13:12 UT",
+    "decision_evening": "2018-03-17",
+    "sighted_on_29th": false,
+    "first_of_month_gregorian": "2018-03-19",
+    "observer_cities": [
+      "Durban"
+    ],
+    "url": "https://www.moonsighting.com/1439rjb.html",
+    "raw_note": "South Africa: Not Seen: MCW member Mr Rashid Motala from Durban reported: On the evening of Saturday 17th March 2018, the Hilaal was NOT sighted in South Africa. Therefore Rajab 1439 will commence on Monday 19th March 20"
+  },
+  {
+    "hijri_year": 1439,
+    "hijri_month_num": 8,
+    "hijri_month_name": "Shaban",
+    "conjunction_utc": "April 16, 2018 (Monday) at 1:57 UT",
+    "decision_evening": "2018-04-16",
+    "sighted_on_29th": false,
+    "first_of_month_gregorian": "2018-04-18",
+    "observer_cities": [
+      "Durban"
+    ],
+    "url": "https://www.moonsighting.com/1439shb.html",
+    "raw_note": "South Africa: Not Seen: MCW member Mr Rashid Motala from Durban reported: On the evening of Monday 16th April 2018, the Hilaal was NOT sighted in South Africa. Therefore Sha'baan 1439 will commence on Wednesday 18th Apri"
+  },
+  {
+    "hijri_year": 1439,
+    "hijri_month_num": 9,
+    "hijri_month_name": "Ramadan",
+    "conjunction_utc": "May 15, 2018 (Tuesday) at 11:48 UT",
+    "decision_evening": "2018-05-16",
+    "sighted_on_29th": true,
+    "first_of_month_gregorian": "2018-05-17",
+    "observer_cities": [
+      "Durban"
+    ],
+    "url": "https://www.moonsighting.com/1439rmd.html",
+    "raw_note": "South Africa: Seen: MCW member Mr Rashid Motala from Durban reported: On the evening of Wednesday 16th May 2018, the Hilaal WAS sighted in South Africa (in many locations). Therefore Ramadaan 1439 will commence on Thursd"
+  },
+  {
+    "hijri_year": 1439,
+    "hijri_month_num": 10,
+    "hijri_month_name": "Shawwal",
+    "conjunction_utc": "Wednesday June 13, 2018 at 19:43 UT",
+    "decision_evening": "2018-06-14",
+    "sighted_on_29th": true,
+    "first_of_month_gregorian": "2018-06-15",
+    "observer_cities": [
+      "Durban"
+    ],
+    "url": "https://www.moonsighting.com/1439shw.html",
+    "raw_note": "South Africa: Seen: MCW member Mr Rashid Motala from Durban reported: On the evening of Thursday 14th June 2018, the Hilaal WAS sighted in South Africa (in many locations). Therefore Shawwaal 1439 will commence on Friday"
+  },
+  {
+    "hijri_year": 1439,
+    "hijri_month_num": 11,
+    "hijri_month_name": "Dhul Qadah",
+    "conjunction_utc": "July 13, 2018 (Friday) at 2:48 UT",
+    "decision_evening": "2018-07-13",
+    "sighted_on_29th": false,
+    "first_of_month_gregorian": "2018-07-15",
+    "observer_cities": [
+      "Durban"
+    ],
+    "url": "https://www.moonsighting.com/1439zqd.html",
+    "raw_note": "South Africa: Not Seen: MCW member Mr Rashid Motala from Durban reported: On the evening of Friday 13th July 2018, the Hilaal was NOT sighted in South Africa. Therefore Zul-Qa'dah 1439 will commence on Sunday 15th July 2"
+  },
+  {
+    "hijri_year": 1439,
+    "hijri_month_num": 12,
+    "hijri_month_name": "Dhul Hijjah",
+    "conjunction_utc": "August 11, 2018 (Saturday) at 9:58 UT",
+    "decision_evening": "2018-08-12",
+    "sighted_on_29th": true,
+    "first_of_month_gregorian": "2018-08-13",
+    "observer_cities": [
+      "Durban",
+      "Witbank"
+    ],
+    "url": "https://www.moonsighting.com/1439zhj.html",
+    "raw_note": "South Africa: Seen: MCW member Mr Shakil Vayani from Witbank reported: Moon for Dhul-Hijjah was sighted in Witbank as per attached picture at exactly 6pm on Sunday 12th August 2018. Seen: MCW member Mr Rashid Motala from"
+  },
+  {
+    "hijri_year": 1440,
+    "hijri_month_num": 1,
+    "hijri_month_name": "Muharram",
+    "conjunction_utc": "September 9, 2018 (Sunday) at 18:01 UT",
+    "decision_evening": "2018-09-10",
+    "sighted_on_29th": true,
+    "first_of_month_gregorian": "2018-09-11",
+    "observer_cities": [
+      "Cape Town",
+      "Durban"
+    ],
+    "url": "https://www.moonsighting.com/1440muh.html",
+    "raw_note": "South Africa: Seen: MCW member Mr Rashid Motala from Durban reported: On the evening of Monday 10th September 2018, the Hilaal WAS sighted in South Africa. Therefore Muharram 1440 will commence on Tuesday 11th September "
+  },
+  {
+    "hijri_year": 1440,
+    "hijri_month_num": 2,
+    "hijri_month_name": "Safar",
+    "conjunction_utc": "October 9, 2018 (Tuesday) at 3:46 UT",
+    "decision_evening": "2018-10-09",
+    "sighted_on_29th": false,
+    "first_of_month_gregorian": "2018-10-11",
+    "observer_cities": [
+      "Durban"
+    ],
+    "url": "https://www.moonsighting.com/1440sfr.html",
+    "raw_note": "South Africa: Not Seen: MCW member Mr Rashid Motala from Durban reported: On the evening of Tuesday 9th October 2018, the Hilaal was NOT sighted in South Africa. Therefore Safar 1440 will commence on Thursday 11th Octobe"
+  },
+  {
+    "hijri_year": 1440,
+    "hijri_month_num": 3,
+    "hijri_month_name": "Rabi al-Awwal",
+    "conjunction_utc": "November 7, 2018 (Wednesday) at 16:02 UT",
+    "decision_evening": "2018-11-08",
+    "sighted_on_29th": true,
+    "first_of_month_gregorian": "2018-11-09",
+    "observer_cities": [
+      "Cape Town",
+      "Durban"
+    ],
+    "url": "https://www.moonsighting.com/1440rba.html",
+    "raw_note": "South Africa: Seen: MCW member Mr Rashid Motala from Durban reported: On the evening of Thursday 8th November 2018, the Hilaal WAS sighted in South Africa. Therefore Rabi-ul-Awwal 1440 will commence on Friday 9th Novembe"
+  },
+  {
+    "hijri_year": 1440,
+    "hijri_month_num": 4,
+    "hijri_month_name": "Rabi al-Thani",
+    "conjunction_utc": "December 7, 2018 (Friday) at 7:20 UT",
+    "decision_evening": "2018-12-07",
+    "sighted_on_29th": false,
+    "first_of_month_gregorian": "2018-12-09",
+    "observer_cities": [
+      "Cape Town",
+      "Durban"
+    ],
+    "url": "https://www.moonsighting.com/1440rbt.html",
+    "raw_note": "South Africa: Not Seen: MCW member Mr Rashid Motala from Durban reported: On the evening of Friday 7th December 2018, the Hilaal was NOT sighted in South Africa. Therefore Rabi-us-Thaani 1440 will commence on Sunday 9th "
+  },
+  {
+    "hijri_year": 1440,
+    "hijri_month_num": 5,
+    "hijri_month_name": "Jumada al-Ula",
+    "conjunction_utc": "January 6, 2019 (Sunday) at 1:28 UT",
+    "decision_evening": "2019-01-06",
+    "sighted_on_29th": false,
+    "first_of_month_gregorian": "2019-01-08",
+    "observer_cities": [
+      "Cape Town"
+    ],
+    "url": "https://www.moonsighting.com/1440jmo.html",
+    "raw_note": "South Africa: Not Seen: MCW member Dr Abdurrazak Ebrahim,Secretary, Crescent Observer�s Society of South Africa from Cape Town reported: The Hilaal for Jamadal Ula 1440 H was not sighted in South Africa. 1st Jamadal Ula "
+  },
+  {
+    "hijri_year": 1440,
+    "hijri_month_num": 6,
+    "hijri_month_name": "Jumada al-Akhirah",
+    "conjunction_utc": "February 4, 2019 (Monday) at 21:03 UT",
+    "decision_evening": "2019-02-05",
+    "sighted_on_29th": false,
+    "first_of_month_gregorian": "2019-02-07",
+    "observer_cities": [
+      "Cape Town",
+      "Durban"
+    ],
+    "url": "https://www.moonsighting.com/1440jmt.html",
+    "raw_note": "South Africa: Not Seen: MCW member Dr Abdurrazak Ebrahim,Secretary, Crescent Observer�s Society of South Africa from Cape Town reported: On the evening of Tuesday 5th February 2019, Moon not sighted in Southern Africa. 1"
+  },
+  {
+    "hijri_year": 1440,
+    "hijri_month_num": 7,
+    "hijri_month_name": "Rajab",
+    "conjunction_utc": "March 6, 2019 (Wednesday) at 16:04 UT",
+    "decision_evening": "2019-03-07",
+    "sighted_on_29th": false,
+    "first_of_month_gregorian": "2019-03-09",
+    "observer_cities": [
+      "Durban"
+    ],
+    "url": "https://www.moonsighting.com/1440rjb.html",
+    "raw_note": "South Africa: Not Seen: MCW member Mr Rashid Motala from Durban reported: On the evening of Thursday 7th March 2019, the Hilaal was NOT sighted in South Africa. Therefore Rajab 1440 will commence on Saturday, 9th March 2"
+  },
+  {
+    "hijri_year": 1440,
+    "hijri_month_num": 8,
+    "hijri_month_name": "Shaban",
+    "conjunction_utc": null,
+    "decision_evening": "2019-04-06",
+    "sighted_on_29th": true,
+    "first_of_month_gregorian": "2019-04-07",
+    "observer_cities": [
+      "Durban"
+    ],
+    "url": "https://www.moonsighting.com/1440shb.html",
+    "raw_note": "South Africa: Seen: MCW member Mr Rashid Motala from Durban reported: On the evening of Saturday 6th April 2019, the Hilaal WAS sighted in South Africa. Therefore Sha'baan 1440 will commence on Sunday, 7th April 2019 in "
+  },
+  {
+    "hijri_year": 1440,
+    "hijri_month_num": 9,
+    "hijri_month_name": "Ramadan",
+    "conjunction_utc": "May 4, 2019 (Saturday) at 22:47 UT",
+    "decision_evening": "2019-05-05",
+    "sighted_on_29th": false,
+    "first_of_month_gregorian": "2019-05-07",
+    "observer_cities": [
+      "Durban",
+      "Witbank"
+    ],
+    "url": "https://www.moonsighting.com/1440rmd.html",
+    "raw_note": "South Africa: Not Seen: MCW member Mr Shakil Vayani from Witbank reported: The Crescent Moon for Ramadan 1440 was NOT SEEN today Sunday 29th Sha'ban 1440 (5th May, 2019). The Sky view was clear. Therefore, 1st of day of "
+  },
+  {
+    "hijri_year": 1440,
+    "hijri_month_num": 10,
+    "hijri_month_name": "Shawwal",
+    "conjunction_utc": "June 3, 2019 (Monday) at 10:03 UT",
+    "decision_evening": "2019-06-04",
+    "sighted_on_29th": true,
+    "first_of_month_gregorian": "2019-06-05",
+    "observer_cities": [
+      "Durban"
+    ],
+    "url": "https://www.moonsighting.com/1440shw.html",
+    "raw_note": "South Africa: Seen: MCW member Mr Rashid Motala from Durban reported: On the evening of Tuesday 4th June 2019, the Hilaal WAS sighted in South Africa. Therefore Shawwaal 1440 will commence on Wednesday, 5th June 2019 in "
+  },
+  {
+    "hijri_year": 1440,
+    "hijri_month_num": 11,
+    "hijri_month_name": "Dhul Qadah",
+    "conjunction_utc": "July 2, 2019 (Tuesday) at 19:16 UT",
+    "decision_evening": "2019-07-03",
+    "sighted_on_29th": true,
+    "first_of_month_gregorian": "2019-07-04",
+    "observer_cities": [
+      "Durban",
+      "Johannesburg"
+    ],
+    "url": "https://www.moonsighting.com/1440zqd.html",
+    "raw_note": "South Africa: Seen: MCW member Mr Rashid Motala from Durban reported: On the evening of Wednesday 3rd July 2019, the Hilaal WAS sighted in South Africa (in the Johannesburg area and Northern Cape). Therefore Zul Qa'dah 1"
+  },
+  {
+    "hijri_year": 1440,
+    "hijri_month_num": 12,
+    "hijri_month_name": "Dhul Hijjah",
+    "conjunction_utc": "August 1, 2019 (Thursday) at 3:13 UT",
+    "decision_evening": "2019-08-01",
+    "sighted_on_29th": false,
+    "first_of_month_gregorian": "2019-08-03",
+    "observer_cities": [
+      "Durban"
+    ],
+    "url": "https://www.moonsighting.com/1440zhj.html",
+    "raw_note": "South Africa: Not Seen: MCW member Mr Rashid Motala from Durban reported: On the evening of Thursday 1st August 2019, the Hilaal was NOT sighted in South Africa. Therefore Zul Hijjah 1440 will commence on Saturday, 3rd A"
+  },
+  {
+    "hijri_year": 1441,
+    "hijri_month_num": 1,
+    "hijri_month_name": "Muharram",
+    "conjunction_utc": "August 30, 2019 (Friday) at 10:37 UT",
+    "decision_evening": "2019-08-31",
+    "sighted_on_29th": true,
+    "first_of_month_gregorian": "2019-09-01",
+    "observer_cities": [
+      "Cape Town",
+      "Durban"
+    ],
+    "url": "https://www.moonsighting.com/1441muh.html",
+    "raw_note": "South Africa: Seen: MCW member Mr Rashid Motala from Durban reported: On the evening of Saturday 31st August 2019, the Hilaal WAS sighted in South Africa. Therefore Muharram 1441 will commence on Sunday, 1st September 20"
+  },
+  {
+    "hijri_year": 1441,
+    "hijri_month_num": 2,
+    "hijri_month_name": "Safar",
+    "conjunction_utc": "September 28, 2019 (Saturday) at 18:26 UT",
+    "decision_evening": "2019-09-29",
+    "sighted_on_29th": true,
+    "first_of_month_gregorian": "2019-09-30",
+    "observer_cities": [
+      "Durban"
+    ],
+    "url": "https://www.moonsighting.com/1441sfr.html",
+    "raw_note": "South Africa: Seen: MCW member Mr Rashid Motala from Durban reported: On the evening of Sunday 29 September 2019, the Hilaal WAS sighted in South Africa in several locations. Therefore Safar 1441 will commence on Monday,"
+  },
+  {
+    "hijri_year": 1441,
+    "hijri_month_num": 3,
+    "hijri_month_name": "Rabi al-Awwal",
+    "conjunction_utc": "October 28, 2019 (Monday) at 3:38 UT",
+    "decision_evening": "2019-10-28",
+    "sighted_on_29th": false,
+    "first_of_month_gregorian": "2019-10-30",
+    "observer_cities": [
+      "Durban"
+    ],
+    "url": "https://www.moonsighting.com/1441rba.html",
+    "raw_note": "South Africa: Not Seen: MCW member Mr Rashid Motala from Durban reported: On the evening of Monday 28 October 2019, the Hilaal was NOT sighted in South Africa. Therefore Rabi-ul-Awwal 1441 will commence on Wednesday, 30 "
+  },
+  {
+    "hijri_year": 1441,
+    "hijri_month_num": 4,
+    "hijri_month_name": "Rabi al-Thani",
+    "conjunction_utc": "November 26, 2019 (Tuesday) at 15:06 UT",
+    "decision_evening": "2019-11-27",
+    "sighted_on_29th": true,
+    "first_of_month_gregorian": "2019-11-28",
+    "observer_cities": [
+      "Durban"
+    ],
+    "url": "https://www.moonsighting.com/1441rbt.html",
+    "raw_note": "South Africa: Seen: MCW member Mr Rashid Motala from Durban reported: On the evening of Wednesday 27 November 2019, the Hilaal WAS sighted in South Africa. Therefore Rabi-us-Thaani 1441 will commence on Thursday, 28 Nove"
+  },
+  {
+    "hijri_year": 1441,
+    "hijri_month_num": 5,
+    "hijri_month_name": "Jumada al-Ula",
+    "conjunction_utc": "December 26, 2019 (Thursday) at 5:13 UT",
+    "decision_evening": "2019-12-26",
+    "sighted_on_29th": false,
+    "first_of_month_gregorian": "2019-12-28",
+    "observer_cities": [
+      "Durban"
+    ],
+    "url": "https://www.moonsighting.com/1441jmo.html",
+    "raw_note": "South Africa: Not Seen: MCW member Mr Rashid Motala from Durban reported: On the evening of Thursday 26 December 2019, the Hilaal was NOT sighted in South Africa. Therefore Jumad-al-Ula 1441 will commence on Saturday, 28"
+  },
+  {
+    "hijri_year": 1441,
+    "hijri_month_num": 6,
+    "hijri_month_name": "Jumada al-Akhirah",
+    "conjunction_utc": "January 24, 2020 (Friday) at 21:42 UT",
+    "decision_evening": "2020-01-25",
+    "sighted_on_29th": false,
+    "first_of_month_gregorian": "2020-01-27",
+    "observer_cities": [
+      "Durban"
+    ],
+    "url": "https://www.moonsighting.com/1441jmt.html",
+    "raw_note": "South Africa: Not Seen: MCW member Mr Rashid Motala from Durban reported: On the evening of Saturday 25 January 2020, the Hilaal was NOT sighted in South Africa. Therefore Jumad-al-Aakhirah 1441 will commence on Monday, "
+  },
+  {
+    "hijri_year": 1441,
+    "hijri_month_num": 7,
+    "hijri_month_name": "Rajab",
+    "conjunction_utc": "February 23, 2020 (Sunday) at 15:32 UT",
+    "decision_evening": "2020-02-24",
+    "sighted_on_29th": true,
+    "first_of_month_gregorian": "2020-02-25",
+    "observer_cities": [
+      "Durban"
+    ],
+    "url": "https://www.moonsighting.com/1441rjb.html",
+    "raw_note": "South Africa: Seen: MCW member Mr Rashid Motala from Durban reported: n the evening of Monday 24 February 2020, the Hilaal WAS sighted in South Africa. Therefore Rajab 1441 will commence on Tuesday, 25 February 2020 in S"
+  },
+  {
+    "hijri_year": 1441,
+    "hijri_month_num": 8,
+    "hijri_month_name": "Shaban",
+    "conjunction_utc": "March 24, 2020 (Tuesday) at 9:28 UT",
+    "decision_evening": "2020-03-25",
+    "sighted_on_29th": false,
+    "first_of_month_gregorian": "2020-03-26",
+    "observer_cities": [
+      "Cape Town"
+    ],
+    "url": "https://www.moonsighting.com/1441shb.html",
+    "raw_note": "South Africa: Not Seen: MCW member Dr Abdurrazak Ebrahim,Secretary, Crescent Observer�s Society of South Africa from Cape Town reported: On Tuesday (29th Rajab 1441 / 24 March 2020) the Hilaal was not sighted and therefo"
+  },
+  {
+    "hijri_year": 1441,
+    "hijri_month_num": 9,
+    "hijri_month_name": "Ramadan",
+    "conjunction_utc": "April 23, 2020 (Thursday) at 2:26 UT",
+    "decision_evening": "2020-04-23",
+    "sighted_on_29th": false,
+    "first_of_month_gregorian": "2020-04-25",
+    "observer_cities": [
+      "Durban"
+    ],
+    "url": "https://www.moonsighting.com/1441rmd.html",
+    "raw_note": "South Africa: Not Seen: MCW member Mr Rashid Motala from Durban reported: On the evening of Thursday 23 April 2020, the Hilaal was Not sighted in South Africa. Therefore Ramadaan 1441 will commence on Saturday, 25 April "
+  },
+  {
+    "hijri_year": 1441,
+    "hijri_month_num": 10,
+    "hijri_month_name": "Shawwal",
+    "conjunction_utc": "May 22, 2020 (Friday) at 17:38 UT",
+    "decision_evening": "2020-05-23",
+    "sighted_on_29th": false,
+    "first_of_month_gregorian": "2020-05-25",
+    "observer_cities": [
+      "Durban",
+      "Rustenburg"
+    ],
+    "url": "https://www.moonsighting.com/1441shw.html",
+    "raw_note": "South Africa: Not Seen: MCW member Tehseen Raza Hamdani from Rustenburg reported: On May 23, in Rustenburg, and major parts of South Africa, the crescent was not seen tonight. The Sunni Ulama Council have issued a united"
+  },
+  {
+    "hijri_year": 1441,
+    "hijri_month_num": 11,
+    "hijri_month_name": "Dhul Qadah",
+    "conjunction_utc": "June 21, 2020 (Sunday) at 6:41 UT",
+    "decision_evening": "2020-06-22",
+    "sighted_on_29th": true,
+    "first_of_month_gregorian": "2020-06-23",
+    "observer_cities": [
+      "Durban"
+    ],
+    "url": "https://www.moonsighting.com/1441zqd.html",
+    "raw_note": "South Africa: Seen: MCW member Rashid Motala from Durban reported: On the evening of Monday 22 June 2020, the Hilaal WAS sighted in South Africa. Therefore Zul Qa'dah 1441 will commence on Tuesday, 23 June 2020 in South "
+  },
+  {
+    "hijri_year": 1441,
+    "hijri_month_num": 12,
+    "hijri_month_name": "Dhul Hijjah",
+    "conjunction_utc": "July 20, 2020 (Monday) at 17:33 UT",
+    "decision_evening": "2020-07-21",
+    "sighted_on_29th": false,
+    "first_of_month_gregorian": "2020-07-23",
+    "observer_cities": [
+      "Durban"
+    ],
+    "url": "https://www.moonsighting.com/1441zhj.html",
+    "raw_note": "South Africa: Not Seen: MCW member Rashid Motala from Durban reported: On the evening of Tuesday 21 July 2020, the Hilaal was NOT sighted in South Africa. Therefore Zul Hijjah 1441 will commence on Thursday, 23 July 2020"
+  },
+  {
+    "hijri_year": 1442,
+    "hijri_month_num": 1,
+    "hijri_month_name": "Muharram",
+    "conjunction_utc": "August 19, 2020 (Wednesday) at 2:42 UT",
+    "decision_evening": "2020-08-20",
+    "sighted_on_29th": true,
+    "first_of_month_gregorian": "2020-08-21",
+    "observer_cities": [
+      "Durban"
+    ],
+    "url": "https://www.moonsighting.com/1442muh.html",
+    "raw_note": "South Africa: Seen: MCW member Rashid Motala from Durban reported: On the evening of Thursday 20 August 2020, the Hilaal WAS sighted in South Africa. Therefore Al-Muharram 1442 will commence on Friday, 21 August 2020 in "
+  },
+  {
+    "hijri_year": 1442,
+    "hijri_month_num": 2,
+    "hijri_month_name": "Safar",
+    "conjunction_utc": "September 17, 2020 (Thursday) at 11:00 UT",
+    "decision_evening": "2020-09-18",
+    "sighted_on_29th": true,
+    "first_of_month_gregorian": "2020-09-19",
+    "observer_cities": [
+      "Durban"
+    ],
+    "url": "https://www.moonsighting.com/1442sfr.html",
+    "raw_note": "South Africa: Seen: MCW member Rashid Motala from Durban reported: On the evening of Friday, 18 September 2020, the Hilaal WAS sighted in South Africa. Therefore Safar 1442 will commence on Saturday, 19 September 2020 in"
+  },
+  {
+    "hijri_year": 1442,
+    "hijri_month_num": 3,
+    "hijri_month_name": "Rabi al-Awwal",
+    "conjunction_utc": "October 16, 2020 (Friday) at 19:31 UT",
+    "decision_evening": "2020-10-17",
+    "sighted_on_29th": true,
+    "first_of_month_gregorian": "2020-10-18",
+    "observer_cities": [
+      "Durban"
+    ],
+    "url": "https://www.moonsighting.com/1442rba.html",
+    "raw_note": "South Africa: Seen: MCW member Rashid Motala from Durban reported: On the evening of Saturday 17 October 2020, the Hilaal WAS sighted in South Africa. Therefore Rabi-ul-Awwal 1442 will commence on Sunday, 18 October 2020"
+  },
+  {
+    "hijri_year": 1442,
+    "hijri_month_num": 4,
+    "hijri_month_name": "Rabi al-Thani",
+    "conjunction_utc": "November 15, 2020 (Sunday) at 5:07 UT",
+    "decision_evening": "2020-11-15",
+    "sighted_on_29th": false,
+    "first_of_month_gregorian": "2020-11-17",
+    "observer_cities": [
+      "Durban"
+    ],
+    "url": "https://www.moonsighting.com/1442rbt.html",
+    "raw_note": "South Africa: Not Seen: MCW member Rashid Motala from Durban reported: On the evening of Sunday 15 November 2020, the Hilaal was NOT sighted in South Africa. Therefore Rabi-us-Thaani 1442 will commence on Tuesday, 17 Nov"
+  },
+  {
+    "hijri_year": 1442,
+    "hijri_month_num": 6,
+    "hijri_month_name": "Jumada al-Akhirah",
+    "conjunction_utc": "January 13, 2021 (Wednesday) at 5:00 UT",
+    "decision_evening": "2021-01-13",
+    "sighted_on_29th": false,
+    "first_of_month_gregorian": "2021-01-15",
+    "observer_cities": [
+      "Durban"
+    ],
+    "url": "https://www.moonsighting.com/1442jmt.html",
+    "raw_note": "South Africa: Not Seen: MCW member Rashid Motala from Durban reported: On the evening of Wednesday 13 January 2021, the Hilaal was NOT sighted in South Africa. Therefore Jumad-al-Aakhirah 1442 will commence on Friday, 15"
+  },
+  {
+    "hijri_year": 1442,
+    "hijri_month_num": 7,
+    "hijri_month_name": "Rajab",
+    "conjunction_utc": "February 11, 2021 (Thursday) at 19:08 UT",
+    "decision_evening": "2021-02-12",
+    "sighted_on_29th": true,
+    "first_of_month_gregorian": "2021-02-13",
+    "observer_cities": [
+      "Durban"
+    ],
+    "url": "https://www.moonsighting.com/1442rjb.html",
+    "raw_note": "South Africa: Seen: MCW member Rashid Motala from Durban reported: On the evening of Friday 12 February 2021, the Hilaal WAS sighted in South Africa. Therefore Rajab 1442 will commence on Saturday, 13 February 2021 in So"
+  },
+  {
+    "hijri_year": 1442,
+    "hijri_month_num": 8,
+    "hijri_month_name": "Shaban",
+    "conjunction_utc": "March 13, 2021 (Saturday) at 10:21 UT",
+    "decision_evening": "2021-03-13",
+    "sighted_on_29th": false,
+    "first_of_month_gregorian": "2021-03-15",
+    "observer_cities": [
+      "Durban"
+    ],
+    "url": "https://www.moonsighting.com/1442shb.html",
+    "raw_note": "South Africa: Not Seen: MCW member Rashid Motala from Durban reported: On the evening of Saturday 13 March 2021, the Hilaal was NOT sighted in South Africa. Therefore Sha'baan 1442 will commence on Monday, 15 March 2021 "
+  },
+  {
+    "hijri_year": 1442,
+    "hijri_month_num": 10,
+    "hijri_month_name": "Shawwal",
+    "conjunction_utc": "May 11, 2021 (Tuesday) at 19:00 UT",
+    "decision_evening": "2021-05-12",
+    "sighted_on_29th": false,
+    "first_of_month_gregorian": "2021-05-14",
+    "observer_cities": [
+      "Durban"
+    ],
+    "url": "https://www.moonsighting.com/1442shw.html",
+    "raw_note": "South Africa: Not Seen: MCW member Rashid Motala from Durban reported: On the evening of Wednesday 12 May 2021, the Hilaal was NOT sighted in South Africa. Therefore Shawwal 1442 will commence on Friday, 14 May 2021 in S"
+  },
+  {
+    "hijri_year": 1442,
+    "hijri_month_num": 11,
+    "hijri_month_name": "Dhul Qadah",
+    "conjunction_utc": "June 10, 2021 (Thursday) at 10:53 UT",
+    "decision_evening": "2021-06-11",
+    "sighted_on_29th": true,
+    "first_of_month_gregorian": "2021-06-12",
+    "observer_cities": [
+      "Durban",
+      "Zeerust"
+    ],
+    "url": "https://www.moonsighting.com/1442zqd.html",
+    "raw_note": "South Africa: Seen: MCW member Rashid Motala from Durban reported: On the evening of Friday 11 June 2021, the Hilaal WAS sighted in Zeerust, in northern part of South Africa. Therefore Zul Qa'dah 1442 will commence on Sa"
+  },
+  {
+    "hijri_year": 1442,
+    "hijri_month_num": 12,
+    "hijri_month_name": "Dhul Hijjah",
+    "conjunction_utc": "July 10, 2021 (Saturday) at 1:16 UT",
+    "decision_evening": "2021-07-10",
+    "sighted_on_29th": false,
+    "first_of_month_gregorian": "2021-07-12",
+    "observer_cities": [
+      "Durban"
+    ],
+    "url": "https://www.moonsighting.com/1442zhj.html",
+    "raw_note": "South Africa: Not Seen: MCW member Rashid Motala from Durban reported: On the evening of Saturday 10 July 2021, the Hilaal was NOT sighted in South Africa. Therefore Zul Hijjah 1442 will commence on Monday, 12 July 2021 "
+  },
+  {
+    "hijri_year": 1443,
+    "hijri_month_num": 1,
+    "hijri_month_name": "Muharram",
+    "conjunction_utc": "August 8, 2021 (Sunday) at 13:50 UT",
+    "decision_evening": "2021-08-09",
+    "sighted_on_29th": true,
+    "first_of_month_gregorian": "2021-08-10",
+    "observer_cities": [
+      "Durban"
+    ],
+    "url": "https://www.moonsighting.com/1443muh.html",
+    "raw_note": "South Africa: Seen: MCW member Rashid Motala from Durban reported: On the evening of Monday 09 August 2021, the Hilaal WAS sighted in South Africa. Therefore Muharram 1443 will commence on Tuesday, 10 August 2021 in Sout"
+  },
+  {
+    "hijri_year": 1443,
+    "hijri_month_num": 2,
+    "hijri_month_name": "Safar",
+    "conjunction_utc": "September 7, 2021 (Tuesday) at 0:52 UT",
+    "decision_evening": "2021-09-07",
+    "sighted_on_29th": false,
+    "first_of_month_gregorian": "2021-09-09",
+    "observer_cities": [
+      "Durban"
+    ],
+    "url": "https://www.moonsighting.com/1443sfr.html",
+    "raw_note": "South Africa: Not Seen: MCW member Keeka, Mohamed Iqbal from Pretoia reported: Due to no confirmed moonsighting in South Africa, the 1st Safar 1443 will begin on Wednesday evening (night of the 8th Sep 2021). Not Seen: M"
+  },
+  {
+    "hijri_year": 1443,
+    "hijri_month_num": 3,
+    "hijri_month_name": "Rabi al-Awwal",
+    "conjunction_utc": "October 6, 2021 (Wednesday) at 11:05 UT",
+    "decision_evening": "2021-10-07",
+    "sighted_on_29th": true,
+    "first_of_month_gregorian": "2021-10-08",
+    "observer_cities": [
+      "Durban"
+    ],
+    "url": "https://www.moonsighting.com/1443rba.html",
+    "raw_note": "South Africa: Seen: MCW member Rashid Motala from Durban reported: Notification from the Soofie Darbar (Riverside, Durban) has been received of confirmed moonsighting in South Africa on the evening of the 7th Oct 2021, h"
+  },
+  {
+    "hijri_year": 1443,
+    "hijri_month_num": 4,
+    "hijri_month_name": "Rabi al-Thani",
+    "conjunction_utc": "November 4, 2021 (Thursday) at 21:15 UT",
+    "decision_evening": "2021-11-05",
+    "sighted_on_29th": true,
+    "first_of_month_gregorian": "2021-11-06",
+    "observer_cities": [
+      "Durban"
+    ],
+    "url": "https://www.moonsighting.com/1443rbt.html",
+    "raw_note": "South Africa: Seen: MCW member Mr Rashid Motala from Durban reported: On the evening of Friday 5 November 2021, the Hilaal WAS sighted in South Africa. Therefore Rabi-ul-Aakhir 1443 will commence on Saturday, 6 November "
+  },
+  {
+    "hijri_year": 1443,
+    "hijri_month_num": 5,
+    "hijri_month_name": "Jumada al-Ula",
+    "conjunction_utc": "December 4, 2021 (Saturday) at 7:43 UT",
+    "decision_evening": "2021-12-04",
+    "sighted_on_29th": false,
+    "first_of_month_gregorian": "2021-12-06",
+    "observer_cities": [
+      "Durban",
+      "Pretoria"
+    ],
+    "url": "https://www.moonsighting.com/1443jmo.html",
+    "raw_note": "South Africa: Not Seen: MCW member Rashid Motala from Durban reported: On the evening of Saturday 4 December 2021, the Hilaal was NOT sighted in South Africa. Therefore Jumad-al-Ula 1443 will commence on Monday, 6 Decemb"
+  },
+  {
+    "hijri_year": 1443,
+    "hijri_month_num": 6,
+    "hijri_month_name": "Jumada al-Akhirah",
+    "conjunction_utc": "January 2, 2022 (Sunday) at 18:33 UT",
+    "decision_evening": "2022-01-03",
+    "sighted_on_29th": true,
+    "first_of_month_gregorian": "2022-01-04",
+    "observer_cities": [
+      "Durban",
+      "Pretoria"
+    ],
+    "url": "https://www.moonsighting.com/1443jmt.html",
+    "raw_note": "South Africa: Seen: MCW member Mr Rashid Motala from Durban reported: On the evening of Monday 3 January 2022, the Hilaal was sighted in South Africa. Therefore Jumad-al-Aakhirah 1443 will commence on Tuesday, 4 January "
+  },
+  {
+    "hijri_year": 1443,
+    "hijri_month_num": 7,
+    "hijri_month_name": "Rajab",
+    "conjunction_utc": "February 1, 2022 (Tuesday) at 5:46 UT",
+    "decision_evening": "2022-02-01",
+    "sighted_on_29th": false,
+    "first_of_month_gregorian": "2022-02-03",
+    "observer_cities": [
+      "Durban",
+      "Pretoria"
+    ],
+    "url": "https://www.moonsighting.com/1443rjb.html",
+    "raw_note": "South Africa: Not Seen: MCW member Rashid Motala from Durban reported: On the evening of Tuesday, February 1, 2022, the Hilaal was NOT sighted in South Africa. Therefore Rajab 1443 will commence on Thursday, 3 February 2"
+  },
+  {
+    "hijri_year": 1443,
+    "hijri_month_num": 8,
+    "hijri_month_name": "Shaban",
+    "conjunction_utc": "March 2, 2022 (Wednesday) at 17:35 UT",
+    "decision_evening": "2022-03-03",
+    "sighted_on_29th": true,
+    "first_of_month_gregorian": "2022-03-04",
+    "observer_cities": [
+      "Durban",
+      "Pretoria"
+    ],
+    "url": "https://www.moonsighting.com/1443shb.html",
+    "raw_note": "South Africa: Seen: MCW member Mr Rashid Motala from Durban reported: On the evening of Thursday 3 March 2022, the Hilaal WAS sighted in South Africa. Therefore Sha'baan 1443 will commence on Friday, 4 March 2022 in Sout"
+  },
+  {
+    "hijri_year": 1443,
+    "hijri_month_num": 9,
+    "hijri_month_name": "Ramadan",
+    "conjunction_utc": "Friday, April 1, 2022 at 6:24 UT",
+    "decision_evening": "2022-04-01",
+    "sighted_on_29th": false,
+    "first_of_month_gregorian": "2022-04-03",
+    "observer_cities": [
+      "Durban",
+      "Pretoria"
+    ],
+    "url": "https://www.moonsighting.com/1443rmd.html",
+    "raw_note": "South Africa: Not Seen: MCW member Rashid Motala from Durban reported: On the evening of Friday 1 April 2022, the Hilaal was NOT sighted in South Africa. Therefore Ramadaan 1443 will commence on Sunday, 3 April 2022 in S"
+  },
+  {
+    "hijri_year": 1443,
+    "hijri_month_num": 10,
+    "hijri_month_name": "Shawwal",
+    "conjunction_utc": "Saturday, April 30, 2022 at 20:28 UT",
+    "decision_evening": "2022-05-01",
+    "sighted_on_29th": false,
+    "first_of_month_gregorian": "2022-05-03",
+    "observer_cities": [
+      "Durban",
+      "Pretoria"
+    ],
+    "url": "https://www.moonsighting.com/1443shw.html",
+    "raw_note": "South Africa: Not Seen: MCW member Keeka, Mohamed Iqbal, Pretoria reported: Due to no confirmed moonsighting in South Africa tonight, 1st May 2022, the 1st Shawwal 1443 will begin after Maghrib on Monday, 2nd May 2022. T"
+  },
+  {
+    "hijri_year": 1443,
+    "hijri_month_num": 11,
+    "hijri_month_name": "Dhul Qadah",
+    "conjunction_utc": "May 30, 2022 (Monday) at 11:30 UT",
+    "decision_evening": "2022-05-31",
+    "sighted_on_29th": false,
+    "first_of_month_gregorian": "2022-06-02",
+    "observer_cities": [
+      "Durban",
+      "Pretoria"
+    ],
+    "url": "https://www.moonsighting.com/1443zqd.html",
+    "raw_note": "South Africa: Not Seen: MCW member Keeka, Mohamed Iqbal, Pretoria reported: Due to no confirmed moon sighting in South Africa this evening, Tuesday, 31 May 2022, the month of Dhul Qadah 1443 will begin after Maghrib on W"
+  },
+  {
+    "hijri_year": 1443,
+    "hijri_month_num": 12,
+    "hijri_month_name": "Dhul Hijjah",
+    "conjunction_utc": "June 29, 2022 (Wednesday) at 2:52 UT",
+    "decision_evening": "2022-06-30",
+    "sighted_on_29th": true,
+    "first_of_month_gregorian": "2022-07-01",
+    "observer_cities": [
+      "Durban",
+      "Pretoria"
+    ],
+    "url": "https://www.moonsighting.com/1443zhj.html",
+    "raw_note": "South Africa: Seen: MCW member Rashid Motala from Durban reported: On the evening of Thursday 30 June 2022, the Hilaal WAS sighted in South Africa. Therefore Zul Hijjah 1443 will commence on Friday, 1 July 2022 in South "
+  },
+  {
+    "hijri_year": 1444,
+    "hijri_month_num": 1,
+    "hijri_month_name": "Muharram",
+    "conjunction_utc": "July 28, 2022 (Thursday) at 17:55 UT",
+    "decision_evening": "2022-07-29",
+    "sighted_on_29th": false,
+    "first_of_month_gregorian": "2022-07-31",
+    "observer_cities": [
+      "Durban",
+      "Pretoria"
+    ],
+    "url": "https://www.moonsighting.com/1444muh.html",
+    "raw_note": "South Africa: Not Seen: MCW member Keeka, Mohamed Iqbal, Pretoria reported: Due to no confirmed moonsighting in South Africa tonight, Friday, 29 July 2022, the 1st Muharram 1444 will thus begin after Maghrib on Saturday,"
+  },
+  {
+    "hijri_year": 1444,
+    "hijri_month_num": 2,
+    "hijri_month_name": "Safar",
+    "conjunction_utc": "August 27, 2022 (Saturday) at 8:17 UT",
+    "decision_evening": "2022-08-28",
+    "sighted_on_29th": true,
+    "first_of_month_gregorian": "2022-08-29",
+    "observer_cities": [
+      "Durban",
+      "Pretoria"
+    ],
+    "url": "https://www.moonsighting.com/1444sfr.html",
+    "raw_note": "South Africa: Seen: MCW member Rashid Motala from Durban reported: On the evening of Sunday 28 August 2022, the Hilaal WAS sighted in South Africa. Therefore Safar 1444 will commence on Monday, 29 August 2022 in South Af"
+  },
+  {
+    "hijri_year": 1444,
+    "hijri_month_num": 3,
+    "hijri_month_name": "Rabi al-Awwal",
+    "conjunction_utc": "September 25, 2022 (Sunday) at 21:54 UT",
+    "decision_evening": "2022-09-26",
+    "sighted_on_29th": false,
+    "first_of_month_gregorian": "2022-09-28",
+    "observer_cities": [
+      "Durban",
+      "Pretoria"
+    ],
+    "url": "https://www.moonsighting.com/1444rba.html",
+    "raw_note": "South Africa: Not Seen: MCW member Keeka, Mohamed Iqbal, Pretoria reported: The moon marking the start of the month of Rabi ul Awwal 1444 was NOT sighted in South Africa tonight, Monday 26 September 2022. Thus, the month"
+  },
+  {
+    "hijri_year": 1444,
+    "hijri_month_num": 4,
+    "hijri_month_name": "Rabi al-Thani",
+    "conjunction_utc": "October 25, 2022 (Tuesday) at 10:49 UT",
+    "decision_evening": "2022-10-26",
+    "sighted_on_29th": true,
+    "first_of_month_gregorian": "2022-10-27",
+    "observer_cities": [
+      "Durban",
+      "Pretoria"
+    ],
+    "url": "https://www.moonsighting.com/1444rbt.html",
+    "raw_note": "South Africa: Seen: MCW member Keeka, Mohamed Iqbal, Pretoria reported: The moon marking the start of the month of Rabi ul Aakhir 1444 was sighted in South Africa this evening, Wed 26 Oct 2022. Seen: MCW member Rashid Mo"
+  },
+  {
+    "hijri_year": 1444,
+    "hijri_month_num": 5,
+    "hijri_month_name": "Jumada al-Ula",
+    "conjunction_utc": "November 23, 2022 (Wednesday) at 22:57 UT",
+    "decision_evening": "2022-11-24",
+    "sighted_on_29th": false,
+    "first_of_month_gregorian": "2022-11-26",
+    "observer_cities": [
+      "Durban",
+      "Pretoria"
+    ],
+    "url": "https://www.moonsighting.com/1444jmo.html",
+    "raw_note": "South Africa: Not Seen: MCW member Rashid Motala from Durban reported: On the evening of Thursday 24 November 2022, the Hilaal was NOT sighted in South Africa. Therefore Jumad-al-Ula 1444 will commence on Saturday, 26 No"
+  },
+  {
+    "hijri_year": 1444,
+    "hijri_month_num": 6,
+    "hijri_month_name": "Jumada al-Akhirah",
+    "conjunction_utc": "December 23, 2022 (Friday) at 10:17 UT",
+    "decision_evening": "2022-12-24",
+    "sighted_on_29th": true,
+    "first_of_month_gregorian": "2022-12-25",
+    "observer_cities": [
+      "Durban",
+      "Pretoria"
+    ],
+    "url": "https://www.moonsighting.com/1444jmt.html",
+    "raw_note": "South Africa: Seen: MCW member Keeka, Mohamed Iqbal, from Pretoria reported: The Hilaal for Jumad al Akhirah 1444 was sighted in South Africa this evening (24 December 2022) marking the immediate start of the month. Seen"
+  },
+  {
+    "hijri_year": 1444,
+    "hijri_month_num": 7,
+    "hijri_month_name": "Rajab",
+    "conjunction_utc": "January 21, 2023 (Saturday) at 20:53 UT",
+    "decision_evening": "2023-01-22",
+    "sighted_on_29th": true,
+    "first_of_month_gregorian": "2023-01-23",
+    "observer_cities": [
+      "Durban",
+      "Pretoria"
+    ],
+    "url": "https://www.moonsighting.com/1444rjb.html",
+    "raw_note": "South Africa: Seen: MCW member Keeka, Mohamed Iqbal, Pretoria reported: The Hilaal for Rajab 1444 was sighted in South Africa this evening (Sunday, 22 January 2023) marking the immediate start of the month of Rajab. Seen"
+  },
+  {
+    "hijri_year": 1444,
+    "hijri_month_num": 8,
+    "hijri_month_name": "Shaban",
+    "conjunction_utc": "February 20, 2023 (Monday) at 7:06 UT",
+    "decision_evening": "2023-02-20",
+    "sighted_on_29th": false,
+    "first_of_month_gregorian": "2023-02-22",
+    "observer_cities": [
+      "Durban",
+      "Pretoria"
+    ],
+    "url": "https://www.moonsighting.com/1444shb.html",
+    "raw_note": "South Africa: Not Seen: MCW member Rashid Motala from Durban reported: On the evening of Monday 20 February 2023, the Hilaal was NOT sighted in South Africa. Therefore Sha'baan 1444 will commence on Wednesday, 22 Februar"
+  },
+  {
+    "hijri_year": 1444,
+    "hijri_month_num": 9,
+    "hijri_month_name": "Ramadan",
+    "conjunction_utc": "March 21, 2023 (Tuesday) at 17:23 UT",
+    "decision_evening": "2023-03-22",
+    "sighted_on_29th": false,
+    "first_of_month_gregorian": "2023-03-24",
+    "observer_cities": [
+      "Durban",
+      "Pretoria"
+    ],
+    "url": "https://www.moonsighting.com/1444rmd.html",
+    "raw_note": "South Africa: Not Seen: MCW member Rashid Motala from Durban reported: On the evening of Wednesday 22 March 2023, the Hilaal was NOT sighted in South Africa. Therefore Ramadaan 1444 will commence on Friday, 24 March 2023"
+  },
+  {
+    "hijri_year": 1444,
+    "hijri_month_num": 10,
+    "hijri_month_name": "Shawwal",
+    "conjunction_utc": "April 20, 2023 (Thursday) at 4:12 UT",
+    "decision_evening": "2023-04-21",
+    "sighted_on_29th": true,
+    "first_of_month_gregorian": "2023-04-22",
+    "observer_cities": [
+      "Durban",
+      "Pretoria",
+      "Rustenburg"
+    ],
+    "url": "https://www.moonsighting.com/1444shw.html",
+    "raw_note": "South Africa: Seen: MCW member Rashid Motala from Durban reported: On the evening of Friday 21 April 2023, the Hilaal WAS sighted in South Africa. Therefore Shawwaal 1444 will commence on Saturday, 22 April 2023 in South"
+  },
+  {
+    "hijri_year": 1444,
+    "hijri_month_num": 11,
+    "hijri_month_name": "Dhul Qadah",
+    "conjunction_utc": "May 19, 2023 (Friday) at 15:53 UT",
+    "decision_evening": "2023-05-20",
+    "sighted_on_29th": false,
+    "first_of_month_gregorian": "2023-05-22",
+    "observer_cities": [
+      "Durban",
+      "Pretoria"
+    ],
+    "url": "https://www.moonsighting.com/1444zqd.html",
+    "raw_note": "South Africa: Not Seen: MCW member Rashid Motala from Durban reported: On the evening of Saturday 20 May 2023, the Hilaal was NOT sighted in South Africa. Therefore Zul Qa'dah 1444 will commence on Monday, 22 May 2023 in"
+  },
+  {
+    "hijri_year": 1444,
+    "hijri_month_num": 12,
+    "hijri_month_name": "Dhul Hijjah",
+    "conjunction_utc": "June 18, 2023 (Sunday) at 4:37 UT",
+    "decision_evening": "2023-06-19",
+    "sighted_on_29th": true,
+    "first_of_month_gregorian": "2023-06-20",
+    "observer_cities": [
+      "Durban"
+    ],
+    "url": "https://www.moonsighting.com/1444zhj.html",
+    "raw_note": "South Africa: Seen: MCW member Rashid Motala from Durban reported: On the evening of Monday 19 June 2023, the Hilaal WAS sighted in South Africa. Therefore Zul Hijjah 1444 will commence on Tuesday, 20 June 2023 in South "
+  },
+  {
+    "hijri_year": 1445,
+    "hijri_month_num": 2,
+    "hijri_month_name": "Safar",
+    "conjunction_utc": "August 16, 2023 (Wednesday) at 9:38 UT",
+    "decision_evening": "2023-08-17",
+    "sighted_on_29th": true,
+    "first_of_month_gregorian": "2023-08-18",
+    "observer_cities": [],
+    "url": "https://www.moonsighting.com/1445sfr.html",
+    "raw_note": "South Africa: MCW member Rashid Motala from South Africa reported: On the evening of Thursday 17 August 2023, the Hilaal WAS sighted in South Africa. Therefore Safar 1445 will commence on Friday, 18 August 2023 in South "
+  },
+  {
+    "hijri_year": 1445,
+    "hijri_month_num": 3,
+    "hijri_month_name": "Rabi al-Awwal",
+    "conjunction_utc": "September 15, 2023 (Friday) at 01:39 UT",
+    "decision_evening": "2023-09-15",
+    "sighted_on_29th": false,
+    "first_of_month_gregorian": "2023-09-17",
+    "observer_cities": [
+      "Durban"
+    ],
+    "url": "https://www.moonsighting.com/1445rba.html",
+    "raw_note": "South Africa: Not Seen: MCW member Rashid Motala from Durban reported: On the evening of Friday 15 September 2023, the Hilaal was NOT sighted in South Africa. Therefore Rabi-ul-Awwal 1445 will commence on Sunday, 17 Sept"
+  },
+  {
+    "hijri_year": 1445,
+    "hijri_month_num": 4,
+    "hijri_month_name": "Rabi al-Thani",
+    "conjunction_utc": "October 14, 2023 (Saturday) at 17:55 UT",
+    "decision_evening": "2023-10-15",
+    "sighted_on_29th": false,
+    "first_of_month_gregorian": "2023-10-17",
+    "observer_cities": [
+      "Durban",
+      "Pretoria"
+    ],
+    "url": "https://www.moonsighting.com/1445rbt.html",
+    "raw_note": "South Africa: Not Seen: MCW member Rashid Motala from Durban reported: On the evening of Sunday 15 October 2023, the Hilaal was NOT sighted in South Africa. Therefore Rabi-ul-Aakhir 1445 will commence on Tuesday, 17 Octo"
+  },
+  {
+    "hijri_year": 1445,
+    "hijri_month_num": 5,
+    "hijri_month_name": "Jumada al-Ula",
+    "conjunction_utc": "November 13, 2023 (Monday) at 9:27 UT",
+    "decision_evening": "2023-11-14",
+    "sighted_on_29th": true,
+    "first_of_month_gregorian": "2023-11-15",
+    "observer_cities": [
+      "Durban"
+    ],
+    "url": "https://www.moonsighting.com/1445jmo.html",
+    "raw_note": "South Africa: Seen: MCW member Rashid Motala from Durban reported: On the evening of Tuesday 14 November 2023, the Hilaal WAS sighted in South Africa. Therefore Jumad-al-Ula 1445 will commence on Wednesday, 15 November 2"
+  },
+  {
+    "hijri_year": 1445,
+    "hijri_month_num": 6,
+    "hijri_month_name": "Jumada al-Akhirah",
+    "conjunction_utc": "December 12, 2023 (Tuesday) at 23:32 UT",
+    "decision_evening": "2023-12-13",
+    "sighted_on_29th": false,
+    "first_of_month_gregorian": "2023-12-15",
+    "observer_cities": [
+      "Durban"
+    ],
+    "url": "https://www.moonsighting.com/1445jmt.html",
+    "raw_note": "South Africa: Not Seen: MCW member Rashid Motala from Durban reported: On the evening of Wednesday 13 December 2023, the Hilaal was NOT sighted in South Africa. Therefore Jumad-al-Aakhirah 1445 will commence on Friday, 1"
+  },
+  {
+    "hijri_year": 1445,
+    "hijri_month_num": 9,
+    "hijri_month_name": "Ramadan",
+    "conjunction_utc": "March 10, 2024 (Sunday) at 9:00 UT",
+    "decision_evening": "2024-03-11",
+    "sighted_on_29th": true,
+    "first_of_month_gregorian": "2024-03-12",
+    "observer_cities": [
+      "Pretoria"
+    ],
+    "url": "https://www.moonsighting.com/1445rmd.html",
+    "raw_note": "South Africa: Seen: MCW member Keeka, Mohamed Iqbal, Pretoria reported: Due to confirmed reports of the sighting of the moon, the 1st of Ramadaan 1445 will be on Tuesday (12 March 2024) in South Africa. The first Tarawee"
+  }
+]

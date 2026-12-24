@@ -1,21 +1,529 @@
 [
   {
-    "hijri_year": 1430,
-    "hijri_month_num": 9,
-    "hijri_month_name": "Ramadan",
-    "conjunction_utc": "August 20, 2009 (Thursday) at 10:01 UT",
-    "decision_evening": null,
-    "sighted_on_29th": null,
-    "prev_month_days": null,
-    "first_of_month_gregorian": null,
-    "eid_date_gregorian": null,
-    "observer_cities": [],
+    "hijri_year": 1419,
+    "hijri_month_num": 12,
+    "hijri_month_name": "Dhul Hijjah",
+    "conjunction_utc": null,
+    "decision_evening": "1999-03-18",
+    "sighted_on_29th": true,
+    "prev_month_days": 29,
+    "first_of_month_gregorian": "1999-03-19",
+    "eid_date_gregorian": "1999-03-28",
+    "observer_cities": [
+      "Signal Hill",
+      "Three Anchor Bay"
+    ],
     "sources": [
-      "mcw"
+      "icop"
     ],
     "cross_source_conflict": false,
     "conflict_note": "",
-    "raw_notes": "MCW: "
+    "raw_notes": "icop: South Africa: ICOP member, Mr. Hashim Salie of the Crescent Observers Society said: \"The crescent moon was sighted by 7 observers on Signal Hill and 6 at Three "
+  },
+  {
+    "hijri_year": 1421,
+    "hijri_month_num": 9,
+    "hijri_month_name": "Ramadan",
+    "conjunction_utc": null,
+    "decision_evening": "2000-11-26",
+    "sighted_on_29th": null,
+    "prev_month_days": null,
+    "first_of_month_gregorian": "2000-11-28",
+    "eid_date_gregorian": null,
+    "observer_cities": [],
+    "sources": [
+      "icop"
+    ],
+    "cross_source_conflict": false,
+    "conflict_note": "",
+    "raw_notes": "icop: South Africa: ICOP member, Mr. Hashim Salie said: \" Lots of cloud activity. No crescent was seen anywhere in South Africa. Unanomously agreed and declared that ",
+    "verified_month_days": 29
+  },
+  {
+    "hijri_year": 1421,
+    "hijri_month_num": 10,
+    "hijri_month_name": "Shawwal",
+    "conjunction_utc": null,
+    "decision_evening": "2000-12-26",
+    "sighted_on_29th": true,
+    "prev_month_days": 29,
+    "first_of_month_gregorian": "2000-12-27",
+    "eid_date_gregorian": "2000-12-27",
+    "observer_cities": [
+      "Bakoven",
+      "Cape Town",
+      "Durban",
+      "Port Elizabeth",
+      "Signal Hill"
+    ],
+    "sources": [
+      "icop"
+    ],
+    "cross_source_conflict": false,
+    "conflict_note": "",
+    "raw_notes": "icop: South Africa: ICOP member, Mr. Hashim Salie said: \" The hilaal for Shawwaal 1421 was sighted wihout much difficulty. The early observation of Venus, helped trem",
+    "verified_month_days": 30
+  },
+  {
+    "hijri_year": 1422,
+    "hijri_month_num": 9,
+    "hijri_month_name": "Ramadan",
+    "conjunction_utc": null,
+    "decision_evening": "2001-11-15",
+    "sighted_on_29th": false,
+    "prev_month_days": 30,
+    "first_of_month_gregorian": "2001-11-17",
+    "eid_date_gregorian": null,
+    "observer_cities": [
+      "Cape Town"
+    ],
+    "sources": [
+      "icop"
+    ],
+    "cross_source_conflict": false,
+    "conflict_note": "",
+    "raw_notes": "icop: South Africa: ICOP member, Mr. Hashim Salie said: \"No crescent was seen from anywhere in South Africa. Ramadaan 1422 commences on 17 November 2001 Insha-Allah. ",
+    "verified_month_days": 29
+  },
+  {
+    "hijri_year": 1422,
+    "hijri_month_num": 10,
+    "hijri_month_name": "Shawwal",
+    "conjunction_utc": null,
+    "decision_evening": "2001-12-15",
+    "sighted_on_29th": true,
+    "prev_month_days": 29,
+    "first_of_month_gregorian": "2001-12-16",
+    "eid_date_gregorian": "2001-12-16",
+    "observer_cities": [
+      "Cape Town",
+      "Johannesburg",
+      "Three Anchor Bay"
+    ],
+    "sources": [
+      "icop"
+    ],
+    "cross_source_conflict": false,
+    "conflict_note": "",
+    "raw_notes": "icop: South Africa: ICOP member, Mr. Abdurrazak Ebrahim Snr said: \"The Hilaal for Shawaal 1422 was reportedly sighted after Maghrib (Johannesburg local time - 20h 20)",
+    "verified_month_days": 30
+  },
+  {
+    "hijri_year": 1422,
+    "hijri_month_num": 12,
+    "hijri_month_name": "Dhul Hijjah",
+    "conjunction_utc": null,
+    "decision_evening": "2002-02-12",
+    "sighted_on_29th": false,
+    "prev_month_days": 30,
+    "first_of_month_gregorian": "2002-02-14",
+    "eid_date_gregorian": "2002-02-23",
+    "observer_cities": [
+      "Cape Town"
+    ],
+    "sources": [
+      "icop"
+    ],
+    "cross_source_conflict": false,
+    "conflict_note": "",
+    "raw_notes": "icop: South Africa: ICOP member, Mr. Abdurrazak Ebrahim Snr said: \"The Crescent Observers Society of Cape Town gathered at the various sighting locations this evening",
+    "verified_month_days": 30
+  },
+  {
+    "hijri_year": 1423,
+    "hijri_month_num": 9,
+    "hijri_month_name": "Ramadan",
+    "conjunction_utc": null,
+    "decision_evening": "2002-11-05",
+    "sighted_on_29th": true,
+    "prev_month_days": 29,
+    "first_of_month_gregorian": "2002-11-06",
+    "eid_date_gregorian": null,
+    "observer_cities": [
+      "Cape Town",
+      "Three Anchor Bay"
+    ],
+    "sources": [
+      "icop"
+    ],
+    "cross_source_conflict": false,
+    "conflict_note": "",
+    "raw_notes": "icop: South Africa: ICOP member, Mr. Abdurrazak Ebrahim Snr said: \"The Ramadaan Hilaal was clearly visible from Three Anchor Bay in Cape Town. It was sighted at 19h44",
+    "verified_month_days": 30
+  },
+  {
+    "hijri_year": 1423,
+    "hijri_month_num": 10,
+    "hijri_month_name": "Shawwal",
+    "conjunction_utc": null,
+    "decision_evening": "2002-12-04",
+    "sighted_on_29th": false,
+    "prev_month_days": 30,
+    "first_of_month_gregorian": "2002-12-06",
+    "eid_date_gregorian": "2002-12-06",
+    "observer_cities": [
+      "Cape Town",
+      "Three Anchor Bay"
+    ],
+    "sources": [
+      "icop"
+    ],
+    "cross_source_conflict": false,
+    "conflict_note": "",
+    "raw_notes": "icop: South Africa: ICOP member, Mr. Abdurrazak Ebrahim Snr said: \"There was no moon sighted in the whole region of southern Africa this Thursday evening and therefor",
+    "verified_month_days": 29
+  },
+  {
+    "hijri_year": 1423,
+    "hijri_month_num": 12,
+    "hijri_month_name": "Dhul Hijjah",
+    "conjunction_utc": null,
+    "decision_evening": "2003-02-01",
+    "sighted_on_29th": false,
+    "prev_month_days": 30,
+    "first_of_month_gregorian": "2003-02-03",
+    "eid_date_gregorian": "2003-02-12",
+    "observer_cities": [
+      "Cape Town"
+    ],
+    "sources": [
+      "icop"
+    ],
+    "cross_source_conflict": false,
+    "conflict_note": "",
+    "raw_notes": "icop: South Africa: ICOP member, Mr. Abdurrazak Ebrahim Snr said: \"The Hilaal was not sighted anywhere in Southern Africa on the evening of 01/02/2003. The official f",
+    "verified_month_days": 30
+  },
+  {
+    "hijri_year": 1424,
+    "hijri_month_num": 9,
+    "hijri_month_name": "Ramadan",
+    "conjunction_utc": null,
+    "decision_evening": "2003-10-26",
+    "sighted_on_29th": true,
+    "prev_month_days": 29,
+    "first_of_month_gregorian": "2003-10-27",
+    "eid_date_gregorian": null,
+    "observer_cities": [],
+    "sources": [
+      "icop"
+    ],
+    "cross_source_conflict": false,
+    "conflict_note": "",
+    "raw_notes": "icop: South Africa ICOP member Mr. Abdurrazak Ebrahim: Seen. \"The Ramadaan Hilaal was clearly visible from all sighting points in Southern Africa on this Sunday eveni",
+    "verified_month_days": 29
+  },
+  {
+    "hijri_year": 1424,
+    "hijri_month_num": 10,
+    "hijri_month_name": "Shawwal",
+    "conjunction_utc": null,
+    "decision_evening": "2003-11-24",
+    "sighted_on_29th": true,
+    "prev_month_days": 29,
+    "first_of_month_gregorian": "2003-11-25",
+    "eid_date_gregorian": "2003-11-25",
+    "observer_cities": [
+      "Bloemfontein",
+      "Cape Town",
+      "Port Elizabeth"
+    ],
+    "sources": [
+      "icop"
+    ],
+    "cross_source_conflict": false,
+    "conflict_note": "",
+    "raw_notes": "icop: South Africa ICOP member Mr. Abdurrazak Ebrahim: Seen. \"The Shawwaal Hilaal was sighted this evening (Monday, 24/11/2003) at Bloemfontein ( 1000 km north of Cap"
+  },
+  {
+    "hijri_year": 1424,
+    "hijri_month_num": 12,
+    "hijri_month_name": "Dhul Hijjah",
+    "conjunction_utc": null,
+    "decision_evening": "2004-01-22",
+    "sighted_on_29th": null,
+    "prev_month_days": null,
+    "first_of_month_gregorian": "2004-01-23",
+    "eid_date_gregorian": "2004-02-01",
+    "observer_cities": [
+      "Cape Town"
+    ],
+    "sources": [
+      "icop"
+    ],
+    "cross_source_conflict": false,
+    "conflict_note": "",
+    "raw_notes": "icop: South Africa ICOP member Dr. Abdurrazak Ebrahim: Seen. ICOP member Mr. Hashim Salie: Seen. \"Hilaal for Thil Hijjah 1424H was scene in Cape Town by numerous cres",
+    "verified_month_days": 30
+  },
+  {
+    "hijri_year": 1425,
+    "hijri_month_num": 9,
+    "hijri_month_name": "Ramadan",
+    "conjunction_utc": null,
+    "decision_evening": "2004-10-14",
+    "sighted_on_29th": false,
+    "prev_month_days": 30,
+    "first_of_month_gregorian": "2004-10-16",
+    "eid_date_gregorian": null,
+    "observer_cities": [],
+    "sources": [
+      "icop"
+    ],
+    "cross_source_conflict": false,
+    "conflict_note": "",
+    "raw_notes": "icop: South Africa ICOP member Dr. Abdurrazak Ebrahim said: Not seen. \"The moon was not sighted anywhere in Southern Africa (south of the Equator) this Thursday eveni"
+  },
+  {
+    "hijri_year": 1426,
+    "hijri_month_num": 9,
+    "hijri_month_name": "Ramadan",
+    "conjunction_utc": null,
+    "decision_evening": "2005-10-04",
+    "sighted_on_29th": true,
+    "prev_month_days": 29,
+    "first_of_month_gregorian": "2005-10-05",
+    "eid_date_gregorian": null,
+    "observer_cities": [
+      "Cape Town"
+    ],
+    "sources": [
+      "icop"
+    ],
+    "cross_source_conflict": false,
+    "conflict_note": "",
+    "raw_notes": "icop: South Africa: ICOP member Mr. Hashim Salie: \"Many muslims saw the hilaal for Ramadaan 1426 from the traditional vantage points. The hilaal was sighted above the",
+    "verified_month_days": 30
+  },
+  {
+    "hijri_year": 1426,
+    "hijri_month_num": 10,
+    "hijri_month_name": "Shawwal",
+    "conjunction_utc": null,
+    "decision_evening": "2005-11-02",
+    "sighted_on_29th": false,
+    "prev_month_days": 30,
+    "first_of_month_gregorian": "2005-11-04",
+    "eid_date_gregorian": "2005-11-04",
+    "observer_cities": [
+      "Cape Town",
+      "Three Anchor Bay"
+    ],
+    "sources": [
+      "icop"
+    ],
+    "cross_source_conflict": false,
+    "conflict_note": "",
+    "raw_notes": "icop: South Africa: ICOP member Dr. Abdurrazak Ebrahim said: \"The Shawwaal Hilaal was not sighted anywhere in Southern Africa this Wednesday [2/11/2005] evening. Ther",
+    "verified_month_days": 29
+  },
+  {
+    "hijri_year": 1426,
+    "hijri_month_num": 12,
+    "hijri_month_name": "Dhul Hijjah",
+    "conjunction_utc": null,
+    "decision_evening": "2005-12-31",
+    "sighted_on_29th": false,
+    "prev_month_days": 30,
+    "first_of_month_gregorian": "2006-01-02",
+    "eid_date_gregorian": "2006-01-11",
+    "observer_cities": [
+      "Bakoven",
+      "Cape Town"
+    ],
+    "sources": [
+      "icop"
+    ],
+    "cross_source_conflict": false,
+    "conflict_note": "",
+    "raw_notes": "icop: South Africa: ICOP member Dr. Abdurrazak Ebrahim said: \"I was at the sighting locality Bakoven. There were 8 crescent observers present. Venus was visible 10 mi",
+    "verified_month_days": 29
+  },
+  {
+    "hijri_year": 1427,
+    "hijri_month_num": 9,
+    "hijri_month_name": "Ramadan",
+    "conjunction_utc": null,
+    "decision_evening": "2006-09-23",
+    "sighted_on_29th": true,
+    "prev_month_days": 29,
+    "first_of_month_gregorian": "2006-09-24",
+    "eid_date_gregorian": null,
+    "observer_cities": [
+      "Cape Town"
+    ],
+    "sources": [
+      "icop"
+    ],
+    "cross_source_conflict": false,
+    "conflict_note": "",
+    "raw_notes": "icop: South Africa: ICOP member Dr. Abdurrazak Ebrahim said: \"The Ramadaan Hilaal was sighted this evening (Saturday, 23 September 2006) at the end of the 29 Shabaan ",
+    "verified_month_days": 30
+  },
+  {
+    "hijri_year": 1427,
+    "hijri_month_num": 10,
+    "hijri_month_name": "Shawwal",
+    "conjunction_utc": null,
+    "decision_evening": "2006-10-22",
+    "sighted_on_29th": false,
+    "prev_month_days": 30,
+    "first_of_month_gregorian": "2006-10-24",
+    "eid_date_gregorian": "2006-10-24",
+    "observer_cities": [],
+    "sources": [
+      "icop"
+    ],
+    "cross_source_conflict": false,
+    "conflict_note": "",
+    "raw_notes": "icop: South Africa: ICOP member Dr. Abdurrazak Ebrahim said: \"The Shawwaal Hilaal was not seen anywhere in Southern Africa this Sunday evening, 22 October 2006. I tri",
+    "verified_month_days": 29
+  },
+  {
+    "hijri_year": 1427,
+    "hijri_month_num": 12,
+    "hijri_month_name": "Dhul Hijjah",
+    "conjunction_utc": null,
+    "decision_evening": "2006-12-20",
+    "sighted_on_29th": false,
+    "prev_month_days": 30,
+    "first_of_month_gregorian": "2006-12-22",
+    "eid_date_gregorian": "2006-12-31",
+    "observer_cities": [],
+    "sources": [
+      "icop"
+    ],
+    "cross_source_conflict": false,
+    "conflict_note": "",
+    "raw_notes": "icop: South Africa: Not Seen: ICOP member Dr. Abdurrazak Ebrahim said: \"The Hilaal was not sighted this Wednesday evening, 20 December 2006, and the end of the 29th d",
+    "verified_month_days": 30
+  },
+  {
+    "hijri_year": 1428,
+    "hijri_month_num": 9,
+    "hijri_month_name": "Ramadan",
+    "conjunction_utc": null,
+    "decision_evening": "2007-09-11",
+    "sighted_on_29th": false,
+    "prev_month_days": 30,
+    "first_of_month_gregorian": "2007-09-13",
+    "eid_date_gregorian": null,
+    "observer_cities": [
+      "Cape Town",
+      "Johannesburg",
+      "Rustenburg"
+    ],
+    "sources": [
+      "icop"
+    ],
+    "cross_source_conflict": false,
+    "conflict_note": "",
+    "raw_notes": "icop: South Africa: Not Seen: ICOP member Dr. Abdurrazak Ebrahim said: \"Wednesday - 12 September 2007 is the 29 day of Shabaan 1428 AH in South Africa. There is an ex",
+    "verified_month_days": 30
+  },
+  {
+    "hijri_year": 1428,
+    "hijri_month_num": 10,
+    "hijri_month_name": "Shawwal",
+    "conjunction_utc": null,
+    "decision_evening": "2007-10-11",
+    "sighted_on_29th": false,
+    "prev_month_days": 30,
+    "first_of_month_gregorian": "2007-10-13",
+    "eid_date_gregorian": "2007-10-13",
+    "observer_cities": [],
+    "sources": [
+      "icop"
+    ],
+    "cross_source_conflict": false,
+    "conflict_note": "",
+    "raw_notes": "icop: South Africa: Not Seen: ICOP member Dr. Abdurrazak Ebrahim said: \"At 7.25 pm local time, the official announcement that Ramadaan will be extended to a 30 day mo",
+    "verified_month_days": 30
+  },
+  {
+    "hijri_year": 1428,
+    "hijri_month_num": 12,
+    "hijri_month_name": "Dhul Hijjah",
+    "conjunction_utc": null,
+    "decision_evening": "2007-12-10",
+    "sighted_on_29th": true,
+    "prev_month_days": 29,
+    "first_of_month_gregorian": "2007-12-11",
+    "eid_date_gregorian": "2007-12-20",
+    "observer_cities": [
+      "Cape Town"
+    ],
+    "sources": [
+      "icop"
+    ],
+    "cross_source_conflict": false,
+    "conflict_note": "",
+    "raw_notes": "icop: South Africa: Seen: ICOP member Dr. Abdurrazak Ebrahim said: \"The Hilaal was sighted from four different towns (Klerksdorp, Ligtenberg, Malopolani, and Springs)"
+  },
+  {
+    "hijri_year": 1429,
+    "hijri_month_num": 9,
+    "hijri_month_name": "Ramadan",
+    "conjunction_utc": null,
+    "decision_evening": "2008-08-31",
+    "sighted_on_29th": true,
+    "prev_month_days": 29,
+    "first_of_month_gregorian": "2008-09-01",
+    "eid_date_gregorian": null,
+    "observer_cities": [
+      "Bakoven",
+      "Cape Town",
+      "Johannesburg",
+      "Pretoria",
+      "Signal Hill"
+    ],
+    "sources": [
+      "icop"
+    ],
+    "cross_source_conflict": false,
+    "conflict_note": "",
+    "raw_notes": "icop: South Africa: Seen: ICOP member Mr. Ashraf Dockrat mentioned that he was able to see the crescent by naked eye from Pretoria. Partly Cloudy/Not Seen: ICOP membe",
+    "verified_month_days": 30
+  },
+  {
+    "hijri_year": 1429,
+    "hijri_month_num": 10,
+    "hijri_month_name": "Shawwal",
+    "conjunction_utc": null,
+    "decision_evening": "2008-09-29",
+    "sighted_on_29th": false,
+    "prev_month_days": 30,
+    "first_of_month_gregorian": "2008-10-01",
+    "eid_date_gregorian": "2008-10-01",
+    "observer_cities": [
+      "Cape Town",
+      "Signal Hill"
+    ],
+    "sources": [
+      "icop"
+    ],
+    "cross_source_conflict": false,
+    "conflict_note": "",
+    "raw_notes": "icop: South Africa: Not seen: ICOP member Dr.Abdurrazak Ebrahim Nigeria: Not seen: ICOP member Mr.Qamardeen Y Muhammad said: \"I, with company of Abu Aisha try to obse",
+    "verified_month_days": 30
+  },
+  {
+    "hijri_year": 1429,
+    "hijri_month_num": 12,
+    "hijri_month_name": "Dhul Hijjah",
+    "conjunction_utc": null,
+    "decision_evening": "2008-11-28",
+    "sighted_on_29th": true,
+    "prev_month_days": 29,
+    "first_of_month_gregorian": "2008-11-29",
+    "eid_date_gregorian": "2008-12-08",
+    "observer_cities": [],
+    "sources": [
+      "icop"
+    ],
+    "cross_source_conflict": false,
+    "conflict_note": "",
+    "raw_notes": "icop: South Africa: Seen: ICOP member Dr. Abdurrazak Ebrahim mentioned that the crescent was seen by naked eye. UK: Cloudy: ICOP member Mr. Sulayman Gani said: \" THE "
   },
   {
     "hijri_year": 1430,
@@ -32,11 +540,12 @@
       "Durban"
     ],
     "sources": [
-      "mcw"
+      "mcw",
+      "icop"
     ],
     "cross_source_conflict": false,
     "conflict_note": "",
-    "raw_notes": "MCW: MCW: South Africa: Seen: Rashid Motala (MCW member) from Durban reported: The Hilaal was sighted this evening from many locations in S. Africa. I observed it in Durban at about 18:",
+    "raw_notes": "mcw: South Africa: Seen: Rashid Motala (MCW member) from Durban reported: The Hilaal was sighted this evening from many locations in S. Africa. I observed it in Durb | icop: South Africa : Seen: Dr. Abdurrazak Ebrahim said: \"Crescent was first seen by naked-eye at LT 19h05 until it disappeared into a bank of haze at 19h14\" Bahrain :",
     "verified_month_days": 30
   },
   {
@@ -56,11 +565,13 @@
       "Signal Hill"
     ],
     "sources": [
-      "mcw"
+      "mcw",
+      "icop"
     ],
     "cross_source_conflict": false,
     "conflict_note": "",
-    "raw_notes": "MCW: MCW: South Africa: Seen: Dr. Abdurrazak Ebrahim (MCW member) from Cape Town reported: The Dhul Hijjah Hilaal was sighted by naked eye from Signal Hill and Bakoven in Cape Town this"
+    "raw_notes": "mcw: South Africa: Seen: Dr. Abdurrazak Ebrahim (MCW member) from Cape Town reported: The Dhul Hijjah Hilaal was sighted by naked eye from Signal Hill and Bakoven in | icop: South Africa 1 . Time of observation: After sunset . Seen : ICOP member Dr. Abdurrazak Ebrahim from Cape Town City in Western Cape State mentioned that the sky ",
+    "verified_month_days": 30
   },
   {
     "hijri_year": 1431,
@@ -77,11 +588,12 @@
       "Durban"
     ],
     "sources": [
-      "mcw"
+      "mcw",
+      "icop"
     ],
     "cross_source_conflict": false,
     "conflict_note": "",
-    "raw_notes": "MCW: MCW: South Africa: Not Seen: Rashid Motala (MCW member) from Durban reported: The Hilaal for Ramadhan was not sighted this evening in S. Africa. Thursday will be the 1st. Ramadhan ",
+    "raw_notes": "mcw: South Africa: Not Seen: Rashid Motala (MCW member) from Durban reported: The Hilaal for Ramadhan was not sighted this evening in S. Africa. Thursday will be the | icop: South Africa 1 . Time of observation: After sunset . Not Seen : ICOP member Dr. Abdurrazak Ebrahim from Cape Town City in Western Province State mentioned that ",
     "verified_month_days": 29
   },
   {
@@ -100,11 +612,12 @@
       "Pietermaritzburg"
     ],
     "sources": [
-      "mcw"
+      "mcw",
+      "icop"
     ],
     "cross_source_conflict": false,
     "conflict_note": "",
-    "raw_notes": "MCW: MCW: South Africa: Seen: Rashid Motala (MCW member) from Durban reported: On Sep 9, the Hilaal was sighted in many locations in S. Africa this evening. An easy sighting. Seen: Dr. ",
+    "raw_notes": "mcw: South Africa: Seen: Rashid Motala (MCW member) from Durban reported: On Sep 9, the Hilaal was sighted in many locations in S. Africa this evening. An easy sight | icop: South Africa 1 . Time of observation: After sunset . Seen by others : ICOP member Dr. Abdurrazak Ebrahim from Cape Town City in Western Province State mentioned",
     "verified_month_days": 29
   },
   {
@@ -122,11 +635,13 @@
       "Durban"
     ],
     "sources": [
-      "mcw"
+      "mcw",
+      "icop"
     ],
     "cross_source_conflict": false,
     "conflict_note": "",
-    "raw_notes": "MCW: MCW: South Africa: Not Seen: Rashid Motala (MCW member) from Durban reported: The Hilaal was not sighted this evening in Durban, S. Africa. Monday will be the 1st. Not Seen: Dr. Ab"
+    "raw_notes": "mcw: South Africa: Not Seen: Rashid Motala (MCW member) from Durban reported: The Hilaal was not sighted this evening in Durban, S. Africa. Monday will be the 1st. N | icop: South Africa 1 . Time of observation: After sunset . Not Seen : ICOP member Dr. Abdurrazak Ebrahim from Cape Town City in Western Province State mentioned that ",
+    "verified_month_days": 29
   },
   {
     "hijri_year": 1432,
@@ -143,11 +658,12 @@
       "Durban"
     ],
     "sources": [
-      "mcw"
+      "mcw",
+      "icop"
     ],
     "cross_source_conflict": false,
     "conflict_note": "",
-    "raw_notes": "MCW: MCW: South Africa: Seen: Rashid Motala (MCW member) from Durban reported: The Hilaal was sighted in many places in S. Africa on July 31, Sunday. Ramadaan Mubaruk to all. Allah Most",
+    "raw_notes": "mcw: South Africa: Seen: Rashid Motala (MCW member) from Durban reported: The Hilaal was sighted in many places in S. Africa on July 31, Sunday. Ramadaan Mubaruk to  | icop: South Africa 1 . Time of observation: After sunset . Seen : ICOP member Dr. Abdurrazak Ebrahim from Cape Town City in Western Province State mentioned that the ",
     "verified_month_days": 30
   },
   {
@@ -162,14 +678,17 @@
     "eid_date_gregorian": "2011-08-31",
     "observer_cities": [
       "Cape Town",
-      "Durban"
+      "Durban",
+      "Three Anchor Bay"
     ],
     "sources": [
-      "mcw"
+      "mcw",
+      "icop"
     ],
     "cross_source_conflict": false,
     "conflict_note": "",
-    "raw_notes": "MCW: MCW: South Africa: Not Seen (Clouds): Ammar Tahir (MCW member) from Cape Town reported: Today, Monday 29th August 2011, I, Ammar Tahir, together with 3 other Muslim brothers have g"
+    "raw_notes": "mcw: South Africa: Not Seen (Clouds): Ammar Tahir (MCW member) from Cape Town reported: Today, Monday 29th August 2011, I, Ammar Tahir, together with 3 other Muslim  | icop: South Africa 1 . Time of observation: After sunset . Not Seen : ICOP member Dr. Abdurrazak Ebrahim from Cape Town City in Western Province State mentioned that ",
+    "verified_month_days": 29
   },
   {
     "hijri_year": 1432,
@@ -186,11 +705,12 @@
       "Johannesburg"
     ],
     "sources": [
-      "mcw"
+      "mcw",
+      "icop"
     ],
     "cross_source_conflict": false,
     "conflict_note": "",
-    "raw_notes": "MCW: MCW: South Africa: Seen: Rashid Motala (MCW member) from South Africa reported: The Hilaal was sighted this evening in the Cape Town. Eid-ul-Adha will be Sunday, 6th November. May ",
+    "raw_notes": "mcw: South Africa: Seen: Rashid Motala (MCW member) from South Africa reported: The Hilaal was sighted this evening in the Cape Town. Eid-ul-Adha will be Sunday, 6th | icop: South Africa 1 . Time of observation: After sunset . Seen : ICOP member Dr. Abdurrazak Ebrahim from Cape Town City in Western Province State mentioned that the ",
     "verified_month_days": 30
   },
   {
@@ -207,11 +727,12 @@
       "Cape Town"
     ],
     "sources": [
-      "mcw"
+      "mcw",
+      "icop"
     ],
     "cross_source_conflict": false,
     "conflict_note": "",
-    "raw_notes": "MCW: MCW: South Africa: Not Seen: Ammar Tahir (MCW member) from Cape Town reported: I just returned from trying to sight the Ramadhan Hilaal by the beach front on July 19. There were 4 ",
+    "raw_notes": "mcw: South Africa: Not Seen: Ammar Tahir (MCW member) from Cape Town reported: I just returned from trying to sight the Ramadhan Hilaal by the beach front on July 19 | icop: South Africa 1 . Time of observation: After sunset . Not Seen : ICOP member Dr. Abdurrazak Ebrahim from Cape Town City in Western Cape Province State mentioned ",
     "verified_month_days": 29
   },
   {
@@ -228,11 +749,12 @@
       "Cape Town"
     ],
     "sources": [
-      "mcw"
+      "mcw",
+      "icop"
     ],
     "cross_source_conflict": false,
     "conflict_note": "",
-    "raw_notes": "MCW: MCW: South Africa: Seen: Dr. Abdurrazak Ebrahim (MCW member) from Cape Town reported: The Shawwaal Hilaal was easily visible to the naked eye this Sat. evening (end of 29th Ramadaa",
+    "raw_notes": "mcw: South Africa: Seen: Dr. Abdurrazak Ebrahim (MCW member) from Cape Town reported: The Shawwaal Hilaal was easily visible to the naked eye this Sat. evening (end  | icop: South Africa 1 . Time of observation: After sunset . Seen : ICOP member Dr. Abdurrazak Ebrahim from Cape Town City in Western Cape Province State mentioned that",
     "verified_month_days": 30
   },
   {
@@ -246,14 +768,16 @@
     "first_of_month_gregorian": "2012-10-17",
     "eid_date_gregorian": "2012-10-26",
     "observer_cities": [
+      "Cape Town",
       "Durban"
     ],
     "sources": [
-      "mcw"
+      "mcw",
+      "icop"
     ],
     "cross_source_conflict": false,
     "conflict_note": "",
-    "raw_notes": "MCW: MCW: South Africa: Seen: Rashid Motala (MCW member) from Durban reported: On Tuesday 16th October 2012, the Hilaal was sighted in S. Africa (in the Gauteng Province). Zul-Hijjah 14",
+    "raw_notes": "mcw: South Africa: Seen: Rashid Motala (MCW member) from Durban reported: On Tuesday 16th October 2012, the Hilaal was sighted in S. Africa (in the Gauteng Province) | icop: South Africa 1 . Time of observation: After sunset . Seen : ICOP member Dr. Abdurrazak Ebrahim from Cape Town City in Western Cape State mentioned that the sky ",
     "verified_month_days": 29
   },
   {
@@ -271,11 +795,12 @@
       "Durban"
     ],
     "sources": [
-      "mcw"
+      "mcw",
+      "icop"
     ],
     "cross_source_conflict": false,
     "conflict_note": "",
-    "raw_notes": "MCW: MCW: South Africa: Not Seen: Dr. Abdurrazak Ebrahim (MCW member) from Cape Town reported: On Monday, July 8, negative sighting in Southern Africa (from all areas south of the equat",
+    "raw_notes": "mcw: South Africa: Not Seen: Dr. Abdurrazak Ebrahim (MCW member) from Cape Town reported: On Monday, July 8, negative sighting in Southern Africa (from all areas sou | icop: South Africa 1 . Time of observation: After sunset . Not Seen : ICOP member Dr. Abdurrazak Ebrahim from Cape Town City in Western Cape Province State mentioned ",
     "verified_month_days": 30
   },
   {
@@ -294,11 +819,12 @@
       "Witbank"
     ],
     "sources": [
-      "mcw"
+      "mcw",
+      "icop"
     ],
     "cross_source_conflict": false,
     "conflict_note": "",
-    "raw_notes": "MCW: MCW: South Africa: Not Seen: Shakil Vayani (MCW member) from Witbank reported: At 6.15pm 7th August 2013, in Witbank, South Africa, the Moon has NOT been sighted. Not Seen: Dr. Abd",
+    "raw_notes": "mcw: South Africa: Not Seen: Shakil Vayani (MCW member) from Witbank reported: At 6.15pm 7th August 2013, in Witbank, South Africa, the Moon has NOT been sighted. No | icop: South Africa 1 . Time of observation: After sunset . Not Seen : ICOP member Dr. Abdurrazak Ebrahim from Cape Town City in Western Cape State mentioned that the ",
     "verified_month_days": 29
   },
   {
@@ -312,14 +838,16 @@
     "first_of_month_gregorian": "2013-10-07",
     "eid_date_gregorian": "2013-10-16",
     "observer_cities": [
+      "Cape Town",
       "Durban"
     ],
     "sources": [
-      "mcw"
+      "mcw",
+      "icop"
     ],
     "cross_source_conflict": false,
     "conflict_note": "",
-    "raw_notes": "MCW: MCW: South Africa: Not Seen: Rashid Motala (MCW member) from Durban reported: On the evening of Saturday 5th October 2013, the Hilaal was NOT sighted in South Africa. The 1st Zul H",
+    "raw_notes": "mcw: South Africa: Not Seen: Rashid Motala (MCW member) from Durban reported: On the evening of Saturday 5th October 2013, the Hilaal was NOT sighted in South Africa | icop: South Africa 1 . Time of observation: After sunset . Not Seen : ICOP member Mr. Hashim Salie from Cape Town City in Western Cape State mentioned that the sky wa",
     "verified_month_days": 29
   },
   {
@@ -339,11 +867,12 @@
       "Lagoon Beach"
     ],
     "sources": [
-      "mcw"
+      "mcw",
+      "icop"
     ],
     "cross_source_conflict": false,
     "conflict_note": "",
-    "raw_notes": "MCW: MCW: South Africa: Not Seen: Abdullah Salie (MCW member) from Cape Town reported: DATE OF SIGHTING EFFORT: Friday, 27 June 2014 LOCATION OF SIGHTING: Lagoon Beach, Western Cape, So",
+    "raw_notes": "mcw: South Africa: Not Seen: Abdullah Salie (MCW member) from Cape Town reported: DATE OF SIGHTING EFFORT: Friday, 27 June 2014 LOCATION OF SIGHTING: Lagoon Beach, W | icop: South Africa 1 . Time of observation: After sunset . Seen : ICOP member Dr. Abdurrazak Ebrahim from Cape Town City in Western Cape State mentioned that the sky ",
     "verified_month_days": 30
   },
   {
@@ -367,7 +896,7 @@
     ],
     "cross_source_conflict": false,
     "conflict_note": "",
-    "raw_notes": "MCW: MCW: South Africa: Not Seen: Dr. Husain Sayanvala (MCW member) from Johannesburg reported: DATE OF SIGHTING EFFORT: Sunday 27 July 2014 LOCATION OF SIGHTING: Johannesburg, Gauteng,",
+    "raw_notes": "mcw: South Africa: Not Seen: Dr. Husain Sayanvala (MCW member) from Johannesburg reported: DATE OF SIGHTING EFFORT: Sunday 27 July 2014 LOCATION OF SIGHTING: Johanne",
     "verified_month_days": 29
   },
   {
@@ -388,66 +917,74 @@
       "Witbank"
     ],
     "sources": [
-      "mcw"
+      "mcw",
+      "icop"
     ],
     "cross_source_conflict": false,
     "conflict_note": "",
-    "raw_notes": "MCW: MCW: South Africa: Not Seen: M. Choonara (MCW member) from Malabar, Port Elizabeth reported: Myself and 8 other Muslim males adults tried to sight it but couldn't. Age of moon appr",
+    "raw_notes": "mcw: South Africa: Not Seen: M. Choonara (MCW member) from Malabar, Port Elizabeth reported: Myself and 8 other Muslim males adults tried to sight it but couldn't. A | icop: South Africa 1 . Time of observation: After sunset . Not Seen : ICOP member Mr. Hashim Salie from Cape Town City in Western Cape State mentioned that the sky wa",
     "verified_month_days": 30
   },
   {
     "hijri_year": 1436,
     "hijri_month_num": 9,
     "hijri_month_name": "Ramadan",
-    "conjunction_utc": "June 16, 2015 (Tuesday) at 14:05 UT",
-    "decision_evening": null,
-    "sighted_on_29th": null,
-    "prev_month_days": null,
-    "first_of_month_gregorian": null,
+    "conjunction_utc": null,
+    "decision_evening": "2015-06-17",
+    "sighted_on_29th": true,
+    "prev_month_days": 29,
+    "first_of_month_gregorian": "2015-06-18",
     "eid_date_gregorian": null,
-    "observer_cities": [],
+    "observer_cities": [
+      "Cape Town"
+    ],
     "sources": [
-      "mcw"
+      "icop"
     ],
     "cross_source_conflict": false,
     "conflict_note": "",
-    "raw_notes": "MCW: "
+    "raw_notes": "icop: South Africa 1 . Time of observation: After sunset . Seen : ICOP member Dr. Abdurrazak Ebrahim from Cape Town City in Western Province State mentioned that the ",
+    "verified_month_days": 30
   },
   {
     "hijri_year": 1436,
     "hijri_month_num": 10,
     "hijri_month_name": "Shawwal",
-    "conjunction_utc": "July 16, 2015 (Thursday) at 1:24 UT",
-    "decision_evening": null,
-    "sighted_on_29th": null,
-    "prev_month_days": null,
-    "first_of_month_gregorian": null,
-    "eid_date_gregorian": null,
-    "observer_cities": [],
+    "conjunction_utc": null,
+    "decision_evening": "2015-07-16",
+    "sighted_on_29th": false,
+    "prev_month_days": 30,
+    "first_of_month_gregorian": "2015-07-18",
+    "eid_date_gregorian": "2015-07-18",
+    "observer_cities": [
+      "Cape Town"
+    ],
     "sources": [
-      "mcw"
+      "icop"
     ],
     "cross_source_conflict": false,
     "conflict_note": "",
-    "raw_notes": "MCW: "
+    "raw_notes": "icop: South Africa 1 . Time of observation: After sunset . Not Seen : ICOP member Dr. Abdurrazak Ebrahim from Cape Town City in Western Cape State mentioned that the "
   },
   {
     "hijri_year": 1436,
     "hijri_month_num": 12,
     "hijri_month_name": "Dhul Hijjah",
-    "conjunction_utc": "September 13, 2015 (Sunday) at 6:41 UT",
-    "decision_evening": null,
+    "conjunction_utc": null,
+    "decision_evening": "2015-09-14",
     "sighted_on_29th": null,
     "prev_month_days": null,
-    "first_of_month_gregorian": null,
-    "eid_date_gregorian": null,
-    "observer_cities": [],
+    "first_of_month_gregorian": "2015-09-15",
+    "eid_date_gregorian": "2015-09-24",
+    "observer_cities": [
+      "Cape Town"
+    ],
     "sources": [
-      "mcw"
+      "icop"
     ],
     "cross_source_conflict": false,
     "conflict_note": "",
-    "raw_notes": "MCW: "
+    "raw_notes": "icop: South Africa 1 . Time of observation: After sunset . Seen : ICOP member Dr. Abdurrazak Ebrahim from Cape Town City in Western Cape State mentioned that the sky "
   },
   {
     "hijri_year": 1438,
@@ -468,7 +1005,7 @@
     ],
     "cross_source_conflict": false,
     "conflict_note": "",
-    "raw_notes": "MCW: MCW: South Africa: Seen: MCW member Mr Rashid Motala from Durban reported: On the evening of Friday 26th May 2017, the Hilaal WAS sighted in South Africa (many locations). Therefor",
+    "raw_notes": "mcw: South Africa: Seen: MCW member Mr Rashid Motala from Durban reported: On the evening of Friday 26th May 2017, the Hilaal WAS sighted in South Africa (many locat",
     "verified_month_days": 30
   },
   {
@@ -483,15 +1020,18 @@
     "eid_date_gregorian": "2017-06-26",
     "observer_cities": [
       "Cape Town",
+      "Carolina",
       "Durban",
       "Witbank"
     ],
     "sources": [
-      "mcw"
+      "mcw",
+      "icop",
+      "icouk"
     ],
     "cross_source_conflict": false,
     "conflict_note": "",
-    "raw_notes": "MCW: MCW: South Africa: Not Seen: MCW member Mr Shakil Vayani from Witbank reported: Today, June 24, moon was not sighted in South Africa. No one in South Africa reported any sighting e",
+    "raw_notes": "mcw: South Africa: Not Seen: MCW member Mr Shakil Vayani from Witbank reported: Today, June 24, moon was not sighted in South Africa. No one in South Africa reported | icop: South Africa 1 . Time of observation: After sunset . Not Seen : ICOP member Dr. Abdurrazak Ebrahim from Cape Town City in Western Cape State mentioned that the  | icouk: South Africa Carolina Not seen after sunset : On 24 Jun 2017, ICOUK member Shaykh Suliman Gani from Carolina City in the Transvaal County (South Africa) mention",
     "verified_month_days": 29
   },
   {
@@ -514,7 +1054,7 @@
     ],
     "cross_source_conflict": false,
     "conflict_note": "",
-    "raw_notes": "MCW: MCW: South Africa: Seen: MCW member Mr Rashid Motala from Durban reported: On the evening of Tuesday 22nd August 2017, the Hilaal WAS sighted in South Africa, at many locations. Th",
+    "raw_notes": "mcw: South Africa: Seen: MCW member Mr Rashid Motala from Durban reported: On the evening of Tuesday 22nd August 2017, the Hilaal WAS sighted in South Africa, at man",
     "verified_month_days": 30
   },
   {
@@ -528,14 +1068,16 @@
     "first_of_month_gregorian": "2018-05-17",
     "eid_date_gregorian": null,
     "observer_cities": [
+      "Cape Town",
       "Durban"
     ],
     "sources": [
-      "mcw"
+      "mcw",
+      "icop"
     ],
     "cross_source_conflict": false,
     "conflict_note": "",
-    "raw_notes": "MCW: MCW: South Africa: Seen: MCW member Mr Rashid Motala from Durban reported: On the evening of Wednesday 16th May 2018, the Hilaal WAS sighted in South Africa (in many locations). Th",
+    "raw_notes": "mcw: South Africa: Seen: MCW member Mr Rashid Motala from Durban reported: On the evening of Wednesday 16th May 2018, the Hilaal WAS sighted in South Africa (in many | icop: South Africa 1 . Time of observation: After sunset . Seen : ICOP member Dr. Abdurrazak Ebrahim from Cape Town City in Western Province State mentioned that the ",
     "verified_month_days": 29
   },
   {
@@ -549,14 +1091,16 @@
     "first_of_month_gregorian": "2018-06-15",
     "eid_date_gregorian": "2018-06-15",
     "observer_cities": [
+      "Cape Town",
       "Durban"
     ],
     "sources": [
-      "mcw"
+      "mcw",
+      "icop"
     ],
     "cross_source_conflict": false,
     "conflict_note": "",
-    "raw_notes": "MCW: MCW: South Africa: Seen: MCW member Mr Rashid Motala from Durban reported: On the evening of Thursday 14th June 2018, the Hilaal WAS sighted in South Africa (in many locations). Th",
+    "raw_notes": "mcw: South Africa: Seen: MCW member Mr Rashid Motala from Durban reported: On the evening of Thursday 14th June 2018, the Hilaal WAS sighted in South Africa (in many | icop: South Africa 1 . Time of observation: After sunset . Seen : ICOP member Dr. Abdurrazak Ebrahim from Cape Town City in Western Province State mentioned that the ",
     "verified_month_days": 30
   },
   {
@@ -570,15 +1114,17 @@
     "first_of_month_gregorian": "2018-08-13",
     "eid_date_gregorian": "2018-08-22",
     "observer_cities": [
+      "Cape Town",
       "Durban",
       "Witbank"
     ],
     "sources": [
-      "mcw"
+      "mcw",
+      "icop"
     ],
     "cross_source_conflict": false,
     "conflict_note": "",
-    "raw_notes": "MCW: MCW: South Africa: Seen: MCW member Mr Shakil Vayani from Witbank reported: Moon for Dhul-Hijjah was sighted in Witbank as per attached picture at exactly 6pm on Sunday 12th August",
+    "raw_notes": "mcw: South Africa: Seen: MCW member Mr Shakil Vayani from Witbank reported: Moon for Dhul-Hijjah was sighted in Witbank as per attached picture at exactly 6pm on Sun | icop: South Africa 1 . Time of observation: After sunset . Seen by others : ICOP member Dr. Abdurrazak Ebrahim from Cape Town City in Western Cape State mentioned tha",
     "verified_month_days": 29
   },
   {
@@ -592,15 +1138,17 @@
     "first_of_month_gregorian": "2019-05-07",
     "eid_date_gregorian": null,
     "observer_cities": [
+      "Cape Town",
       "Durban",
       "Witbank"
     ],
     "sources": [
-      "mcw"
+      "mcw",
+      "icop"
     ],
     "cross_source_conflict": false,
     "conflict_note": "",
-    "raw_notes": "MCW: MCW: South Africa: Not Seen: MCW member Mr Shakil Vayani from Witbank reported: The Crescent Moon for Ramadan 1440 was NOT SEEN today Sunday 29th Sha'ban 1440 (5th May, 2019). The ",
+    "raw_notes": "mcw: South Africa: Not Seen: MCW member Mr Shakil Vayani from Witbank reported: The Crescent Moon for Ramadan 1440 was NOT SEEN today Sunday 29th Sha'ban 1440 (5th M | icop: South Africa 1 . Time of observation: After sunset . Not Seen : ICOP member Dr. Abdurrazak Ebrahim from Cape Town City in Western Cape State mentioned that the ",
     "verified_month_days": 29
   },
   {
@@ -614,14 +1162,16 @@
     "first_of_month_gregorian": "2019-06-05",
     "eid_date_gregorian": "2019-06-05",
     "observer_cities": [
+      "Cape Town",
       "Durban"
     ],
     "sources": [
-      "mcw"
+      "mcw",
+      "icop"
     ],
     "cross_source_conflict": false,
     "conflict_note": "",
-    "raw_notes": "MCW: MCW: South Africa: Seen: MCW member Mr Rashid Motala from Durban reported: On the evening of Tuesday 4th June 2019, the Hilaal WAS sighted in South Africa. Therefore Shawwaal 1440 ",
+    "raw_notes": "mcw: South Africa: Seen: MCW member Mr Rashid Motala from Durban reported: On the evening of Tuesday 4th June 2019, the Hilaal WAS sighted in South Africa. Therefore | icop: South Africa 1 . Time of observation: After sunset . Seen : ICOP member Dr. Abdurrazak Ebrahim from Cape Town City in Western Cape State mentioned that the sky ",
     "verified_month_days": 29
   },
   {
@@ -635,14 +1185,16 @@
     "first_of_month_gregorian": "2019-08-03",
     "eid_date_gregorian": "2019-08-12",
     "observer_cities": [
+      "Cape Town",
       "Durban"
     ],
     "sources": [
-      "mcw"
+      "mcw",
+      "icop"
     ],
     "cross_source_conflict": false,
     "conflict_note": "",
-    "raw_notes": "MCW: MCW: South Africa: Not Seen: MCW member Mr Rashid Motala from Durban reported: On the evening of Thursday 1st August 2019, the Hilaal was NOT sighted in South Africa. Therefore Zul",
+    "raw_notes": "mcw: South Africa: Not Seen: MCW member Mr Rashid Motala from Durban reported: On the evening of Thursday 1st August 2019, the Hilaal was NOT sighted in South Africa | icop: South Africa 1 . Time of observation: After sunset . Not Seen : ICOP member Dr. Abdurrazak Ebrahim from Cape Town City in Western Province State mentioned that ",
     "verified_month_days": 29
   },
   {
@@ -656,14 +1208,16 @@
     "first_of_month_gregorian": "2020-04-25",
     "eid_date_gregorian": null,
     "observer_cities": [
+      "Cape Town",
       "Durban"
     ],
     "sources": [
-      "mcw"
+      "mcw",
+      "icop"
     ],
     "cross_source_conflict": false,
     "conflict_note": "",
-    "raw_notes": "MCW: MCW: South Africa: Not Seen: MCW member Mr Rashid Motala from Durban reported: On the evening of Thursday 23 April 2020, the Hilaal was Not sighted in South Africa. Therefore Ramad",
+    "raw_notes": "mcw: South Africa: Not Seen: MCW member Mr Rashid Motala from Durban reported: On the evening of Thursday 23 April 2020, the Hilaal was Not sighted in South Africa.  | icop: South Africa 1 . Time of observation: After sunset . Not Seen : ICOP member Dr. Abdurrazak Ebrahim from Cape Town City in Western Cape State mentioned that the ",
     "verified_month_days": 30
   },
   {
@@ -677,15 +1231,17 @@
     "first_of_month_gregorian": "2020-05-25",
     "eid_date_gregorian": "2020-05-25",
     "observer_cities": [
+      "Cape Town",
       "Durban",
       "Rustenburg"
     ],
     "sources": [
-      "mcw"
+      "mcw",
+      "icop"
     ],
     "cross_source_conflict": false,
     "conflict_note": "",
-    "raw_notes": "MCW: MCW: South Africa: Not Seen: MCW member Tehseen Raza Hamdani from Rustenburg reported: On May 23, in Rustenburg, and major parts of South Africa, the crescent was not seen tonight.",
+    "raw_notes": "mcw: South Africa: Not Seen: MCW member Tehseen Raza Hamdani from Rustenburg reported: On May 23, in Rustenburg, and major parts of South Africa, the crescent was no | icop: South Africa 1 . Time of observation: After sunset . Not Seen : ICOP member Dr. Abdurrazak Ebrahim from Cape Town City in Western Cape State mentioned that the ",
     "verified_month_days": 29
   },
   {
@@ -706,27 +1262,8 @@
     ],
     "cross_source_conflict": false,
     "conflict_note": "",
-    "raw_notes": "MCW: MCW: South Africa: Not Seen: MCW member Rashid Motala from Durban reported: On the evening of Tuesday 21 July 2020, the Hilaal was NOT sighted in South Africa. Therefore Zul Hijjah",
+    "raw_notes": "mcw: South Africa: Not Seen: MCW member Rashid Motala from Durban reported: On the evening of Tuesday 21 July 2020, the Hilaal was NOT sighted in South Africa. There",
     "verified_month_days": 29
-  },
-  {
-    "hijri_year": 1442,
-    "hijri_month_num": 9,
-    "hijri_month_name": "Ramadan",
-    "conjunction_utc": "April 12, 2021 (Monday) at 2:31 UT",
-    "decision_evening": null,
-    "sighted_on_29th": null,
-    "prev_month_days": null,
-    "first_of_month_gregorian": null,
-    "eid_date_gregorian": null,
-    "observer_cities": [],
-    "sources": [
-      "mcw",
-      "wifaq_sa"
-    ],
-    "cross_source_conflict": false,
-    "conflict_note": "",
-    "raw_notes": "Wifaq: Calendar ramadhaan 1442 DOWNLOAD | MCW: Wifaq: Calendar ramadhaan 1442 DOWNLOAD"
   },
   {
     "hijri_year": 1442,
@@ -742,12 +1279,11 @@
       "Durban"
     ],
     "sources": [
-      "mcw",
-      "wifaq_sa"
+      "mcw"
     ],
     "cross_source_conflict": false,
     "conflict_note": "",
-    "raw_notes": "Wifaq: calendar shawwaal 1442 DOWNLOAD | MCW: Wifaq: calendar shawwaal 1442 DOWNLOAD | MCW: South Africa: Not Seen: MCW member Rashid Motala from Durban reported: On the evening of Wednesday 12 May 2021, the Hilaal was NOT sig",
+    "raw_notes": "mcw: South Africa: Not Seen: MCW member Rashid Motala from Durban reported: On the evening of Wednesday 12 May 2021, the Hilaal was NOT sighted in South Africa. Ther",
     "verified_month_days": 29
   },
   {
@@ -764,12 +1300,11 @@
       "Durban"
     ],
     "sources": [
-      "mcw",
-      "wifaq_sa"
+      "mcw"
     ],
     "cross_source_conflict": false,
     "conflict_note": "",
-    "raw_notes": "Wifaq: Calendar Zhul hijjah 1442 final DOWNLOAD | MCW: Wifaq: Calendar Zhul hijjah 1442 final DOWNLOAD | MCW: South Africa: Not Seen: MCW member Rashid Motala from Durban reported: On the evening of Saturday 10 July 2021, the Hilaal wa",
+    "raw_notes": "mcw: South Africa: Not Seen: MCW member Rashid Motala from Durban reported: On the evening of Saturday 10 July 2021, the Hilaal was NOT sighted in South Africa. Ther",
     "verified_month_days": 29
   },
   {
@@ -787,12 +1322,12 @@
       "Pretoria"
     ],
     "sources": [
-      "mcw",
-      "wifaq_sa"
+      "wifaq_sa",
+      "mcw"
     ],
     "cross_source_conflict": false,
     "conflict_note": "",
-    "raw_notes": "Wifaq: Hilāl Announcement There being NO confirmed reports of Moonsighting, Wifaqul Ulama SA has determined the first of Ramadhaan in South Africa to be on Sunday (3 April 2022). The firs | MCW: Wifaq: Hilāl Announcement There being NO confirmed reports of Moonsighting, Wifaqul Ulama SA has determined the first of Ramadhaan in South Africa to be on Sunday (3 April 2022). T",
+    "raw_notes": "wifaq_sa: Hilāl Announcement There being NO confirmed reports of Moonsighting, Wifaqul Ulama SA has determined the first of Ramadhaan in South Africa to be on Sunday (3 A | mcw: South Africa: Not Seen: MCW member Rashid Motala from Durban reported: On the evening of Friday 1 April 2022, the Hilaal was NOT sighted in South Africa. Theref",
     "verified_month_days": 30
   },
   {
@@ -810,12 +1345,12 @@
       "Pretoria"
     ],
     "sources": [
-      "mcw",
-      "wifaq_sa"
+      "wifaq_sa",
+      "mcw"
     ],
     "cross_source_conflict": false,
     "conflict_note": "",
-    "raw_notes": "Wifaq: Hilāl Announcement There being NO confirmed reports of Moonsighting, Wifaqul Ulama SA has determined the first of Shawwāl in South Africa to be on Tuesday (3 May 2022). Eid ul Fitr | MCW: Wifaq: Hilāl Announcement There being NO confirmed reports of Moonsighting, Wifaqul Ulama SA has determined the first of Shawwāl in South Africa to be on Tuesday (3 May 2022). Eid ",
+    "raw_notes": "wifaq_sa: Hilāl Announcement There being NO confirmed reports of Moonsighting, Wifaqul Ulama SA has determined the first of Shawwāl in South Africa to be on Tuesday (3 Ma | mcw: South Africa: Not Seen: MCW member Keeka, Mohamed Iqbal, Pretoria reported: Due to no confirmed moonsighting in South Africa tonight, 1st May 2022, the 1st Shaw",
     "verified_month_days": 30
   },
   {
@@ -833,12 +1368,13 @@
       "Pretoria"
     ],
     "sources": [
+      "wifaq_sa",
       "mcw",
-      "wifaq_sa"
+      "hilalwatch_za"
     ],
     "cross_source_conflict": false,
     "conflict_note": "",
-    "raw_notes": "Wifaq: Subsequent to confirmed reports of Moonsighting, Wifaqul Ulama SA has determined that the 1st of Zhul Hijjah 1443 in South Africa will be on Friday (1 July 2022). Eid ul Adha will  | MCW: Wifaq: Subsequent to confirmed reports of Moonsighting, Wifaqul Ulama SA has determined that the 1st of Zhul Hijjah 1443 in South Africa will be on Friday (1 July 2022). Eid ul Adh",
+    "raw_notes": "wifaq_sa: Subsequent to confirmed reports of Moonsighting, Wifaqul Ulama SA has determined that the 1st of Zhul Hijjah 1443 in South Africa will be on Friday (1 July 2022 | mcw: South Africa: Seen: MCW member Rashid Motala from Durban reported: On the evening of Thursday 30 June 2022, the Hilaal WAS sighted in South Africa. Therefore Zu | hilalwatch_za: HilalWatchZA override 2022-06-29: day=29 (2022-06-30), prev_len=29d",
     "verified_month_days": 30
   },
   {
@@ -856,12 +1392,12 @@
       "Pretoria"
     ],
     "sources": [
-      "mcw",
-      "wifaq_sa"
+      "wifaq_sa",
+      "mcw"
     ],
     "cross_source_conflict": false,
     "conflict_note": "",
-    "raw_notes": "Wifaq: Hilāl Announcement There being NO confirmed reports of Moonsighting, Wifaqul Ulama SA has determined the first of Ramadhaan 1444 in South Africa to be on Friday (24 March 2023). Th | MCW: Wifaq: Hilāl Announcement There being NO confirmed reports of Moonsighting, Wifaqul Ulama SA has determined the first of Ramadhaan 1444 in South Africa to be on Friday (24 March 20",
+    "raw_notes": "wifaq_sa: Hilāl Announcement There being NO confirmed reports of Moonsighting, Wifaqul Ulama SA has determined the first of Ramadhaan 1444 in South Africa to be on Friday | mcw: South Africa: Not Seen: MCW member Rashid Motala from Durban reported: On the evening of Wednesday 22 March 2023, the Hilaal was NOT sighted in South Africa. Th",
     "verified_month_days": 29
   },
   {
@@ -880,12 +1416,13 @@
       "Rustenburg"
     ],
     "sources": [
+      "wifaq_sa",
       "mcw",
-      "wifaq_sa"
+      "hilalwatch_za"
     ],
     "cross_source_conflict": false,
     "conflict_note": "",
-    "raw_notes": "Wifaq: Hilāl Announcement Subsequent to confirming reports of Moonsighting, Wifaqul Ulama SA has determined that the 1st of Shawwaal 1444 in South Africa will be on Saturday (22 April 202 | MCW: Wifaq: Hilāl Announcement Subsequent to confirming reports of Moonsighting, Wifaqul Ulama SA has determined that the 1st of Shawwaal 1444 in South Africa will be on Saturday (22 Ap",
+    "raw_notes": "wifaq_sa: Hilāl Announcement Subsequent to confirming reports of Moonsighting, Wifaqul Ulama SA has determined that the 1st of Shawwaal 1444 in South Africa will be on Sa | mcw: South Africa: Seen: MCW member Rashid Motala from Durban reported: On the evening of Friday 21 April 2023, the Hilaal WAS sighted in South Africa. Therefore Sha | hilalwatch_za: HilalWatchZA override 2023-04-20: day=29 (2023-04-21), prev_len=29d",
     "verified_month_days": 30
   },
   {
@@ -902,12 +1439,12 @@
       "Durban"
     ],
     "sources": [
-      "mcw",
-      "wifaq_sa"
+      "wifaq_sa",
+      "mcw"
     ],
     "cross_source_conflict": false,
     "conflict_note": "",
-    "raw_notes": "Wifaq: Subsequent to confirmed reports of Moonsighting, Wifaqul Ulama SA has determined that the 1st of Zhul Hijjah 1444 in South Africa will be on Tuesday (20 June 2023). Eid ul Adha wil | MCW: Wifaq: Subsequent to confirmed reports of Moonsighting, Wifaqul Ulama SA has determined that the 1st of Zhul Hijjah 1444 in South Africa will be on Tuesday (20 June 2023). Eid ul A",
+    "raw_notes": "wifaq_sa: Subsequent to confirmed reports of Moonsighting, Wifaqul Ulama SA has determined that the 1st of Zhul Hijjah 1444 in South Africa will be on Tuesday (20 June 20 | mcw: South Africa: Seen: MCW member Rashid Motala from Durban reported: On the evening of Monday 19 June 2023, the Hilaal WAS sighted in South Africa. Therefore Zul ",
     "verified_month_days": 30
   },
   {
@@ -924,19 +1461,20 @@
       "Pretoria"
     ],
     "sources": [
+      "wifaq_sa",
       "mcw",
-      "wifaq_sa"
+      "hilalwatch_za"
     ],
     "cross_source_conflict": false,
     "conflict_note": "",
-    "raw_notes": "Wifaq: Hilāl Announcement Subsequent to confirmed reports of Moonsighting, Wifaqul Ulama SA has determined the first of Ramadhaan 1445 in South Africa to be on Tuesday (12 March 2024). Th | MCW: Wifaq: Hilāl Announcement Subsequent to confirmed reports of Moonsighting, Wifaqul Ulama SA has determined the first of Ramadhaan 1445 in South Africa to be on Tuesday (12 March 20",
+    "raw_notes": "wifaq_sa: Hilāl Announcement Subsequent to confirmed reports of Moonsighting, Wifaqul Ulama SA has determined the first of Ramadhaan 1445 in South Africa to be on Tuesday | mcw: South Africa: Seen: MCW member Keeka, Mohamed Iqbal, Pretoria reported: Due to confirmed reports of the sighting of the moon, the 1st of Ramadaan 1445 will be o | hilalwatch_za: HilalWatchZA override 2024-03-10: day=29 (2024-03-11), prev_len=29d",
     "verified_month_days": 30
   },
   {
     "hijri_year": 1445,
     "hijri_month_num": 10,
     "hijri_month_name": "Shawwal",
-    "conjunction_utc": "April 8, 2024 (Monday) at 18:21 UT",
+    "conjunction_utc": null,
     "decision_evening": "2024-04-09",
     "sighted_on_29th": false,
     "prev_month_days": 30,
@@ -944,19 +1482,18 @@
     "eid_date_gregorian": "2024-04-11",
     "observer_cities": [],
     "sources": [
-      "mcw",
       "wifaq_sa"
     ],
     "cross_source_conflict": false,
     "conflict_note": "",
-    "raw_notes": "Wifaq: Hilāl Announcement There being NO confirmed reports of Moonsighting, Wifaqul Ulama SA has determined the 1st of Shawwaal 1445 in South Africa to be on Thursday (11 April 2024). Eid | MCW: Wifaq: Hilāl Announcement There being NO confirmed reports of Moonsighting, Wifaqul Ulama SA has determined the 1st of Shawwaal 1445 in South Africa to be on Thursday (11 April 202",
+    "raw_notes": "wifaq_sa: Hilāl Announcement There being NO confirmed reports of Moonsighting, Wifaqul Ulama SA has determined the 1st of Shawwaal 1445 in South Africa to be on Thursday ",
     "verified_month_days": 29
   },
   {
     "hijri_year": 1445,
     "hijri_month_num": 12,
     "hijri_month_name": "Dhul Hijjah",
-    "conjunction_utc": "June 6, 2024 (Thursday) at 12:38 UT",
+    "conjunction_utc": null,
     "decision_evening": "2024-06-07",
     "sighted_on_29th": true,
     "prev_month_days": 29,
@@ -964,12 +1501,13 @@
     "eid_date_gregorian": "2024-06-17",
     "observer_cities": [],
     "sources": [
-      "mcw",
-      "wifaq_sa"
+      "wifaq_sa",
+      "icop",
+      "hilalwatch_za"
     ],
     "cross_source_conflict": false,
     "conflict_note": "",
-    "raw_notes": "Wifaq: Subsequent to confirmed reports of Moonsighting, Wifaqul Ulama SA has determined that the 1st of Zhul Hijjah 1445 in South Africa will be on Saturday (8 June 2024). Eid ul Adha wil | MCW: Wifaq: Subsequent to confirmed reports of Moonsighting, Wifaqul Ulama SA has determined that the 1st of Zhul Hijjah 1445 in South Africa will be on Saturday (8 June 2024). Eid ul A",
+    "raw_notes": "wifaq_sa: Subsequent to confirmed reports of Moonsighting, Wifaqul Ulama SA has determined that the 1st of Zhul Hijjah 1445 in South Africa will be on Saturday (8 June 20 | icop: ICOP official South Africa first day: 2024-06-08 | hilalwatch_za: HilalWatchZA override 2024-06-06: day=29 (2024-06-07), prev_len=29d",
     "verified_month_days": 30
   },
   {
@@ -984,11 +1522,12 @@
     "eid_date_gregorian": null,
     "observer_cities": [],
     "sources": [
-      "wifaq_sa"
+      "wifaq_sa",
+      "hilalwatch_za"
     ],
     "cross_source_conflict": false,
     "conflict_note": "",
-    "raw_notes": "Wifaq: Hilāl Announcement There being NO confirmed reports of Moonsighting, Wifaqul Ulama SA has determined the first of Ramadhaan 1446 in South Africa to be on Sunday (2 March 2025). The",
+    "raw_notes": "wifaq_sa: Hilāl Announcement There being NO confirmed reports of Moonsighting, Wifaqul Ulama SA has determined the first of Ramadhaan 1446 in South Africa to be on Sunday | hilalwatch_za: HilalWatchZA override 2025-02-28: day=29 (2025-02-28), prev_len=30d",
     "verified_month_days": 29
   },
   {
@@ -1003,11 +1542,12 @@
     "eid_date_gregorian": "2025-03-31",
     "observer_cities": [],
     "sources": [
-      "wifaq_sa"
+      "wifaq_sa",
+      "hilalwatch_za"
     ],
     "cross_source_conflict": false,
     "conflict_note": "",
-    "raw_notes": "Wifaq: Hilāl Announcement Subsequent to confirming reports of Moonsighting, Wifaqul Ulama SA has determined that the 1st of Shawwāl 1446 in South Africa will be on Monday (31 March 2025).",
+    "raw_notes": "wifaq_sa: Hilāl Announcement Subsequent to confirming reports of Moonsighting, Wifaqul Ulama SA has determined that the 1st of Shawwāl 1446 in South Africa will be on Mon | hilalwatch_za: HilalWatchZA override 2025-03-29: day=29 (2025-03-30), prev_len=29d",
     "verified_month_days": 30
   },
   {
@@ -1022,11 +1562,12 @@
     "eid_date_gregorian": "2025-06-07",
     "observer_cities": [],
     "sources": [
-      "wifaq_sa"
+      "wifaq_sa",
+      "hilalwatch_za"
     ],
     "cross_source_conflict": false,
     "conflict_note": "",
-    "raw_notes": "Wifaq: Subsequent to confirmed reports of Moonsighting, Wifaqul Ulama SA has determined that the 1st of Zhul Hijjah 1446 in South Africa will be on Thursday (29 May 2025). Eid ul Adha wil",
+    "raw_notes": "wifaq_sa: Subsequent to confirmed reports of Moonsighting, Wifaqul Ulama SA has determined that the 1st of Zhul Hijjah 1446 in South Africa will be on Thursday (29 May 20 | hilalwatch_za: HilalWatchZA override 2025-05-27: day=29 (2025-05-28), prev_len=29d",
     "verified_month_days": 29
   },
   {
@@ -1041,11 +1582,12 @@
     "eid_date_gregorian": null,
     "observer_cities": [],
     "sources": [
-      "wifaq_sa"
+      "wifaq_sa",
+      "hilalwatch_za"
     ],
     "cross_source_conflict": false,
     "conflict_note": "",
-    "raw_notes": "Wifaq: Subsequent to confirmed reports of Moonsighting, Wifaqul Ulama SA has determined that the 1st of Ramadhaan 1447 in South Africa will be on Thursday (19 February 2026). Jazākallāhu ",
+    "raw_notes": "wifaq_sa: Subsequent to confirmed reports of Moonsighting, Wifaqul Ulama SA has determined that the 1st of Ramadhaan 1447 in South Africa will be on Thursday (19 February | hilalwatch_za: HilalWatchZA override 2026-02-17: day=29 (2026-02-18), prev_len=29d",
     "verified_month_days": 30
   },
   {
@@ -1060,11 +1602,12 @@
     "eid_date_gregorian": "2026-03-21",
     "observer_cities": [],
     "sources": [
-      "wifaq_sa"
+      "wifaq_sa",
+      "hilalwatch_za"
     ],
     "cross_source_conflict": false,
     "conflict_note": "",
-    "raw_notes": "Wifaq: Hilāl Announcement There being NO confirmed reports of Moonsighting, Wifaqul Ulama SA has determined the 1st of Shawwaal 1447 in South Africa to be on Saturday (21 March 2026). Eid",
+    "raw_notes": "wifaq_sa: Hilāl Announcement There being NO confirmed reports of Moonsighting, Wifaqul Ulama SA has determined the 1st of Shawwaal 1447 in South Africa to be on Saturday  | hilalwatch_za: HilalWatchZA override 2026-03-19: day=30 (2026-03-20), prev_len=30d",
     "verified_month_days": 29
   },
   {
@@ -1083,7 +1626,7 @@
     ],
     "cross_source_conflict": false,
     "conflict_note": "",
-    "raw_notes": "Wifaq: Hilāl Announcement There being NO confirmed reports of Moonsighting, Wifaqul Ulama SA has determined the 1st of Zhul Hijjah 1447 in South Africa to be on Tuesday (19 May 2026). Eid",
+    "raw_notes": "wifaq_sa: Hilāl Announcement There being NO confirmed reports of Moonsighting, Wifaqul Ulama SA has determined the 1st of Zhul Hijjah 1447 in South Africa to be on Tuesda",
     "verified_month_days": 29
   }
 ]

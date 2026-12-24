@@ -1,19 +1,31 @@
-"""Fetch, parse, cross-validate, and export South African moonsighting archives,
-observation sites, and global moonsighting jurisdiction zones for whenIsEid.
+"""Fetch, isolate per source, cross-validate, and export South African moonsighting
+archives, observation sites, and global moonsighting jurisdiction zones for When is Eid.
+
+Modular per-source caches live in `data/sources/`:
+  - wifaq_sa.json       Wifaqul Ulama South Africa (wifaq.org.za, 1442–1448+ AH)
+  - hilalwatch_za.json  HilalWatchZA confirmed SA date+length overrides & GPS logs (1443–1448+ AH)
+  - icop_sa.json        IAC / ICOP South African observer reports & official starts (1419–1448 AH)
+  - mcw_sa.json         Moonsighting.com / MCW South Africa archives (1429–1445 AH)
+  - icouk_sa.json       Moon Sighting UK / ICOUK South African observer reports (1438–1439 AH+)
+
+CLI flags:
+  --live-only            Refresh live SA sources (wifaq_sa, hilalwatch_za, recent ICOP); reuse cache for others.
+  --rebuild-from-cache   No HTTP requests; rebuild master history solely from data/sources/*.json.
+  --refresh-mcw          Force re-scrape of moonsighting.com pages instead of seeding from cached JSON.
+  --exclude-source <id>  Repeatable. Omit one or more sources (e.g. --exclude-source mcw) for takedown resilience.
+  --dry-run              Run merge & validation summary without overwriting output files.
 """
 
 from __future__ import annotations
 
+import argparse
 import concurrent.futures
 import csv
 import datetime as dt
 import html as html_lib
 import json
-import os
 import re
-import sys
 import time
-import urllib.error
 import urllib.request
 from pathlib import Path
 from typing import Any
@@ -22,7 +34,17 @@ from bs4 import BeautifulSoup
 
 ROOT_DIR = Path(__file__).resolve().parent.parent
 DATA_DIR = ROOT_DIR / "data"
-USER_AGENT = "Mozilla/5.0 (Windows NT 10.0; Win64; x64) whenIsEid-research/1.0"
+SOURCES_DIR = DATA_DIR / "sources"
+USER_AGENT = "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) when-is-eid/2.0"
+
+SOURCE_PRECEDENCE = ["wifaq_sa", "mcw", "icop", "hilalwatch_za", "icouk"]
+SOURCE_FILES = {
+    "wifaq_sa": "wifaq_sa.json",
+    "hilalwatch_za": "hilalwatch_za.json",
+    "icop": "icop_sa.json",
+    "mcw": "mcw_sa.json",
+    "icouk": "icouk_sa.json",
+}
 
 HIJRI_MONTHS = [
     (1, "muh", "Muharram"),
@@ -38,6 +60,12 @@ HIJRI_MONTHS = [
     (11, "zqd", "Dhul Qadah"),
     (12, "zhj", "Dhul Hijjah"),
 ]
+
+ICOP_CODE_TO_MONTH = {
+    "muh": 1, "saf": 2, "raa": 3, "rat": 4,
+    "jua": 5, "jut": 6, "raj": 7, "sha": 8,
+    "ram": 9, "shw": 10, "kea": 11, "hej": 12,
+}
 
 MONTH_ALIASES: list[tuple[re.Pattern[str], int]] = [
     (re.compile(r"\bmuh[aā]rr?am\b", re.I), 1),
@@ -55,51 +83,52 @@ MONTH_ALIASES: list[tuple[re.Pattern[str], int]] = [
 ]
 
 MONTH_NUM_TO_NAME = {num: name for num, _, name in HIJRI_MONTHS}
-MONTH_NUM_TO_CODE = {num: code for num, code, _ in HIJRI_MONTHS}
 
 GREG_MONTHS = (
     "January|February|March|April|May|June|July|August|September|Septmber|October|November|December|"
     "Jan|Feb|Mar|Apr|Jun|Jul|Aug|Sep|Sept|Oct|Nov|Dec"
 )
 GREG_DATE_RE = re.compile(
-    rf"(?:(?P<d1>\d{{1,2}})(?:st|nd|rd|th)?\s+(?P<m1>{GREG_MONTHS})\.?\s*,?\s*(?P<y1>20\d{{2}})|"
-    rf"(?P<m2>{GREG_MONTHS})\.?\s+(?P<d2>\d{{1,2}})(?:st|nd|rd|th)?\s*,?\s*(?P<y2>20\d{{2}}))",
+    rf"(?:(?P<d1>\d{{1,2}})(?:st|nd|rd|th)?\s+(?P<m1>{GREG_MONTHS})\.?\s*,?\s*(?P<y1>(?:19|20)\d{{2}})|"
+    rf"(?P<m2>{GREG_MONTHS})\.?\s+(?P<d2>\d{{1,2}})(?:st|nd|rd|th)?\s*,?\s*(?P<y2>(?:19|20)\d{{2}}))",
     re.I,
 )
+GREG_DATE_NO_YEAR_RE = re.compile(
+    rf"(?:(?P<d1>\d{{1,2}})(?:st|nd|rd|th)?\s+(?P<m1>{GREG_MONTHS})\.?|"
+    rf"(?P<m2>{GREG_MONTHS})\.?\s+(?P<d2>\d{{1,2}})(?:st|nd|rd|th)?)",
+    re.I,
+)
+SLASH_DATE_RE = re.compile(r"\b(?P<d>\d{1,2})/(?P<m>\d{1,2})/(?P<y>(?:19|20)\d{2})\b")
 
 SA_CITIES = [
-    "Cape Town",
-    "Three Anchor Bay",
-    "Signal Hill",
-    "Bakoven",
-    "Lagoon Beach",
-    "Parow",
-    "Stellenbosch",
-    "Grabouw",
-    "Gordon's Bay",
-    "Durban",
-    "Johannesburg",
-    "Pretoria",
-    "Laudium",
-    "Azaadville",
-    "Randburg",
-    "Gqeberha",
-    "Port Elizabeth",
-    "Malabar",
-    "Witbank",
-    "eMalahleni",
-    "Rustenburg",
-    "Makhado",
-    "Louis Trichardt",
-    "Zeerust",
-    "Pietermaritzburg",
-    "Lenasia",
-    "Polokwane",
-    "Bloemfontein",
-    "Kimberley",
-    "George",
-    "Beaufort West",
+    "Cape Town", "Three Anchor Bay", "Signal Hill", "Bakoven", "Lagoon Beach",
+    "Parow", "Stellenbosch", "Grabouw", "Gordon's Bay", "Durban",
+    "Johannesburg", "Pretoria", "Laudium", "Azaadville", "Randburg",
+    "Gqeberha", "Port Elizabeth", "Malabar", "Witbank", "eMalahleni",
+    "Rustenburg", "Makhado", "Louis Trichardt", "Zeerust", "Pietermaritzburg",
+    "Lenasia", "Polokwane", "Bloemfontein", "Kimberley", "George",
+    "Beaufort West", "Carolina",
 ]
+
+ANCHOR_LUNATION = 1447 * 12 + 10  # 1447 Shawwal
+ANCHOR_START_DATE = dt.date(2026, 3, 20)
+SYNODIC_DAYS = 29.530588853
+
+
+def approx_month_start(hy: int, mnum: int) -> dt.date:
+    """Estimate Gregorian 1st of Hijri (hy, mnum) within ~±2 days."""
+    delta_lun = (hy * 12 + mnum) - ANCHOR_LUNATION
+    return ANCHOR_START_DATE + dt.timedelta(days=round(delta_lun * SYNODIC_DAYS))
+
+
+def is_plausible_date(iso_str: str | None, hy: int, mnum: int, max_days: int = 5) -> bool:
+    if not iso_str:
+        return False
+    try:
+        d = dt.date.fromisoformat(iso_str)
+    except ValueError:
+        return False
+    return abs((d - approx_month_start(hy, mnum)).days) <= max_days
 
 
 def http_get(url: str, timeout: int = 20, retries: int = 1) -> tuple[bytes, dict[str, str]]:
@@ -118,28 +147,58 @@ def http_get(url: str, timeout: int = 20, retries: int = 1) -> tuple[bytes, dict
     raise RuntimeError(f"Failed GET {url}: {last_err}")
 
 
-def parse_greg_date(text: str) -> str | None:
-    """Parse the first Gregorian date in text into ISO YYYY-MM-DD."""
-    m = GREG_DATE_RE.search(text)
-    if not m:
-        return None
-    if m.group("d1"):
-        day_s, mon_s, yr_s = m.group("d1"), m.group("m1"), m.group("y1")
-    else:
-        day_s, mon_s, yr_s = m.group("d2"), m.group("m2"), m.group("y2")
+def _parse_month_token(mon_s: str) -> int | None:
     mon_norm = mon_s.rstrip(".").lower()
     if mon_norm in ("sept", "septmber"):
         mon_norm = "sep"
-    for fmt in ("%d %B %Y", "%d %b %Y"):
+    for fmt in ("%B", "%b"):
         try:
-            return dt.datetime.strptime(f"{int(day_s)} {mon_norm} {yr_s}", fmt).strftime("%Y-%m-%d")
+            return dt.datetime.strptime(mon_norm, fmt).month
         except ValueError:
             continue
     return None
 
 
+def parse_greg_date(text: str, infer_near: dt.date | None = None) -> str | None:
+    """Parse the first Gregorian date in text into ISO YYYY-MM-DD (optionally inferring year)."""
+    m = GREG_DATE_RE.search(text)
+    if m:
+        day_s = m.group("d1") or m.group("d2")
+        mon_s = m.group("m1") or m.group("m2")
+        yr_s = m.group("y1") or m.group("y2")
+        mon_i = _parse_month_token(mon_s)
+        if mon_i:
+            try:
+                return dt.date(int(yr_s), mon_i, int(day_s)).isoformat()
+            except ValueError:
+                pass
+    ms = SLASH_DATE_RE.search(text)
+    if ms:
+        try:
+            return dt.date(int(ms.group("y")), int(ms.group("m")), int(ms.group("d"))).isoformat()
+        except ValueError:
+            pass
+    if infer_near is not None:
+        my = GREG_DATE_NO_YEAR_RE.search(text)
+        if my:
+            day_s = my.group("d1") or my.group("d2")
+            mon_s = my.group("m1") or my.group("m2")
+            mon_i = _parse_month_token(mon_s)
+            if mon_i:
+                best = None
+                for yr in (infer_near.year - 1, infer_near.year, infer_near.year + 1):
+                    try:
+                        cand = dt.date(yr, mon_i, int(day_s))
+                    except ValueError:
+                        continue
+                    if best is None or abs((cand - infer_near).days) < abs((best - infer_near).days):
+                        best = cand
+                if best and abs((best - infer_near).days) <= 10:
+                    return best.isoformat()
+    return None
+
+
 def parse_hijri_month(text: str) -> int | None:
-    """Normalize Hijri month name string to 1..12."""
     for pat, num in MONTH_ALIASES:
         if pat.search(text):
             return num
@@ -147,12 +206,30 @@ def parse_hijri_month(text: str) -> int | None:
 
 
 def extract_sa_cities(text: str) -> list[str]:
-    """Extract mentioned South African city/station names."""
     found = []
     for city in SA_CITIES:
         if re.search(rf"\b{re.escape(city)}\b", text, re.I):
             found.append(city)
     return found
+
+
+def save_source_cache(source_id: str, records_list: Any) -> None:
+    SOURCES_DIR.mkdir(parents=True, exist_ok=True)
+    path = SOURCES_DIR / SOURCE_FILES[source_id]
+    path.write_text(json.dumps(records_list, indent=2, ensure_ascii=False), encoding="utf-8")
+
+
+def load_source_cache(source_id: str) -> dict[tuple[int, int], dict[str, Any]]:
+    path = SOURCES_DIR / SOURCE_FILES[source_id]
+    if not path.exists():
+        return {}
+    raw = json.loads(path.read_text(encoding="utf-8"))
+    items = raw.get("decisions", []) if isinstance(raw, dict) else raw
+    out: dict[tuple[int, int], dict[str, Any]] = {}
+    for rec in items:
+        if "hijri_year" in rec and "hijri_month_num" in rec:
+            out[(int(rec["hijri_year"]), int(rec["hijri_month_num"]))] = rec
+    return out
 
 
 # ---------------------------------------------------------------------------
@@ -182,7 +259,6 @@ def fetch_wifaq_sa() -> dict[tuple[int, int], dict[str, Any]]:
     hilal_posts = fetch_wp_endpoint("https://wifaq.org.za/wp-json/wp/v2/posts?search=Hilal")
     cal_posts = fetch_wp_endpoint("https://wifaq.org.za/wp-json/wp/v2/posts?categories=162")
 
-    # Process calendars first (baseline), then Hilal announcements (more detailed + Revised overrides)
     for source_kind, posts in [("calendar", cal_posts), ("announcement", hilal_posts)]:
         for p in posts:
             title = html_lib.unescape(p["title"]["rendered"])
@@ -220,13 +296,11 @@ def fetch_wifaq_sa() -> dict[tuple[int, int], dict[str, Any]]:
                 first_day = parse_greg_date(m_start.group(1) or m_start.group(2))
             date_estimated = False
             if not first_day and sighted is not None and source_kind == "announcement":
-                # Decision evening is the 29th evening: +1 day if sighted, +2 days if not sighted
                 d_ev = dt.date.fromisoformat(post_date)
                 first_day = (d_ev + dt.timedelta(days=1 if sighted else 2)).isoformat()
                 date_estimated = True
 
             existing = records.get(key)
-            # Prefer revised announcements, or announcement over calendar
             should_replace = (
                 existing is None
                 or is_revised
@@ -240,13 +314,15 @@ def fetch_wifaq_sa() -> dict[tuple[int, int], dict[str, Any]]:
                     "decision_evening": post_date if source_kind == "announcement" else None,
                     "sighted_on_29th": sighted,
                     "first_of_month_gregorian": first_day,
+                    "observer_cities": extract_sa_cities(body),
                     "date_estimated": date_estimated,
                     "is_revised": is_revised,
                     "kind": source_kind,
                     "title": title,
                     "url": p["link"],
-                    "body_excerpt": body[:350],
+                    "raw_note": body[:350],
                 }
+    save_source_cache("wifaq_sa", [records[k] for k in sorted(records.keys())])
     return records
 
 
@@ -254,32 +330,69 @@ def fetch_wifaq_sa() -> dict[tuple[int, int], dict[str, Any]]:
 # 2. HilalWatchZA (hilalwatch.org.za/hilal-data.json)
 # ---------------------------------------------------------------------------
 
-def fetch_hilalwatch_za() -> tuple[dict[str, dict[str, Any]], dict[str, Any]]:
-    """Fetch HilalWatchZA overrides, SA sighting reports, and station metadata."""
+def fetch_hilalwatch_za(today_iso: str) -> tuple[dict[tuple[int, int], dict[str, Any]], dict[str, Any]]:
+    """Fetch HilalWatchZA confirmed SA date+length override pairs & GPS reports."""
     raw, _ = http_get("https://hilalwatch.org.za/hilal-data.json", timeout=25, retries=1)
     hw = json.loads(raw.decode("utf-8", "ignore"))
     cols = hw.get("collections", {})
 
-    # Extract SA overrides (non-prefixed or zaz_-prefixed)
-    len_overrides: dict[str, dict[str, Any]] = {}
-    date_overrides: list[dict[str, Any]] = []
+    date_ov: dict[str, dict[str, Any]] = {}
+    len_ov: dict[str, int] = {}
+    raw_len_list: dict[str, dict[str, Any]] = {}
+    raw_date_list: list[dict[str, Any]] = []
+
     for doc in cols.get("overrides", []):
         doc_id = doc["id"]
         data = doc["data"]
         if re.match(r"^(in|pk|weu|uk|eeu|me|tr|nam|sam|aus|caf|waf|eaf|naf)_", doc_id):
             continue
-        clean_id = doc_id[4:] if doc_id.startswith("zaz_") else doc_id
-        if clean_id.endswith("-len") and data.get("len") is not None:
-            start_iso = clean_id[:-4]
-            len_overrides[start_iso] = {
-                "month_start_gregorian": start_iso,
+        is_zaz = doc_id.startswith("zaz_")
+        clean_id = doc_id[4:] if is_zaz else doc_id
+        if clean_id.endswith("-len") and data.get("len") in (29, 30):
+            base = clean_id[:-4]
+            if base not in len_ov or is_zaz:
+                len_ov[base] = int(data["len"])
+            raw_len_list[base] = {
+                "month_start_gregorian": base,
                 "month_length_days": int(data["len"]),
                 "raw_id": doc_id,
             }
-        elif not clean_id.endswith("-len"):
-            date_overrides.append({"id": doc_id, "data": data})
+        elif not clean_id.endswith("-len") and "g" in data:
+            if clean_id not in date_ov or is_zaz:
+                date_ov[clean_id] = data
+            raw_date_list.append({"id": doc_id, "data": data})
 
-    # Extract SA sightings & stations
+    decisions: dict[tuple[int, int], dict[str, Any]] = {}
+    for base, dat in sorted(date_ov.items()):
+        g = dat.get("g")
+        day = dat.get("day")
+        hy = dat.get("year")
+        hm0 = dat.get("month")
+        hlen = len_ov.get(base)
+        if not (g and day is not None and hy is not None and hm0 is not None and hlen in (29, 30)):
+            continue
+        if g > today_iso:
+            continue
+        next_hy, next_hm = (int(hy) + 1, 1) if int(hm0) == 11 else (int(hy), int(hm0) + 2)
+        first_of_month = (dt.date.fromisoformat(g) + dt.timedelta(days=(hlen - int(day) + 1))).isoformat()
+        if first_of_month > today_iso:
+            continue
+        if not is_plausible_date(first_of_month, next_hy, next_hm, max_days=5):
+            continue
+        sighted = (hlen == 29)
+        decision_evening = (dt.date.fromisoformat(first_of_month) - dt.timedelta(days=1 if sighted else 2)).isoformat()
+        decisions[(next_hy, next_hm)] = {
+            "hijri_year": next_hy,
+            "hijri_month_num": next_hm,
+            "hijri_month_name": MONTH_NUM_TO_NAME[next_hm],
+            "decision_evening": decision_evening,
+            "sighted_on_29th": sighted,
+            "first_of_month_gregorian": first_of_month,
+            "observer_cities": [],
+            "url": "https://hilalwatch.org.za/",
+            "raw_note": f"HilalWatchZA override {base}: day={day} ({g}), prev_len={hlen}d",
+        }
+
     sa_reports: list[dict[str, Any]] = []
     for doc in cols.get("sightings", []):
         doc_id = doc["id"]
@@ -299,21 +412,218 @@ def fetch_hilalwatch_za() -> tuple[dict[str, dict[str, Any]], dict[str, Any]]:
 
     extra = {
         "exported": hw.get("exported"),
-        "sa_len_overrides_count": len(len_overrides),
-        "sa_date_overrides_count": len(date_overrides),
-        "date_overrides": date_overrides,
+        "sa_len_overrides_count": len(raw_len_list),
+        "sa_date_overrides_count": len(raw_date_list),
+        "decisions_count": len(decisions),
+        "decisions": [decisions[k] for k in sorted(decisions.keys())],
+        "date_overrides": raw_date_list,
         "sa_reports": sa_reports,
         "sightmod_stations": stations,
     }
-    return len_overrides, extra
+    save_source_cache("hilalwatch_za", extra)
+    # Keep legacy file for prepare_geo_data.mjs
+    with open(DATA_DIR / "hilalwatch_sa_reports.json", "w", encoding="utf-8") as f:
+        json.dump(extra, f, indent=2, ensure_ascii=False)
+    return decisions, extra
 
 
 # ---------------------------------------------------------------------------
-# 3. Moonsighting.com MCW Archives (1429 - 1445 AH)
+# 3. International Astronomical Center / ICOP (astronomycenter.net)
+# ---------------------------------------------------------------------------
+
+def _parse_icop_page(code: str, hy: int, mnum: int) -> dict[str, Any] | None:
+    url = f"https://www.astronomycenter.net/icop/{code}.html?l=en"
+    raw, _ = http_get(url, timeout=15, retries=1)
+    html_str = raw.decode("utf-8", "ignore")
+    if not re.search(r"South Africa", html_str, re.I):
+        return None
+
+    soup = BeautifulSoup(html_str, "html.parser")
+    for tag in soup(["script", "style", "select"]):
+        tag.decompose()
+    txt = re.sub(r"[ \t\r]+", " ", soup.get_text("\n"))
+    txt = re.sub(r"\n+", "\n", txt)
+    lines = [ln.strip() for ln in txt.split("\n") if ln.strip()]
+
+    approx = approx_month_start(hy, mnum)
+    # Locate the last "The OFFICIAL First Day in Different Countries" section
+    off_idx = max((i for i, l in enumerate(lines) if "the official first day" in l.lower()), default=-1)
+
+    # A. Official First Day table
+    official_fd: str | None = None
+    if off_idx != -1:
+        cur_date: str | None = None
+        weekday_hdr_re = re.compile(
+            r"^(?:Mon|Tue|Wed|Thu|Fri|Sat|Sun)[a-z]*\s*,?\s+\d{1,2}\s+[A-Za-z]+",
+            re.I,
+        )
+        for ln in lines[off_idx + 1 :]:
+            ll = ln.lower()
+            if "when to observe" in ll or "waning" in ll or "old crescent" in ll:
+                break
+            if weekday_hdr_re.match(ln) and len(ln) <= 45:
+                d_iso = parse_greg_date(ln, infer_near=approx)
+                if d_iso and is_plausible_date(d_iso, hy, mnum, max_days=5):
+                    cur_date = d_iso
+                    continue
+            if re.match(r"^(?:\d+\s*\.?\s*)?South Africa\b", ln, re.I) and cur_date:
+                official_fd = cur_date
+                break
+
+    # B. Direct South Africa Observer Reports (before official table)
+    obs_lines = lines[:off_idx] if off_idx != -1 else lines
+    obs_entries: list[dict[str, Any]] = []
+    obs_cities: list[str] = []
+    active_obs_date: str | None = None
+    obs_date_hdr_re = re.compile(
+        r"^(?:(?:Monday|Tuesday|Wednesday|Thursday|Friday|Saturday|Sunday)[a-z]*\s*,?\s*)?"
+        rf"(?:\d{{1,2}}(?:st|nd|rd|th)?\s+(?:{GREG_MONTHS})|(?:{GREG_MONTHS})\s+\d{{1,2}}(?:st|nd|rd|th)?)"
+        r"(?:\s*,?\s*(?:19|20)\d{2})?\s*[:\-]*$",
+        re.I,
+    )
+
+    for i, ln in enumerate(obs_lines):
+        if len(ln) <= 50 and obs_date_hdr_re.match(ln):
+            d_cand = parse_greg_date(ln, infer_near=approx)
+            if d_cand and is_plausible_date(d_cand, hy, mnum, max_days=5):
+                active_obs_date = d_cand
+            continue
+        if re.match(r"^South Africa\s*:?\s*$", ln, re.I):
+            block = " ".join(obs_lines[i : min(len(obs_lines), i + 10)])
+            obs_cities.extend(extract_sa_cities(block))
+            e_date = active_obs_date
+            if not e_date:
+                d_in_blk = parse_greg_date(block, infer_near=approx)
+                if d_in_blk and is_plausible_date(d_in_blk, hy, mnum, max_days=5):
+                    e_date = d_in_blk
+            e_sighted: bool | None = None
+            m_verd = re.search(
+                r"\b(no\s+(?:crescent|moon|hil[aā]l)(?:\s+moon)?\s+(?:was\s+)?sighted|Not\s+Seen|was\s+not\s+sighted|not\s+sighted|no\s+sighting|Seen\s+by\s+others|Seen\s*:|was\s+sighted)\b",
+                block,
+                re.I,
+            )
+            if m_verd:
+                vl = m_verd.group(1).lower()
+                e_sighted = not (vl.startswith("no") or "not " in vl)
+            is_cloudy = bool(re.search(r"\b(cloudy|overcast|rain|storm|hazy|fog)\b", block, re.I))
+            obs_entries.append({
+                "date": e_date,
+                "sighted": e_sighted,
+                "cloudy": is_cloudy,
+                "excerpt": block[:320],
+            })
+
+    obs_cities = sorted(set(obs_cities))
+    obs_excerpt = obs_entries[0]["excerpt"] if obs_entries else ""
+
+    # Derive first_of_month_gregorian and sighted_on_29th rigorously
+    first_of_month = official_fd
+    sighted_29th: bool | None = None
+    decision_evening: str | None = None
+
+    if official_fd:
+        fd_dt = dt.date.fromisoformat(official_fd)
+        # Only lock sighted_on_29th when observer verdict & date gap agree cleanly.
+        # Otherwise leave None so exact consecutive-month (29/30d) day-gap inference resolves it!
+        for ent in obs_entries:
+            if not ent["date"] or ent["sighted"] is None:
+                continue
+            gap = (fd_dt - dt.date.fromisoformat(ent["date"])).days
+            if gap == 1 and ent["sighted"] is True:
+                sighted_29th = True
+                decision_evening = ent["date"]
+                break
+            if gap == 2 and ent["sighted"] is False:
+                sighted_29th = False
+                decision_evening = ent["date"]
+                break
+        if decision_evening is None and obs_entries and obs_entries[0]["date"]:
+            gap0 = (fd_dt - dt.date.fromisoformat(obs_entries[0]["date"])).days
+            if gap0 in (1, 2):
+                decision_evening = obs_entries[0]["date"]
+    elif obs_entries:
+        ent = obs_entries[0]
+        m_nat = re.search(
+            r"(?:begin|start(?:s|ed)?|commence|declared\s+to\s+be|will\s+be)\s+(?:the\s+)?(?:1st\s+of\s+)?[A-Za-z'’\s]{0,28}?\b(?:on\s+)?(?:(?:Mon|Tue|Wed|Thu|Fri|Sat|Sun)[a-z]*\s*,?\s*)?((?:\d{1,2}\s+[A-Za-z]+|[A-Za-z]+\s+\d{1,2})(?:\s*,?\s*(?:19|20)\d{2})?)",
+            ent["excerpt"],
+            re.I,
+        )
+        nat_fd = parse_greg_date(m_nat.group(1), infer_near=approx) if m_nat else None
+        if nat_fd and is_plausible_date(nat_fd, hy, mnum, max_days=5):
+            first_of_month = nat_fd
+            if ent["sighted"] is not None:
+                sighted_29th = ent["sighted"]
+            if ent["date"]:
+                gap = (dt.date.fromisoformat(nat_fd) - dt.date.fromisoformat(ent["date"])).days
+                if gap == 1 and ent["sighted"] is True:
+                    sighted_29th = True
+                    decision_evening = ent["date"]
+                elif gap == 2 and ent["sighted"] is False:
+                    sighted_29th = False
+                    decision_evening = ent["date"]
+        elif ent["date"] and ent["sighted"] is True:
+            cand_fd = (dt.date.fromisoformat(ent["date"]) + dt.timedelta(days=1)).isoformat()
+            if is_plausible_date(cand_fd, hy, mnum, max_days=5):
+                first_of_month = cand_fd
+                sighted_29th = True
+                decision_evening = ent["date"]
+
+    if not first_of_month:
+        return None
+
+    return {
+        "hijri_year": hy,
+        "hijri_month_num": mnum,
+        "hijri_month_name": MONTH_NUM_TO_NAME[mnum],
+        "decision_evening": decision_evening,
+        "sighted_on_29th": sighted_29th,
+        "first_of_month_gregorian": first_of_month,
+        "observer_cities": obs_cities,
+        "has_official_table": official_fd is not None,
+        "has_observer_report": bool(obs_excerpt),
+        "url": url,
+        "raw_note": obs_excerpt or f"ICOP official South Africa first day: {first_of_month}",
+    }
+
+
+def fetch_icop_sa(start_yr: int = 1419, end_yr: int = 1448, merge_with_cache: bool = False) -> dict[tuple[int, int], dict[str, Any]]:
+    """Fetch ICOP (astronomycenter.net) South African observer reports & official first days."""
+    records = load_source_cache("icop") if merge_with_cache else {}
+    res_raw, _ = http_get("https://www.astronomycenter.net/res.html?l=en", timeout=20, retries=1)
+    res_html = res_raw.decode("utf-8", "ignore")
+    codes = sorted(set(re.findall(r"icop/([a-z]{3}\d{2})\.html", res_html, re.I)))
+
+    tasks: list[tuple[str, int, int]] = []
+    for c in codes:
+        cl = c.lower()
+        mon_code, yr_s = cl[:3], cl[3:]
+        mnum = ICOP_CODE_TO_MONTH.get(mon_code)
+        if not mnum:
+            continue
+        hy = 1400 + int(yr_s)
+        if start_yr <= hy <= end_yr:
+            tasks.append((cl, hy, mnum))
+
+    with concurrent.futures.ThreadPoolExecutor(max_workers=10) as pool:
+        futs = {pool.submit(_parse_icop_page, c, hy, mnum): (hy, mnum) for c, hy, mnum in tasks}
+        for fut in concurrent.futures.as_completed(futs):
+            key = futs[fut]
+            try:
+                rec = fut.result()
+                if rec:
+                    records[key] = rec
+            except Exception:
+                continue
+
+    save_source_cache("icop", [records[k] for k in sorted(records.keys())])
+    return records
+
+
+# ---------------------------------------------------------------------------
+# 4. Moonsighting.com / MCW (seed from data/mcw_sa_raw.json unless --refresh-mcw)
 # ---------------------------------------------------------------------------
 
 def parse_mcw_month_page(hy: int, mnum: int, code: str) -> dict[str, Any]:
-    """Fetch and parse a single moonsighting.com monthly report page for South Africa."""
     url = f"https://www.moonsighting.com/{hy}{code}.html"
     raw, _ = http_get(url, timeout=15, retries=1)
     html_str = raw.decode("utf-8", "ignore")
@@ -323,18 +633,13 @@ def parse_mcw_month_page(hy: int, mnum: int, code: str) -> dict[str, Any]:
     text = re.sub(r"[ \t\r]+", " ", soup.get_text("\n"))
     text = re.sub(r"\n+", "\n", text)
 
-    # Extract astronomical conjunction UTC
     conj_m = re.search(
         r"(?:Astronomical New Moon|conjunction)\s*(?:\(conjunction\))?\s*is on\s*([^\n.]+?UT)",
-        text,
-        re.I,
+        text, re.I,
     )
     conjunction_utc = conj_m.group(1).strip() if conj_m else None
-
-    # Walk lines tracking current date heading (e.g., "April 21, 2023 (Friday):" or "Friday, April 21, 2023:")
     lines = [ln.strip() for ln in text.split("\n") if ln.strip()]
     current_date_iso: str | None = None
-    first_day_date_iso: str | None = None
     sa_blocks: list[dict[str, Any]] = []
 
     date_heading_re = re.compile(
@@ -351,59 +656,43 @@ def parse_mcw_month_page(hy: int, mnum: int, code: str) -> dict[str, Any]:
             d_iso = parse_greg_date(ln)
             if d_iso:
                 current_date_iso = d_iso
-                if first_day_date_iso is None:
-                    first_day_date_iso = d_iso
             i += 1
             continue
-
         if re.match(r"^South Africa\s*:", ln, re.I):
             block_lines = [ln]
             j = i + 1
-            # Collect until the next country heading or next date heading
             while j < len(lines):
                 nxt = lines[j]
                 if date_heading_re.match(nxt) or (len(nxt) < 55 and nxt.endswith(":") and parse_greg_date(nxt)):
                     break
-                # Next country heading: e.g. "Spain:" or "Tanzania:", excluding inner report labels like "Seen:" / "Not Seen:"
                 if re.match(r"^[A-Z][A-Za-z &.\-()/]{1,40}:\s*$", nxt) and not re.match(
                     r"^(?:DATE|LOCATION|SKY|TIME|NO\.|ORIENTATION|REMARKS|AGE|COMMENTS|SEEN|NOT\s+SEEN|"
                     r"OFFICIALLY\s+ANNOUNCED|UNCONFIRMED|REPORT|OBSERVATION|RESULT|STATUS|WEATHER|"
                     r"NOTE|NOTES|LAG|ALTITUDE|AZIMUTH|ELONGATION|DURATION)\b",
-                    nxt,
-                    re.I,
+                    nxt, re.I,
                 ):
                     break
                 if re.match(r"^1st Day of\b", nxt, re.I):
                     break
                 block_lines.append(nxt)
                 j += 1
-            block_text = " ".join(block_lines)
-            sa_blocks.append({"date_heading": current_date_iso, "text": block_text})
+            sa_blocks.append({"date_heading": current_date_iso, "text": " ".join(block_lines)})
             i = j
             continue
         i += 1
 
-    # Also capture official "1st Day of ... in all Countries" line for South Africa if present
-    country_line_m = re.search(r"([^\n]{0,40})\bSouth Africa\b[^\n]{0,60}", text, re.I)
-
-    # Determine whether South Africa sighted on the 29th (first observation day) or not
     sighted_29th: bool | None = None
     first_of_month_greg: str | None = None
     decision_evening: str | None = None
     cities: list[str] = []
-
     for blk in sa_blocks:
         cities.extend(extract_sa_cities(blk["text"]))
     cities = sorted(set(cities))
 
-    # Inspect blocks chronologically
     if sa_blocks:
-        # Look for explicit official South Africa start-date statement in any block
-        # Note: exclude Eid-ul-Adha references in month 12 (Dhul Hijjah), since Eid al-Adha is the 10th, not the 1st
         eid_clause = (
             r"|will\s+be\s+(?:celebrated|observed)\s+on|marks?\s+the\s+Day\s+of\s+Eid\s+in\s+South\s+Africa"
-            if mnum == 10
-            else ""
+            if mnum == 10 else ""
         )
         start_pat = re.compile(
             rf"(?:will\s+commence\s+on{eid_clause}|"
@@ -434,172 +723,241 @@ def parse_mcw_month_page(hy: int, mnum: int, code: str) -> dict[str, Any]:
         t0 = b0["text"]
         has_seen = bool(re.search(r"(?<!Not\s)\bSeen\s*:|\bWAS\s+sighted\b|\bHilaal\s+(?:has\s+been|was)\s+sighted\b", t0, re.I))
         has_not_seen = bool(re.search(r"\bNot\s+Seen\s*:|\bwas\s+NOT\s+sighted\b|\bnot\s+sighted\b|\bno\s+confirmed\s+moonsighting\b|\bnegative\s+sighting\b|\bno\s+sighting\b", t0, re.I))
-
         if has_seen and not has_not_seen:
             sighted_29th = True
         elif has_not_seen and not has_seen:
             sighted_29th = False
         elif has_seen and has_not_seen:
-            # Mixed reports on same evening: check explicit country-wide summary first
             if re.search(r"\bWAS\s+sighted\b|\bsighted\s+in\s+(?:many\s+locations|most|South\s+Africa)", t0, re.I):
                 sighted_29th = True
             elif re.search(r"\bwas\s+NOT\s+sighted\b|\bnegative\s+sighting\b", t0, re.I):
                 sighted_29th = False
             else:
-                # Count individual Seen: vs Not Seen: entries
                 n_seen = len(re.findall(r"(?<!Not\s)\bSeen\s*:", t0, re.I))
                 n_not = len(re.findall(r"\bNot\s+Seen\s*:", t0, re.I))
                 sighted_29th = n_seen >= n_not
 
-        # Only let date gap override sighted_29th if text didn't already unambiguously state Not Seen / WAS NOT sighted
         if first_of_month_greg and decision_evening:
             gap = (dt.date.fromisoformat(first_of_month_greg) - dt.date.fromisoformat(decision_evening)).days
             if gap == 2 and sighted_29th is None:
                 sighted_29th = False
             elif gap == 1 and sighted_29th is None:
                 sighted_29th = True
-            elif gap in (1, 2) and not (has_not_seen and not has_seen and gap == 1):
-                # If MCW heading was posted 1 day late (e.g. 1441-08), trust explicit sighted_29th and keep first_of_month_greg
-                pass
         elif not first_of_month_greg and decision_evening and sighted_29th is not None:
             d_ev = dt.date.fromisoformat(decision_evening)
             first_of_month_greg = (d_ev + dt.timedelta(days=1 if sighted_29th else 2)).isoformat()
 
+    raw_note = sa_blocks[0]["text"][:220] if sa_blocks else ""
     return {
         "hijri_year": hy,
         "hijri_month_num": mnum,
-        "hijri_month_code": code,
         "hijri_month_name": MONTH_NUM_TO_NAME[mnum],
-        "url": url,
         "conjunction_utc": conjunction_utc,
-        "first_page_date": first_day_date_iso,
         "decision_evening": decision_evening,
         "sighted_on_29th": sighted_29th,
         "first_of_month_gregorian": first_of_month_greg,
         "observer_cities": cities,
-        "sa_blocks": sa_blocks,
-        "country_summary_line": country_line_m.group(0).strip() if country_line_m else None,
+        "url": url,
+        "raw_note": raw_note,
     }
 
 
-def fetch_mcw_archives(start_yr: int = 1429, end_yr: int = 1445) -> dict[tuple[int, int], dict[str, Any]]:
-    """Concurrently fetch and parse MCW monthly archives."""
-    tasks = [(yr, mnum, code) for yr in range(start_yr, end_yr + 1) for mnum, code, _ in HIJRI_MONTHS]
-    results: dict[tuple[int, int], dict[str, Any]] = {}
+def load_or_fetch_mcw(refresh_mcw: bool = False) -> dict[tuple[int, int], dict[str, Any]]:
+    cache_path = SOURCES_DIR / SOURCE_FILES["mcw"]
+    raw_cache_path = DATA_DIR / "mcw_sa_raw.json"
+
+    if not refresh_mcw:
+        if cache_path.exists():
+            return load_source_cache("mcw")
+        if raw_cache_path.exists():
+            raw_list = json.loads(raw_cache_path.read_text(encoding="utf-8"))
+            records: dict[tuple[int, int], dict[str, Any]] = {}
+            for r in raw_list:
+                if not r.get("first_of_month_gregorian") and r.get("sighted_on_29th") is None:
+                    continue
+                if not r.get("sa_blocks"):
+                    continue
+                hy, mnum = int(r["hijri_year"]), int(r["hijri_month_num"])
+                records[(hy, mnum)] = {
+                    "hijri_year": hy,
+                    "hijri_month_num": mnum,
+                    "hijri_month_name": MONTH_NUM_TO_NAME[mnum],
+                    "conjunction_utc": r.get("conjunction_utc"),
+                    "decision_evening": r.get("decision_evening"),
+                    "sighted_on_29th": r.get("sighted_on_29th"),
+                    "first_of_month_gregorian": r.get("first_of_month_gregorian"),
+                    "observer_cities": r.get("observer_cities", []),
+                    "url": r.get("url"),
+                    "raw_note": (r.get("sa_blocks") or [{}])[0].get("text", "")[:220],
+                }
+            save_source_cache("mcw", [records[k] for k in sorted(records.keys())])
+            return records
+
+    tasks = [(yr, mnum, code) for yr in range(1429, 1446) for mnum, code, _ in HIJRI_MONTHS]
+    records = {}
     with concurrent.futures.ThreadPoolExecutor(max_workers=6) as pool:
         futs = {pool.submit(parse_mcw_month_page, yr, mnum, code): (yr, mnum) for yr, mnum, code in tasks}
         for fut in concurrent.futures.as_completed(futs):
             key = futs[fut]
             try:
-                results[key] = fut.result()
-            except Exception as err:
-                results[key] = {
-                    "hijri_year": key[0],
-                    "hijri_month_num": key[1],
-                    "hijri_month_name": MONTH_NUM_TO_NAME[key[1]],
-                    "error": str(err),
-                    "sa_blocks": [],
-                }
-    return results
+                rec = fut.result()
+                if rec.get("first_of_month_gregorian") or rec.get("sighted_on_29th") is not None:
+                    records[key] = rec
+            except Exception:
+                continue
+    save_source_cache("mcw", [records[k] for k in sorted(records.keys())])
+    return records
 
 
 # ---------------------------------------------------------------------------
-# 4. Merge, Cross-Validate, and Export History
+# 5. Moon Sighting UK / ICOUK (moonsighting.org.uk)
+# ---------------------------------------------------------------------------
+
+def fetch_icouk_sa() -> dict[tuple[int, int], dict[str, Any]]:
+    """Scan Moon Sighting UK (ICOUK) observation reports for South African observer entries."""
+    idx_raw, _ = http_get("https://www.moonsighting.org.uk/moon/observation-results.html", timeout=20, retries=1)
+    idx_html = idx_raw.decode("utf-8", "ignore")
+    pairs = sorted(set(re.findall(r"/moon/sighting-reports/report-(\d{4})-(\d{2})\.html", idx_html)))
+
+    def scan_one(pair: tuple[str, str]) -> dict[str, Any] | None:
+        hy, hm = int(pair[0]), int(pair[1])
+        url = f"https://www.moonsighting.org.uk/moon/sighting-reports/report-{hy}-{hm:02d}.html"
+        raw, _ = http_get(url, timeout=15, retries=1)
+        soup = BeautifulSoup(raw.decode("utf-8", "ignore"), "html.parser")
+        for tag in soup(["select", "script", "style", "nav"]):
+            tag.decompose()
+        txt = re.sub(r"\s+", " ", soup.get_text(" "))
+        m = re.search(
+            r"(South Africa\s+[A-Za-z\s\(\)\-]{2,40}?\s+(Not\s+Seen|Seen)\b.{0,220})",
+            txt, re.I,
+        )
+        if not m:
+            return None
+        snippet = m.group(1)
+        sighted = "not " not in m.group(2).lower()
+        approx = approx_month_start(hy, hm)
+        d_obs = parse_greg_date(snippet, infer_near=approx)
+        if not d_obs or not is_plausible_date(d_obs, hy, hm, max_days=5):
+            return None
+        d_fd = (dt.date.fromisoformat(d_obs) + dt.timedelta(days=1 if sighted else 2)).isoformat()
+        return {
+            "hijri_year": hy,
+            "hijri_month_num": hm,
+            "hijri_month_name": MONTH_NUM_TO_NAME[hm],
+            "decision_evening": d_obs,
+            "sighted_on_29th": sighted,
+            "first_of_month_gregorian": d_fd,
+            "observer_cities": extract_sa_cities(snippet),
+            "url": url,
+            "raw_note": snippet[:280],
+        }
+
+    records: dict[tuple[int, int], dict[str, Any]] = {}
+    with concurrent.futures.ThreadPoolExecutor(max_workers=10) as pool:
+        futs = {pool.submit(scan_one, p): p for p in pairs}
+        for fut in concurrent.futures.as_completed(futs):
+            try:
+                rec = fut.result()
+                if rec:
+                    records[(rec["hijri_year"], rec["hijri_month_num"])] = rec
+            except Exception:
+                continue
+    save_source_cache("icouk", [records[k] for k in sorted(records.keys())])
+    return records
+
+
+# ---------------------------------------------------------------------------
+# 6. Merge, Cross-Validate, and Export Master History
 # ---------------------------------------------------------------------------
 
 def build_master_history(
-    wifaq: dict[tuple[int, int], dict[str, Any]],
-    hw_lens: dict[str, dict[str, Any]],
-    mcw: dict[tuple[int, int], dict[str, Any]],
+    source_maps: dict[str, dict[tuple[int, int], dict[str, Any]]],
+    exclude_sources: set[str] | None = None,
+    today_iso: str | None = None,
 ) -> list[dict[str, Any]]:
-    """Merge MCW (1429-1445), Wifaqul Ulama SA (1442-1448), and HilalWatchZA overrides."""
-    all_keys = sorted(set(mcw.keys()) | set(wifaq.keys()))
+    """Merge independent per-source archives with configurable source exclusion."""
+    excluded = exclude_sources or set()
+    cutoff = today_iso or dt.date.today().isoformat()
+    active_order = [s for s in SOURCE_PRECEDENCE if s not in excluded]
+
+    all_keys: set[tuple[int, int]] = set()
+    for s in active_order:
+        all_keys |= set(source_maps.get(s, {}).keys())
+
     rows: list[dict[str, Any]] = []
-
-    for hy, mnum in all_keys:
-        if hy < 1429 or (hy == 1448 and mnum > 6):
+    for hy, mnum in sorted(all_keys):
+        if hy < 1419 or mnum < 1 or mnum > 12:
             continue
-        w = wifaq.get((hy, mnum))
-        m = mcw.get((hy, mnum))
+        present: list[tuple[str, dict[str, Any]]] = []
+        for s in active_order:
+            rec = source_maps.get(s, {}).get((hy, mnum))
+            if not rec:
+                continue
+            fd = rec.get("first_of_month_gregorian")
+            if fd and fd > cutoff:
+                continue
+            if fd and not is_plausible_date(fd, hy, mnum, max_days=5):
+                continue
+            if fd or rec.get("sighted_on_29th") is not None:
+                present.append((s, rec))
 
-        sources: list[str] = []
-        if m and (m.get("sa_blocks") or m.get("conjunction_utc")):
-            sources.append("mcw")
-        if w:
-            sources.append("wifaq_sa")
+        if not present:
+            continue
 
-        # Precedence: Wifaqul Ulama SA (direct SA authority) > MCW SA reports
-        first_day = (w or {}).get("first_of_month_gregorian") or (m or {}).get("first_of_month_gregorian")
-        sighted = (w or {}).get("sighted_on_29th")
-        if sighted is None and m:
-            sighted = m.get("sighted_on_29th")
-        decision_evening = (w or {}).get("decision_evening") or (m or {}).get("decision_evening")
+        sources = [s for s, _ in present]
+        first_day = next((r.get("first_of_month_gregorian") for _, r in present if r.get("first_of_month_gregorian")), None)
+        if first_day and first_day > cutoff:
+            continue
+        sighted = next((r.get("sighted_on_29th") for _, r in present if r.get("sighted_on_29th") is not None), None)
+        decision_evening = next((r.get("decision_evening") for _, r in present if r.get("decision_evening")), None)
+        conj_utc = next((r.get("conjunction_utc") for _, r in present if r.get("conjunction_utc")), None)
 
-        conflict = False
-        conflict_note = ""
-        if w and m and m.get("sighted_on_29th") is not None and w.get("sighted_on_29th") is not None:
-            if w["sighted_on_29th"] != m["sighted_on_29th"]:
-                conflict = True
-                conflict_note = f"wifaq={w['sighted_on_29th']} ({w.get('first_of_month_gregorian')}) vs mcw={m['sighted_on_29th']} ({m.get('first_of_month_gregorian')})"
-            elif w.get("first_of_month_gregorian") and m.get("first_of_month_gregorian") and w["first_of_month_gregorian"] != m["first_of_month_gregorian"]:
-                conflict = True
-                conflict_note = f"date mismatch: wifaq={w['first_of_month_gregorian']} vs mcw={m['first_of_month_gregorian']}"
+        cities: list[str] = []
+        note_parts: list[str] = []
+        for s, r in present:
+            cities.extend(r.get("observer_cities", []))
+            if r.get("raw_note"):
+                note_parts.append(f"{s}: {r['raw_note'][:160]}")
+        cities = sorted(set(cities))
 
-        # Cross-check HilalWatchZA length override on the *previous* month
-        # A 29-day previous month ends with a positive sighting on its 29th evening; 30-day = not sighted
-        hw_match = None
-        if first_day:
-            fd = dt.date.fromisoformat(first_day)
-            for delta in (29, 30):
-                prev_start = (fd - dt.timedelta(days=delta)).isoformat()
-                if prev_start in hw_lens:
-                    hw_match = hw_lens[prev_start]
-                    if "hilalwatch_za" not in sources:
-                        sources.append("hilalwatch_za")
-                    expected_len = 29 if sighted is True else (30 if sighted is False else None)
-                    if expected_len and hw_match["month_length_days"] != expected_len:
-                        conflict = True
-                        conflict_note += f" | hw_prev_len={hw_match['month_length_days']} vs sighted={sighted}"
-                    break
+        # Cross-source conflict detection
+        sighted_vals = {s: r["sighted_on_29th"] for s, r in present if r.get("sighted_on_29th") is not None}
+        date_vals = {s: r["first_of_month_gregorian"] for s, r in present if r.get("first_of_month_gregorian")}
+        conflict_reasons: list[str] = []
+        if len(set(sighted_vals.values())) > 1:
+            conflict_reasons.append("sighted mismatch: " + ", ".join(f"{k}={v}" for k, v in sighted_vals.items()))
+        if len(set(date_vals.values())) > 1:
+            conflict_reasons.append("date mismatch: " + ", ".join(f"{k}={v}" for k, v in date_vals.items()))
 
         prev_month_days = 29 if sighted is True else (30 if sighted is False else None)
-
         eid_date = None
         if first_day:
-            if mnum == 10:  # Shawwal -> 1st Shawwal = Eid al-Fitr
+            if mnum == 10:
                 eid_date = first_day
-            elif mnum == 12:  # Dhul Hijjah -> 10th Dhul Hijjah = Eid al-Adha
+            elif mnum == 12:
                 eid_date = (dt.date.fromisoformat(first_day) + dt.timedelta(days=9)).isoformat()
-
-        raw_note_parts = []
-        if w:
-            raw_note_parts.append(f"Wifaq: {w.get('body_excerpt', '')[:180]}")
-        if m and m.get("sa_blocks"):
-            raw_note_parts.append(f"MCW: {m['sa_blocks'][0]['text'][:180]}")
 
         rows.append({
             "hijri_year": hy,
             "hijri_month_num": mnum,
             "hijri_month_name": MONTH_NUM_TO_NAME[mnum],
-            "conjunction_utc": (m or {}).get("conjunction_utc"),
+            "conjunction_utc": conj_utc,
             "decision_evening": decision_evening,
             "sighted_on_29th": sighted,
             "prev_month_days": prev_month_days,
             "first_of_month_gregorian": first_day,
             "eid_date_gregorian": eid_date,
-            "observer_cities": (m or {}).get("observer_cities", []),
+            "observer_cities": cities,
             "sources": sources,
-            "cross_source_conflict": conflict,
-            "conflict_note": conflict_note.strip(" |"),
-            "raw_notes": " | ".join(raw_note_parts),
+            "cross_source_conflict": bool(conflict_reasons),
+            "conflict_note": " | ".join(conflict_reasons),
+            "raw_notes": " | ".join(note_parts),
         })
 
-    # Post-pass: compute exact days between consecutive known first_of_month_gregorian values
+    # Post-pass: infer missing sighted_on_29th from consecutive known start dates (29 or 30 day gap)
     for idx in range(1, len(rows)):
-        prev_r = rows[idx - 1]
-        cur_r = rows[idx]
+        prev_r, cur_r = rows[idx - 1], rows[idx]
         if prev_r["first_of_month_gregorian"] and cur_r["first_of_month_gregorian"]:
-            # Only compare if strictly consecutive Hijri months
             py, pm = prev_r["hijri_year"], prev_r["hijri_month_num"]
             ey, em = (py + 1, 1) if pm == 12 else (py, pm + 1)
             if (cur_r["hijri_year"], cur_r["hijri_month_num"]) == (ey, em):
@@ -608,229 +966,53 @@ def build_master_history(
                     - dt.date.fromisoformat(prev_r["first_of_month_gregorian"])
                 ).days
                 prev_r["verified_month_days"] = diff
-                if cur_r["prev_month_days"] is None and diff in (29, 30):
+                if cur_r["sighted_on_29th"] is None and diff in (29, 30):
                     cur_r["prev_month_days"] = diff
                     cur_r["sighted_on_29th"] = (diff == 29)
-    return rows
+                    cur_r["decision_evening"] = (
+                        dt.date.fromisoformat(cur_r["first_of_month_gregorian"])
+                        - dt.timedelta(days=1 if diff == 29 else 2)
+                    ).isoformat()
+
+    # Keep only rows that have a resolved start date (or resolved sighted decision)
+    return [r for r in rows if r["first_of_month_gregorian"] is not None]
 
 
 # ---------------------------------------------------------------------------
-# 5. South African Observation Sites
+# 7. South African Observation Sites & Global Jurisdictions
 # ---------------------------------------------------------------------------
 
-def build_sa_observation_sites(hw_extra: dict[str, Any]) -> list[dict[str, Any]]:
-    """Compile South African moonsighting stations from COSSA, MCW, and HilalWatchZA."""
-    sites = [
-        # COSSA Western Cape Stations (2024 Constitution §1.3.1 & cossa.co.za)
-        {
-            "name": "Signal Hill",
-            "city": "Cape Town",
-            "province": "Western Cape",
-            "lat": -33.9178,
-            "lon": 18.4028,
-            "elevation_m": 340,
-            "organization": "COSSA / MJC Hilaal Forum",
-            "source": "COSSA Constitution §1.3.1 & cossa.co.za",
-            "notes": "Historic elevated Cape Peninsula vantage point (340 m ASL); primary COSSA station.",
-        },
-        {
-            "name": "Three Anchor Bay",
-            "city": "Cape Town",
-            "province": "Western Cape",
-            "lat": -33.9065,
-            "lon": 18.3967,
-            "elevation_m": 5,
-            "organization": "COSSA / MJC Hilaal Forum / VOC Broadcast",
-            "source": "COSSA Constitution §1.3.1 & cossa.co.za",
-            "notes": "Sea-level beachfront vantage point 4 km from CBD; primary Voice of the Cape (VOC) live outside-broadcast hub.",
-        },
-        {
-            "name": "Bakoven",
-            "city": "Cape Town",
-            "province": "Western Cape",
-            "lat": -33.9598,
-            "lon": 18.3728,
-            "elevation_m": 15,
-            "organization": "COSSA",
-            "source": "COSSA Constitution §1.3.1",
-            "notes": "Atlantic seaboard coastal horizon station.",
-        },
-        {
-            "name": "Lagoon Beach",
-            "city": "Cape Town (Milnerton)",
-            "province": "Western Cape",
-            "lat": -33.8910,
-            "lon": 18.4827,
-            "elevation_m": 4,
-            "organization": "MCW / COSSA",
-            "source": "MCW Report 1435rmd (Abdullah Salie: S33°53.4585' E18°29.960')",
-            "notes": "Coastal Table Bay beach horizon facing west over Robben Island.",
-        },
-        {
-            "name": "Parow",
-            "city": "Cape Town",
-            "province": "Western Cape",
-            "lat": -33.9068,
-            "lon": 18.5800,
-            "elevation_m": 42,
-            "organization": "MCW South Africa",
-            "source": "MCW South Africa Observer Network",
-            "notes": "Northern suburbs Cape Town observer station.",
-        },
-        {
-            "name": "Stellenbosch",
-            "city": "Stellenbosch",
-            "province": "Western Cape",
-            "lat": -33.9321,
-            "lon": 18.8602,
-            "elevation_m": 136,
-            "organization": "COSSA",
-            "source": "COSSA Constitution §1.3.1",
-            "notes": "Boland inland Western Cape station.",
-        },
-        {
-            "name": "Gordon's Bay",
-            "city": "Gordon's Bay",
-            "province": "Western Cape",
-            "lat": -34.1656,
-            "lon": 18.8669,
-            "elevation_m": 25,
-            "organization": "COSSA",
-            "source": "COSSA Constitution §1.3.1",
-            "notes": "False Bay eastern coastal station.",
-        },
-        {
-            "name": "Grabouw",
-            "city": "Grabouw",
-            "province": "Western Cape",
-            "lat": -34.1514,
-            "lon": 19.0156,
-            "elevation_m": 315,
-            "organization": "COSSA",
-            "source": "COSSA Constitution §1.3.1",
-            "notes": "Overberg high-elevation inland station.",
-        },
-        # Gauteng & North West & Limpopo (HilalWatchZA & MCW)
-        {
-            "name": "Laudium - Masjidus Salaam Minaret",
-            "city": "Pretoria (Tshwane)",
-            "province": "Gauteng",
-            "lat": -25.77966,
-            "lon": 28.1090,
-            "elevation_m": 1380,
-            "organization": "HilalWatchZA / MCW",
-            "source": "hilal-data.json (sightmod hz-pmvjnz2oa)",
-            "notes": "Highveld inland station with documented horizon profile (azimuth center 276.3°, FOV 69°).",
-        },
-        {
-            "name": "Randburg Northcliff Tower",
-            "city": "Johannesburg",
-            "province": "Gauteng",
-            "lat": -26.205994,
-            "lon": 28.032063,
-            "elevation_m": 1750,
-            "organization": "HilalWatchZA / MCW",
-            "source": "hilal-data.json (sightmod hz-pmvjobict)",
-            "notes": "High-elevation Johannesburg ridge horizon station.",
-        },
-        {
-            "name": "Azaadville",
-            "city": "Krugersdorp",
-            "province": "Gauteng",
-            "lat": -26.1708,
-            "lon": 27.7488,
-            "elevation_m": 1650,
-            "organization": "HilalWatchZA / Wifaqul Ulama SA",
-            "source": "hilal-data.json (sightings)",
-            "notes": "West Rand Gauteng observation station.",
-        },
-        {
-            "name": "Rustenburg",
-            "city": "Rustenburg",
-            "province": "North West",
-            "lat": -25.6672,
-            "lon": 27.2421,
-            "elevation_m": 1170,
-            "organization": "MCW South Africa",
-            "source": "MCW South Africa Observer Network & 1444shw",
-            "notes": "Active MCW observer station (Tehseen Raza Hamdani).",
-        },
-        {
-            "name": "Zeerust",
-            "city": "Zeerust",
-            "province": "North West",
-            "lat": -25.5450,
-            "lon": 26.0778,
-            "elevation_m": 1190,
-            "organization": "UUCSA / HilalWatchZA",
-            "source": "hilal-data.json (sightings)",
-            "notes": "Western North West dry-highveld observation point.",
-        },
-        {
-            "name": "Makhado (Louis Trichardt)",
-            "city": "Makhado",
-            "province": "Limpopo",
-            "lat": -23.0436,
-            "lon": 29.9047,
-            "elevation_m": 960,
-            "organization": "UUCSA / HilalWatchZA",
-            "source": "hilal-data.json (sightings)",
-            "notes": "Northernmost South African station (~23°S), low latitude advantage.",
-        },
-        {
-            "name": "eMalahleni (Witbank)",
-            "city": "eMalahleni",
-            "province": "Mpumalanga",
-            "lat": -25.8728,
-            "lon": 29.2553,
-            "elevation_m": 1560,
-            "organization": "MCW South Africa",
-            "source": "MCW South Africa Observer Network",
-            "notes": "Mpumalanga Highveld station (Shakil Vayani).",
-        },
-        # KwaZulu-Natal & Eastern Cape
-        {
-            "name": "Durban (JUKZN / MCW Hub)",
-            "city": "Durban",
-            "province": "KwaZulu-Natal",
-            "lat": -29.8587,
-            "lon": 31.0218,
-            "elevation_m": 20,
-            "organization": "Jamiatul Ulama KZN / MCW",
-            "source": "MCW South Africa Observer Network & jamiat.org.za",
-            "notes": "National coordination hub (Rashid Motala, Yusuf Essack) & KZN Hilaal committee.",
-        },
-        {
-            "name": "Gqeberha (Malabar / Port Elizabeth)",
-            "city": "Gqeberha",
-            "province": "Eastern Cape",
-            "lat": -33.9139,
-            "lon": 25.5823,
-            "elevation_m": 80,
-            "organization": "UUCSA / MCW / HilalWatchZA",
-            "source": "hilal-data.json & MCW 1435zhj",
-            "notes": "Eastern Cape coastal observation station.",
-        },
+def build_sa_observation_sites() -> list[dict[str, Any]]:
+    return [
+        {"name": "Signal Hill", "city": "Cape Town", "province": "Western Cape", "lat": -33.9178, "lon": 18.4028, "elevation_m": 340, "organization": "COSSA / MJC Hilaal Forum", "source": "COSSA Constitution §1.3.1 & cossa.co.za", "notes": "Historic elevated Cape Peninsula vantage point (340 m ASL); primary COSSA station."},
+        {"name": "Three Anchor Bay", "city": "Cape Town", "province": "Western Cape", "lat": -33.9065, "lon": 18.3967, "elevation_m": 5, "organization": "COSSA / MJC Hilaal Forum / VOC Broadcast", "source": "COSSA Constitution §1.3.1 & cossa.co.za", "notes": "Sea-level beachfront vantage point 4 km from CBD; primary Voice of the Cape (VOC) live outside-broadcast hub."},
+        {"name": "Bakoven", "city": "Cape Town", "province": "Western Cape", "lat": -33.9598, "lon": 18.3728, "elevation_m": 15, "organization": "COSSA", "source": "COSSA Constitution §1.3.1", "notes": "Atlantic seaboard coastal horizon station."},
+        {"name": "Lagoon Beach", "city": "Cape Town (Milnerton)", "province": "Western Cape", "lat": -33.8910, "lon": 18.4827, "elevation_m": 4, "organization": "MCW / COSSA", "source": "MCW Report 1435rmd (Abdullah Salie: S33°53.4585' E18°29.960')", "notes": "Coastal Table Bay beach horizon facing west over Robben Island."},
+        {"name": "Parow", "city": "Cape Town", "province": "Western Cape", "lat": -33.9068, "lon": 18.5800, "elevation_m": 42, "organization": "MCW South Africa", "source": "MCW South Africa Observer Network", "notes": "Northern suburbs Cape Town observer station."},
+        {"name": "Stellenbosch", "city": "Stellenbosch", "province": "Western Cape", "lat": -33.9321, "lon": 18.8602, "elevation_m": 136, "organization": "COSSA", "source": "COSSA Constitution §1.3.1", "notes": "Boland inland Western Cape station."},
+        {"name": "Gordon's Bay", "city": "Gordon's Bay", "province": "Western Cape", "lat": -34.1656, "lon": 18.8669, "elevation_m": 25, "organization": "COSSA", "source": "COSSA Constitution §1.3.1", "notes": "False Bay eastern coastal station."},
+        {"name": "Grabouw", "city": "Grabouw", "province": "Western Cape", "lat": -34.1514, "lon": 19.0156, "elevation_m": 315, "organization": "COSSA", "source": "COSSA Constitution §1.3.1", "notes": "Overberg high-elevation inland station."},
+        {"name": "Laudium - Masjidus Salaam Minaret", "city": "Pretoria (Tshwane)", "province": "Gauteng", "lat": -25.77966, "lon": 28.1090, "elevation_m": 1380, "organization": "HilalWatchZA / MCW", "source": "hilal-data.json (sightmod hz-pmvjnz2oa)", "notes": "Highveld inland station with documented horizon profile (azimuth center 276.3°, FOV 69°)."},
+        {"name": "Randburg Northcliff Tower", "city": "Johannesburg", "province": "Gauteng", "lat": -26.205994, "lon": 28.032063, "elevation_m": 1750, "organization": "HilalWatchZA / MCW", "source": "hilal-data.json (sightmod hz-pmvjobict)", "notes": "High-elevation Johannesburg ridge horizon station."},
+        {"name": "Azaadville", "city": "Krugersdorp", "province": "Gauteng", "lat": -26.1708, "lon": 27.7488, "elevation_m": 1650, "organization": "HilalWatchZA / Wifaqul Ulama SA", "source": "hilal-data.json (sightings)", "notes": "West Rand Gauteng observation station."},
+        {"name": "Rustenburg", "city": "Rustenburg", "province": "North West", "lat": -25.6672, "lon": 27.2421, "elevation_m": 1170, "organization": "MCW South Africa", "source": "MCW South Africa Observer Network & 1444shw", "notes": "Active MCW observer station (Tehseen Raza Hamdani)."},
+        {"name": "Zeerust", "city": "Zeerust", "province": "North West", "lat": -25.5450, "lon": 26.0778, "elevation_m": 1190, "organization": "UUCSA / HilalWatchZA", "source": "hilal-data.json (sightings)", "notes": "Western North West dry-highveld observation point."},
+        {"name": "Makhado (Louis Trichardt)", "city": "Makhado", "province": "Limpopo", "lat": -23.0436, "lon": 29.9047, "elevation_m": 960, "organization": "UUCSA / HilalWatchZA", "source": "hilal-data.json (sightings)", "notes": "Northernmost South African station (~23°S), low latitude advantage."},
+        {"name": "eMalahleni (Witbank)", "city": "eMalahleni", "province": "Mpumalanga", "lat": -25.8728, "lon": 29.2553, "elevation_m": 1560, "organization": "MCW South Africa", "source": "MCW South Africa Observer Network", "notes": "Mpumalanga Highveld station (Shakil Vayani)."},
+        {"name": "Durban (JUKZN / MCW Hub)", "city": "Durban", "province": "KwaZulu-Natal", "lat": -29.8587, "lon": 31.0218, "elevation_m": 20, "organization": "Jamiatul Ulama KZN / MCW", "source": "MCW South Africa Observer Network & jamiat.org.za", "notes": "National coordination hub (Rashid Motala, Yusuf Essack) & KZN Hilaal committee."},
+        {"name": "Gqeberha (Malabar / Port Elizabeth)", "city": "Gqeberha", "province": "Eastern Cape", "lat": -33.9139, "lon": 25.5823, "elevation_m": 80, "organization": "UUCSA / MCW / HilalWatchZA", "source": "hilal-data.json & MCW 1435zhj", "notes": "Eastern Cape coastal observation station."},
     ]
-    return sites
 
-
-# ---------------------------------------------------------------------------
-# 6. Global Moonsighting Jurisdictions
-# ---------------------------------------------------------------------------
 
 def fetch_jurisdictions() -> dict[str, Any]:
-    """Parse moonsighting.com/how-countries.html into structured jurisdiction zones."""
     raw, _ = http_get("https://www.moonsighting.com/how-countries.html", timeout=15, retries=1)
     soup = BeautifulSoup(raw.decode("utf-8", "ignore"), "html.parser")
-
     zone_map = {
         "Countries that follow Saudi Arabia": ("follow_saudi", "Follow Saudi Arabia Supreme Court announcements"),
-        "Countries that follow Turkey": ("follow_turkey_diyanet", "Turkey Diyanet / ECFR 2016 global calculation (altitude > 5°, elongation > 8° anywhere)"),
+        "Countries that follow Turkey": ("follow_turkey_diyanet", "Türkiye Diyanet / ECFR 2016 global calculation (altitude > 5°, elongation > 8° anywhere)"),
         "Countries that follow Local Sighting": ("local_sighting", "Physical crescent sighting within national/regional horizon"),
         "Countries that follow their own criteria": ("regional_or_custom", "Country-specific calculation, official board, or mixed sub-community criteria"),
     }
-
     entries: list[dict[str, Any]] = []
     for span in soup.find_all("span", class_="red16"):
         heading = span.get_text(" ", strip=True)
@@ -841,104 +1023,128 @@ def fetch_jurisdictions() -> dict[str, Any]:
         for li in ol.find_all("li"):
             txt = re.sub(r"\s+", " ", li.get_text(" ", strip=True)).strip()
             if txt:
-                entries.append({
-                    "raw_label": txt,
-                    "zone": zone_id,
-                    "zone_heading": heading,
-                    "zone_description": zone_desc,
-                })
-
+                entries.append({"raw_label": txt, "zone": zone_id, "zone_heading": heading, "zone_description": zone_desc})
     return {
         "source": "https://www.moonsighting.com/how-countries.html",
         "extracted_at": dt.datetime.now(dt.timezone.utc).isoformat(),
-        "zone_definitions": [
-            {
-                "zone": "follow_saudi",
-                "label": "Follows Saudi Arabia",
-                "description": "Adopts Saudi Supreme Court announcements (often aligning with Umm al-Qura calendar).",
-            },
-            {
-                "zone": "follow_turkey_diyanet",
-                "label": "Follows Turkey / ECFR Global Calculation",
-                "description": "2016 Istanbul Unified Calendar: moon altitude > 5° and elongation > 8° at local sunset anywhere on Earth.",
-            },
-            {
-                "zone": "local_sighting",
-                "label": "Local / Regional Physical Sighting",
-                "description": "Requires verified physical crescent sighting within national or shared regional horizon (e.g., South Africa UUCSA/COSSA, Morocco, Pakistan, India).",
-            },
-            {
-                "zone": "regional_or_custom",
-                "label": "National Criteria / Mixed Sub-Communities",
-                "description": "Uses custom astronomical rules (e.g., MABIMS 3°/6.4° in SE Asia, Egypt moonset >= 5m after sunset) or has split local/follower communities (UK, USA, Canada).",
-            },
-        ],
         "count": len(entries),
         "entries": entries,
     }
 
 
 def main() -> None:
-    live_only = "--live-only" in sys.argv
+    parser = argparse.ArgumentParser()
+    parser.add_argument("--live-only", action="store_true")
+    parser.add_argument("--rebuild-from-cache", action="store_true")
+    parser.add_argument("--refresh-mcw", action="store_true")
+    parser.add_argument("--exclude-source", action="append", default=[])
+    parser.add_argument("--dry-run", action="store_true")
+    args = parser.parse_args()
+
+    exclude_sources = set(args.exclude_source)
+    today_iso = dt.date.today().isoformat()
     DATA_DIR.mkdir(parents=True, exist_ok=True)
+    SOURCES_DIR.mkdir(parents=True, exist_ok=True)
 
-    print("1/5 Fetching Wifaqul Ulama SA (wifaq.org.za)...")
-    wifaq = fetch_wifaq_sa()
-    print(f"    -> {len(wifaq)} Hijri months parsed from Wifaqul Ulama SA")
+    source_maps: dict[str, dict[tuple[int, int], dict[str, Any]]] = {}
 
-    print("2/5 Fetching HilalWatchZA (hilal-data.json)...")
-    hw_lens, hw_extra = fetch_hilalwatch_za()
-    with open(DATA_DIR / "hilalwatch_sa_reports.json", "w", encoding="utf-8") as f:
-        json.dump(hw_extra, f, indent=2, ensure_ascii=False)
-    print(f"    -> {len(hw_lens)} SA month-length overrides, {len(hw_extra['sa_reports'])} SA reports")
-
-    mcw_cache_path = DATA_DIR / "mcw_sa_raw.json"
-    if live_only and (DATA_DIR / "sa_moonsighting_history.json").exists():
-        print("3/5 --live-only mode: loading cached MCW baseline from sa_moonsighting_history.json...")
-        existing_hist = json.loads((DATA_DIR / "sa_moonsighting_history.json").read_text(encoding="utf-8"))
-        mcw = {}
-        for r in existing_hist:
-            if "mcw" in r.get("sources", []) and r["hijri_year"] <= 1445:
-                mcw[(r["hijri_year"], r["hijri_month_num"])] = {
-                    "hijri_year": r["hijri_year"],
-                    "hijri_month_num": r["hijri_month_num"],
-                    "hijri_month_name": r["hijri_month_name"],
-                    "conjunction_utc": r.get("conjunction_utc"),
-                    "decision_evening": r.get("decision_evening"),
-                    "sighted_on_29th": r.get("sighted_on_29th"),
-                    "first_of_month_gregorian": r.get("first_of_month_gregorian"),
-                    "observer_cities": r.get("observer_cities", []),
-                    "sa_blocks": [{"date_heading": r.get("decision_evening"), "text": r.get("raw_notes", "")}],
-                }
-        print(f"    -> Loaded {len(mcw)} cached MCW months")
+    if args.rebuild_from_cache:
+        print("Rebuilding master history strictly from data/sources/ cache (no network)...")
+        for sid in SOURCE_PRECEDENCE:
+            source_maps[sid] = load_source_cache(sid)
+            print(f"  - {sid:14s}: {len(source_maps[sid]):3d} cached months")
     else:
-        print("3/5 Fetching MCW archives (1429-1445 AH, 204 pages)...")
-        mcw = fetch_mcw_archives(1429, 1445)
-        mcw_list = [mcw[k] for k in sorted(mcw.keys())]
-        with open(mcw_cache_path, "w", encoding="utf-8") as f:
-            json.dump(mcw_list, f, indent=2, ensure_ascii=False)
-        sa_hit_months = sum(1 for v in mcw.values() if v.get("sa_blocks"))
-        print(f"    -> {len(mcw)} pages processed, {sa_hit_months} months have South Africa sighting blocks")
+        print("1/5 Wifaqul Ulama SA (wifaq.org.za)...")
+        if "wifaq_sa" not in exclude_sources:
+            source_maps["wifaq_sa"] = fetch_wifaq_sa()
+            print(f"    -> {len(source_maps['wifaq_sa'])} Hijri months")
+        else:
+            source_maps["wifaq_sa"] = {}
 
-    print("4/5 Merging & validating master South Africa history...")
-    history = build_master_history(wifaq, hw_lens, mcw)
+        print("2/5 HilalWatchZA (hilalwatch.org.za)...")
+        if "hilalwatch_za" not in exclude_sources:
+            hw_decisions, hw_extra = fetch_hilalwatch_za(today_iso)
+            source_maps["hilalwatch_za"] = hw_decisions
+            print(f"    -> {len(hw_decisions)} confirmed past SA months, {len(hw_extra['sa_reports'])} GPS reports")
+        else:
+            source_maps["hilalwatch_za"] = {}
+
+        print("3/5 IAC / ICOP (astronomycenter.net)...")
+        if "icop" not in exclude_sources:
+            if args.live_only and (SOURCES_DIR / SOURCE_FILES["icop"]).exists():
+                cur_hy = 1448
+                source_maps["icop"] = fetch_icop_sa(start_yr=cur_hy - 1, end_yr=cur_hy + 1, merge_with_cache=True)
+            else:
+                source_maps["icop"] = fetch_icop_sa(start_yr=1419, end_yr=1448, merge_with_cache=False)
+            print(f"    -> {len(source_maps['icop'])} Hijri months with SA records")
+        else:
+            source_maps["icop"] = {}
+
+        print("4/5 Moonsighting.com / MCW...")
+        if "mcw" not in exclude_sources:
+            source_maps["mcw"] = load_or_fetch_mcw(refresh_mcw=args.refresh_mcw)
+            print(f"    -> {len(source_maps['mcw'])} Hijri months")
+        else:
+            source_maps["mcw"] = {}
+
+        print("5/5 Moon Sighting UK / ICOUK (moonsighting.org.uk)...")
+        if "icouk" not in exclude_sources:
+            if args.live_only and (SOURCES_DIR / SOURCE_FILES["icouk"]).exists():
+                source_maps["icouk"] = load_source_cache("icouk")
+            else:
+                source_maps["icouk"] = fetch_icouk_sa()
+            print(f"    -> {len(source_maps['icouk'])} Hijri months with SA observer reports")
+        else:
+            source_maps["icouk"] = {}
+
+    if exclude_sources:
+        print(f"Excluding sources: {sorted(exclude_sources)}")
+
+    history = build_master_history(source_maps, exclude_sources=exclude_sources, today_iso=today_iso)
+
+    keys = [(r["hijri_year"], r["hijri_month_num"]) for r in history]
+    assert len(keys) == len(set(keys)), "Duplicate (hijri_year, hijri_month_num) found!"
+
+    anomalies = []
+    for idx in range(1, len(history)):
+        p, c = history[idx - 1], history[idx]
+        if p["first_of_month_gregorian"] and c["first_of_month_gregorian"]:
+            py, pm = p["hijri_year"], p["hijri_month_num"]
+            ey, em = (py + 1, 1) if pm == 12 else (py, pm + 1)
+            if (c["hijri_year"], c["hijri_month_num"]) == (ey, em):
+                diff = (dt.date.fromisoformat(c["first_of_month_gregorian"]) - dt.date.fromisoformat(p["first_of_month_gregorian"])).days
+                if diff not in (29, 30):
+                    anomalies.append((f"{py}-{pm:02d}", p["first_of_month_gregorian"], f"{ey}-{em:02d}", c["first_of_month_gregorian"], diff))
+
+    resolved = [r for r in history if r["first_of_month_gregorian"] and r["sighted_on_29th"] is not None]
+    multi_src = sum(1 for r in resolved if len(r["sources"]) >= 2)
+    conflicts = [r for r in history if r["cross_source_conflict"]]
+    sighted_cnt = sum(1 for r in resolved if r["sighted_on_29th"] is True)
+    not_sighted_cnt = sum(1 for r in resolved if r["sighted_on_29th"] is False)
+    min_hy = resolved[0]["hijri_year"] if resolved else None
+    max_hy = resolved[-1]["hijri_year"] if resolved else None
+
+    print("\n=== VALIDATION SUMMARY ===")
+    print(f"Total merged Hijri months: {len(history)} ({resolved[0]['hijri_year']}-{resolved[0]['hijri_month_num']:02d} to {resolved[-1]['hijri_year']}-{resolved[-1]['hijri_month_num']:02d})" if resolved else "Total: 0")
+    print(f"Fully resolved (date + sighted): {len(resolved)} (sighted={sighted_cnt}, not_sighted={not_sighted_cnt})")
+    print(f"Multi-source corroborated (>=2 sources): {multi_src}/{len(resolved)}")
+    print(f"Cross-source conflicts: {len(conflicts)}")
+    for c in conflicts:
+        print(f"  CONFLICT {c['hijri_year']}-{c['hijri_month_num']:02d} ({c['hijri_month_name']}): {c['conflict_note']}")
+    print(f"Consecutive-month day-gap anomalies (not 29 or 30): {len(anomalies)}")
+    for a in anomalies:
+        print(f"  ANOMALY {a}")
+
+    if args.dry_run:
+        return
+
     with open(DATA_DIR / "sa_moonsighting_history.json", "w", encoding="utf-8") as f:
         json.dump(history, f, indent=2, ensure_ascii=False)
 
     csv_cols = [
-        "hijri_year",
-        "hijri_month_num",
-        "hijri_month_name",
-        "conjunction_utc",
-        "decision_evening",
-        "sighted_on_29th",
-        "prev_month_days",
-        "first_of_month_gregorian",
-        "eid_date_gregorian",
-        "observer_cities",
-        "sources",
-        "cross_source_conflict",
-        "conflict_note",
+        "hijri_year", "hijri_month_num", "hijri_month_name", "conjunction_utc",
+        "decision_evening", "sighted_on_29th", "prev_month_days", "first_of_month_gregorian",
+        "eid_date_gregorian", "observer_cities", "sources", "cross_source_conflict", "conflict_note",
     ]
     with open(DATA_DIR / "sa_moonsighting_history.csv", "w", newline="", encoding="utf-8") as f:
         writer = csv.DictWriter(f, fieldnames=csv_cols)
@@ -961,51 +1167,17 @@ def main() -> None:
             row_out["sources"] = "; ".join(r.get("sources", []))
             writer.writerow(row_out)
 
-    print("5/5 Exporting SA observation sites & global jurisdictions...")
-    sites = build_sa_observation_sites(hw_extra)
+    sites = build_sa_observation_sites()
     with open(DATA_DIR / "sa_observation_sites.json", "w", encoding="utf-8") as f:
         json.dump(sites, f, indent=2, ensure_ascii=False)
 
     jurisdictions_path = DATA_DIR / "jurisdictions.json"
-    if live_only and jurisdictions_path.exists():
-        jurisdictions = json.loads(jurisdictions_path.read_text(encoding="utf-8"))
-    else:
+    if not (args.live_only and jurisdictions_path.exists()) and "mcw" not in exclude_sources and not jurisdictions_path.exists():
         jurisdictions = fetch_jurisdictions()
         with open(jurisdictions_path, "w", encoding="utf-8") as f:
             json.dump(jurisdictions, f, indent=2, ensure_ascii=False)
 
-    # Validation summary
-    keys = [(r["hijri_year"], r["hijri_month_num"]) for r in history]
-    assert len(keys) == len(set(keys)), "Duplicate (hijri_year, hijri_month_num) found!"
-
-    anomalies = []
-    for idx in range(1, len(history)):
-        p, c = history[idx - 1], history[idx]
-        if p["first_of_month_gregorian"] and c["first_of_month_gregorian"]:
-            py, pm = p["hijri_year"], p["hijri_month_num"]
-            ey, em = (py + 1, 1) if pm == 12 else (py, pm + 1)
-            if (c["hijri_year"], c["hijri_month_num"]) == (ey, em):
-                diff = (dt.date.fromisoformat(c["first_of_month_gregorian"]) - dt.date.fromisoformat(p["first_of_month_gregorian"])).days
-                if diff not in (29, 30):
-                    anomalies.append((f"{py}-{pm:02d}", p["first_of_month_gregorian"], f"{ey}-{em:02d}", c["first_of_month_gregorian"], diff))
-
-    conflicts = [r for r in history if r["cross_source_conflict"]]
-    known_dates = sum(1 for r in history if r["first_of_month_gregorian"])
-    sighted_cnt = sum(1 for r in history if r["sighted_on_29th"] is True)
-    not_sighted_cnt = sum(1 for r in history if r["sighted_on_29th"] is False)
-
-    print("\n=== VALIDATION SUMMARY ===")
-    print(f"Total Hijri months tracked: {len(history)} (1429-01 to 1448-06)")
-    print(f"Months with resolved SA start date: {known_dates}/{len(history)}")
-    print(f"Sighted on 29th: {sighted_cnt}, Not sighted (30d prev): {not_sighted_cnt}")
-    print(f"Cross-source conflicts: {len(conflicts)}")
-    for c in conflicts:
-        print(f"  CONFLICT {c['hijri_year']}-{c['hijri_month_num']:02d} ({c['hijri_month_name']}): {c['conflict_note']}")
-    print(f"Consecutive-month day-gap anomalies (not 29 or 30): {len(anomalies)}")
-    for a in anomalies:
-        print(f"  ANOMALY {a}")
-    print(f"SA observation sites: {len(sites)}")
-    print(f"Global jurisdiction entries: {jurisdictions['count']}")
+    print(f"SA observation sites: {len(sites)} | Archive span: {min_hy}–{max_hy} AH")
 
 
 if __name__ == "__main__":

@@ -1,5 +1,5141 @@
 [
   {
+    "hijri_year": 1419,
+    "hijri_month_num": 12,
+    "hijri_month_name": "Dhul Hijjah",
+    "decision_evening": "1999-03-18",
+    "recorded_decision_evening": "1999-03-18",
+    "first_of_month": "1999-03-19",
+    "eid_date": "1999-03-28",
+    "sighted": true,
+    "best_station": "pretoria",
+    "sa_best_q": 0.0422,
+    "sa_best_v": 5.094,
+    "sa_best_arcv": 10.031,
+    "sa_best_w": 0.3672,
+    "sa_best_arcl": 12.143,
+    "sa_best_lag": 45.32,
+    "sa_best_age": 21.54,
+    "cape_town": {
+      "lagMin": 44.94,
+      "ageHours": 22.21,
+      "arcvDeg": 9.176,
+      "arclDeg": 12.604,
+      "dazDeg": 8.65,
+      "wArcmin": 0.3955,
+      "sdArcmin": 16.412,
+      "moonAltBest": 4.401,
+      "q": -0.0269,
+      "v": 4.403
+    },
+    "pretoria": {
+      "lagMin": 45.32,
+      "ageHours": 21.54,
+      "arcvDeg": 10.031,
+      "arclDeg": 12.143,
+      "dazDeg": 6.851,
+      "wArcmin": 0.3672,
+      "sdArcmin": 16.412,
+      "moonAltBest": 4.903,
+      "q": 0.0422,
+      "v": 5.094
+    },
+    "durban": {
+      "lagMin": 44.29,
+      "ageHours": 21.36,
+      "arcvDeg": 9.446,
+      "arclDeg": 12.079,
+      "dazDeg": 7.537,
+      "wArcmin": 0.3633,
+      "sdArcmin": 16.409,
+      "moonAltBest": 4.525,
+      "q": -0.0186,
+      "v": 4.4861
+    },
+    "observer_cities": [
+      "Signal Hill",
+      "Three Anchor Bay"
+    ],
+    "sources": [
+      "icop"
+    ]
+  },
+  {
+    "hijri_year": 1420,
+    "hijri_month_num": 2,
+    "hijri_month_name": "Safar",
+    "decision_evening": "1999-05-16",
+    "recorded_decision_evening": "1999-05-16",
+    "first_of_month": "1999-05-17",
+    "eid_date": null,
+    "sighted": true,
+    "best_station": "pretoria",
+    "sa_best_q": 0.7021,
+    "sa_best_v": 11.6931,
+    "sa_best_arcv": 14.888,
+    "sa_best_w": 0.6758,
+    "sa_best_arcl": 16.347,
+    "sa_best_lag": 72.29,
+    "sa_best_age": 27.39,
+    "cape_town": {
+      "lagMin": 73.89,
+      "ageHours": 27.79,
+      "arcvDeg": 13.845,
+      "arclDeg": 16.657,
+      "dazDeg": 9.285,
+      "wArcmin": 0.7014,
+      "sdArcmin": 16.713,
+      "moonAltBest": 6.775,
+      "q": 0.6117,
+      "v": 10.7894
+    },
+    "pretoria": {
+      "lagMin": 72.29,
+      "ageHours": 27.39,
+      "arcvDeg": 14.888,
+      "arclDeg": 16.347,
+      "dazDeg": 6.77,
+      "wArcmin": 0.6758,
+      "sdArcmin": 16.718,
+      "moonAltBest": 7.418,
+      "q": 0.7021,
+      "v": 11.6931
+    },
+    "durban": {
+      "lagMin": 71.93,
+      "ageHours": 27.08,
+      "arcvDeg": 14.195,
+      "arclDeg": 16.204,
+      "dazDeg": 7.835,
+      "wArcmin": 0.6641,
+      "sdArcmin": 16.717,
+      "moonAltBest": 6.965,
+      "q": 0.6263,
+      "v": 10.9353
+    },
+    "observer_cities": [
+      "Signal Hill",
+      "Stellenbosch",
+      "Three Anchor Bay"
+    ],
+    "sources": [
+      "icop"
+    ]
+  },
+  {
+    "hijri_year": 1420,
+    "hijri_month_num": 6,
+    "hijri_month_name": "Jumada al-Akhirah",
+    "decision_evening": "1999-09-10",
+    "recorded_decision_evening": "1999-09-10",
+    "first_of_month": "1999-09-12",
+    "eid_date": null,
+    "sighted": false,
+    "best_station": "pretoria",
+    "sa_best_q": -0.2541,
+    "sa_best_v": 2.1308,
+    "sa_best_arcv": 8.105,
+    "sa_best_w": 0.1925,
+    "sa_best_arcl": 9.053,
+    "sa_best_lag": 36.9,
+    "sa_best_age": 17.93,
+    "cape_town": {
+      "lagMin": 38.29,
+      "ageHours": 18.52,
+      "arcvDeg": 7.735,
+      "arclDeg": 9.408,
+      "dazDeg": 5.359,
+      "wArcmin": 0.2077,
+      "sdArcmin": 15.444,
+      "moonAltBest": 3.613,
+      "q": -0.2819,
+      "v": 1.8527
+    },
+    "pretoria": {
+      "lagMin": 36.9,
+      "ageHours": 17.93,
+      "arcvDeg": 8.105,
+      "arclDeg": 9.053,
+      "dazDeg": 4.037,
+      "wArcmin": 0.1925,
+      "sdArcmin": 15.449,
+      "moonAltBest": 3.865,
+      "q": -0.2541,
+      "v": 2.1308
+    },
+    "durban": {
+      "lagMin": 36.37,
+      "ageHours": 17.71,
+      "arcvDeg": 7.685,
+      "arclDeg": 8.981,
+      "dazDeg": 4.651,
+      "wArcmin": 0.1894,
+      "sdArcmin": 15.449,
+      "moonAltBest": 3.574,
+      "q": -0.298,
+      "v": 1.6919
+    },
+    "observer_cities": [],
+    "sources": [
+      "icop"
+    ]
+  },
+  {
+    "hijri_year": 1421,
+    "hijri_month_num": 3,
+    "hijri_month_name": "Rabi al-Awwal",
+    "decision_evening": "2000-06-03",
+    "recorded_decision_evening": "2000-06-03",
+    "first_of_month": "2000-06-04",
+    "eid_date": null,
+    "sighted": true,
+    "best_station": "pretoria",
+    "sa_best_q": 0.5749,
+    "sa_best_v": 10.4207,
+    "sa_best_arcv": 13.996,
+    "sa_best_w": 0.6067,
+    "sa_best_arcl": 15.505,
+    "sa_best_lag": 70.01,
+    "sa_best_age": 27.15,
+    "cape_town": {
+      "lagMin": 71.51,
+      "ageHours": 27.5,
+      "arcvDeg": 12.924,
+      "arclDeg": 15.794,
+      "dazDeg": 9.098,
+      "wArcmin": 0.6293,
+      "sdArcmin": 16.667,
+      "moonAltBest": 6.256,
+      "q": 0.4801,
+      "v": 9.4735
+    },
+    "pretoria": {
+      "lagMin": 70.01,
+      "ageHours": 27.15,
+      "arcvDeg": 13.996,
+      "arclDeg": 15.505,
+      "dazDeg": 6.689,
+      "wArcmin": 0.6067,
+      "sdArcmin": 16.671,
+      "moonAltBest": 6.918,
+      "q": 0.5749,
+      "v": 10.4207
+    },
+    "durban": {
+      "lagMin": 69.5,
+      "ageHours": 26.82,
+      "arcvDeg": 13.276,
+      "arclDeg": 15.347,
+      "dazDeg": 7.717,
+      "wArcmin": 0.5944,
+      "sdArcmin": 16.669,
+      "moonAltBest": 6.45,
+      "q": 0.496,
+      "v": 9.6321
+    },
+    "observer_cities": [],
+    "sources": [
+      "icop"
+    ]
+  },
+  {
+    "hijri_year": 1421,
+    "hijri_month_num": 4,
+    "hijri_month_name": "Rabi al-Thani",
+    "decision_evening": "2000-07-02",
+    "recorded_decision_evening": "2000-07-02",
+    "first_of_month": "2000-07-03",
+    "eid_date": null,
+    "sighted": true,
+    "best_station": "pretoria",
+    "sa_best_q": 0.0511,
+    "sa_best_v": 5.1833,
+    "sa_best_arcv": 10.399,
+    "sa_best_w": 0.3196,
+    "sa_best_arcl": 11.221,
+    "sa_best_lag": 52.27,
+    "sa_best_age": 20.13,
+    "cape_town": {
+      "lagMin": 54.39,
+      "ageHours": 20.47,
+      "arcvDeg": 9.776,
+      "arclDeg": 11.504,
+      "dazDeg": 6.073,
+      "wArcmin": 0.3358,
+      "sdArcmin": 16.715,
+      "moonAltBest": 4.628,
+      "q": -0.0017,
+      "v": 4.6551
+    },
+    "pretoria": {
+      "lagMin": 52.27,
+      "ageHours": 20.13,
+      "arcvDeg": 10.399,
+      "arclDeg": 11.221,
+      "dazDeg": 4.22,
+      "wArcmin": 0.3196,
+      "sdArcmin": 16.718,
+      "moonAltBest": 5.033,
+      "q": 0.0511,
+      "v": 5.1833
+    },
+    "durban": {
+      "lagMin": 51.89,
+      "ageHours": 19.79,
+      "arcvDeg": 9.858,
+      "arclDeg": 11.052,
+      "dazDeg": 5.003,
+      "wArcmin": 0.3101,
+      "sdArcmin": 16.717,
+      "moonAltBest": 4.669,
+      "q": -0.0086,
+      "v": 4.5864
+    },
+    "observer_cities": [
+      "Cape Town"
+    ],
+    "sources": [
+      "icop"
+    ]
+  },
+  {
+    "hijri_year": 1421,
+    "hijri_month_num": 6,
+    "hijri_month_name": "Jumada al-Akhirah",
+    "decision_evening": "2000-08-30",
+    "recorded_decision_evening": "2000-08-30",
+    "first_of_month": "2000-08-31",
+    "eid_date": null,
+    "sighted": true,
+    "best_station": "pretoria",
+    "sa_best_q": 0.787,
+    "sa_best_v": 12.5421,
+    "sa_best_arcv": 15.719,
+    "sa_best_w": 0.6792,
+    "sa_best_arcl": 16.641,
+    "sa_best_lag": 72.28,
+    "sa_best_age": 29.58,
+    "cape_town": {
+      "lagMin": 75.49,
+      "ageHours": 30.12,
+      "arcvDeg": 15.071,
+      "arclDeg": 17.005,
+      "dazDeg": 7.898,
+      "wArcmin": 0.7087,
+      "sdArcmin": 16.21,
+      "moonAltBest": 7.484,
+      "q": 0.7384,
+      "v": 12.0557
+    },
+    "pretoria": {
+      "lagMin": 72.28,
+      "ageHours": 29.58,
+      "arcvDeg": 15.719,
+      "arclDeg": 16.641,
+      "dazDeg": 5.481,
+      "wArcmin": 0.6792,
+      "sdArcmin": 16.216,
+      "moonAltBest": 7.907,
+      "q": 0.787,
+      "v": 12.5421
+    },
+    "durban": {
+      "lagMin": 72.47,
+      "ageHours": 29.34,
+      "arcvDeg": 15.15,
+      "arclDeg": 16.537,
+      "dazDeg": 6.649,
+      "wArcmin": 0.6708,
+      "sdArcmin": 16.217,
+      "moonAltBest": 7.521,
+      "q": 0.7256,
+      "v": 11.9277
+    },
+    "observer_cities": [
+      "Signal Hill"
+    ],
+    "sources": [
+      "icop"
+    ]
+  },
+  {
+    "hijri_year": 1421,
+    "hijri_month_num": 7,
+    "hijri_month_name": "Rajab",
+    "decision_evening": "2000-09-28",
+    "recorded_decision_evening": "2000-09-28",
+    "first_of_month": "2000-09-29",
+    "eid_date": null,
+    "sighted": true,
+    "best_station": "pretoria",
+    "sa_best_q": -0.0134,
+    "sa_best_v": 4.5381,
+    "sa_best_arcv": 9.827,
+    "sa_best_w": 0.3072,
+    "sa_best_arcl": 11.293,
+    "sa_best_lag": 44.67,
+    "sa_best_age": 20.21,
+    "cape_town": {
+      "lagMin": 45.92,
+      "ageHours": 20.89,
+      "arcvDeg": 9.289,
+      "arclDeg": 11.701,
+      "dazDeg": 7.123,
+      "wArcmin": 0.3296,
+      "sdArcmin": 15.859,
+      "moonAltBest": 4.439,
+      "q": -0.054,
+      "v": 4.1316
+    },
+    "pretoria": {
+      "lagMin": 44.67,
+      "ageHours": 20.21,
+      "arcvDeg": 9.827,
+      "arclDeg": 11.293,
+      "dazDeg": 5.57,
+      "wArcmin": 0.3072,
+      "sdArcmin": 15.866,
+      "moonAltBest": 4.78,
+      "q": -0.0134,
+      "v": 4.5381
+    },
+    "durban": {
+      "lagMin": 43.99,
+      "ageHours": 20.03,
+      "arcvDeg": 9.309,
+      "arclDeg": 11.244,
+      "dazDeg": 6.312,
+      "wArcmin": 0.3045,
+      "sdArcmin": 15.866,
+      "moonAltBest": 4.435,
+      "q": -0.0667,
+      "v": 4.0046
+    },
+    "observer_cities": [],
+    "sources": [
+      "icop"
+    ]
+  },
+  {
+    "hijri_year": 1421,
+    "hijri_month_num": 10,
+    "hijri_month_name": "Shawwal",
+    "decision_evening": "2000-12-26",
+    "recorded_decision_evening": "2000-12-26",
+    "first_of_month": "2000-12-27",
+    "eid_date": "2000-12-27",
+    "sighted": true,
+    "best_station": "pretoria",
+    "sa_best_q": -0.2125,
+    "sa_best_v": 2.5466,
+    "sa_best_arcv": 8.291,
+    "sa_best_w": 0.2307,
+    "sa_best_arcl": 10.14,
+    "sa_best_lag": 41.47,
+    "sa_best_age": 23.63,
+    "cape_town": {
+      "lagMin": 42.07,
+      "ageHours": 24.61,
+      "arcvDeg": 7.591,
+      "arclDeg": 10.677,
+      "dazDeg": 7.514,
+      "wArcmin": 0.2557,
+      "sdArcmin": 14.768,
+      "moonAltBest": 3.64,
+      "q": -0.2675,
+      "v": 1.9966
+    },
+    "pretoria": {
+      "lagMin": 41.47,
+      "ageHours": 23.63,
+      "arcvDeg": 8.291,
+      "arclDeg": 10.14,
+      "dazDeg": 5.844,
+      "wArcmin": 0.2307,
+      "sdArcmin": 14.771,
+      "moonAltBest": 4.041,
+      "q": -0.2125,
+      "v": 2.5466
+    },
+    "durban": {
+      "lagMin": 40.78,
+      "ageHours": 23.6,
+      "arcvDeg": 7.78,
+      "arclDeg": 10.168,
+      "dazDeg": 6.552,
+      "wArcmin": 0.232,
+      "sdArcmin": 14.77,
+      "moonAltBest": 3.71,
+      "q": -0.2629,
+      "v": 2.0435
+    },
+    "observer_cities": [
+      "Bakoven",
+      "Cape Town",
+      "Durban",
+      "Port Elizabeth",
+      "Signal Hill"
+    ],
+    "sources": [
+      "icop"
+    ]
+  },
+  {
+    "hijri_year": 1421,
+    "hijri_month_num": 11,
+    "hijri_month_name": "Dhul Qadah",
+    "decision_evening": "2001-01-24",
+    "recorded_decision_evening": "2001-01-24",
+    "first_of_month": "2001-01-26",
+    "eid_date": null,
+    "sighted": false,
+    "best_station": "cape_town",
+    "sa_best_q": -0.9782,
+    "sa_best_v": -5.1102,
+    "sa_best_arcv": 1.995,
+    "sa_best_w": 0.0094,
+    "sa_best_arcl": 2.053,
+    "sa_best_lag": 10.57,
+    "sa_best_age": 4.82,
+    "cape_town": {
+      "lagMin": 10.57,
+      "ageHours": 4.82,
+      "arcvDeg": 1.995,
+      "arclDeg": 2.053,
+      "dazDeg": 0.485,
+      "wArcmin": 0.0094,
+      "sdArcmin": 14.694,
+      "moonAltBest": 0.73,
+      "q": -0.9782,
+      "v": -5.1102
+    },
+    "pretoria": {
+      "lagMin": 8.16,
+      "ageHours": 3.91,
+      "arcvDeg": 1.698,
+      "arclDeg": 1.712,
+      "dazDeg": 0.22,
+      "wArcmin": 0.0066,
+      "sdArcmin": 14.694,
+      "moonAltBest": 0.633,
+      "q": -1.0097,
+      "v": -5.4255
+    },
+    "durban": {
+      "lagMin": 8.47,
+      "ageHours": 3.84,
+      "arcvDeg": 1.687,
+      "arclDeg": 1.687,
+      "dazDeg": 0.036,
+      "wArcmin": 0.0064,
+      "sdArcmin": 14.693,
+      "moonAltBest": 0.568,
+      "q": -1.011,
+      "v": -5.438
+    },
+    "observer_cities": [],
+    "sources": [
+      "icop"
+    ]
+  },
+  {
+    "hijri_year": 1422,
+    "hijri_month_num": 1,
+    "hijri_month_name": "Muharram",
+    "decision_evening": "2001-03-25",
+    "recorded_decision_evening": "2001-03-25",
+    "first_of_month": "2001-03-26",
+    "eid_date": null,
+    "sighted": true,
+    "best_station": "pretoria",
+    "sa_best_q": -0.3333,
+    "sa_best_v": 1.3389,
+    "sa_best_arcv": 7.608,
+    "sa_best_w": 0.1441,
+    "sa_best_arcl": 7.913,
+    "sa_best_lag": 34.15,
+    "sa_best_age": 14.85,
+    "cape_town": {
+      "lagMin": 35.91,
+      "ageHours": 15.48,
+      "arcvDeg": 7.382,
+      "arclDeg": 8.222,
+      "dazDeg": 3.624,
+      "wArcmin": 0.1556,
+      "sdArcmin": 15.135,
+      "moonAltBest": 3.47,
+      "q": -0.3489,
+      "v": 1.1832
+    },
+    "pretoria": {
+      "lagMin": 34.15,
+      "ageHours": 14.85,
+      "arcvDeg": 7.608,
+      "arclDeg": 7.913,
+      "dazDeg": 2.177,
+      "wArcmin": 0.1441,
+      "sdArcmin": 15.133,
+      "moonAltBest": 3.637,
+      "q": -0.3333,
+      "v": 1.3389
+    },
+    "durban": {
+      "lagMin": 34.34,
+      "ageHours": 14.66,
+      "arcvDeg": 7.374,
+      "arclDeg": 7.854,
+      "dazDeg": 2.704,
+      "wArcmin": 0.1419,
+      "sdArcmin": 15.131,
+      "moonAltBest": 3.448,
+      "q": -0.358,
+      "v": 1.092
+    },
+    "observer_cities": [
+      "Cape Town",
+      "Signal Hill"
+    ],
+    "sources": [
+      "icop"
+    ]
+  },
+  {
+    "hijri_year": 1422,
+    "hijri_month_num": 2,
+    "hijri_month_name": "Safar",
+    "decision_evening": "2001-04-23",
+    "recorded_decision_evening": "2001-04-23",
+    "first_of_month": "2001-04-25",
+    "eid_date": null,
+    "sighted": false,
+    "best_station": "cape_town",
+    "sa_best_q": -0.8601,
+    "sa_best_v": -3.9291,
+    "sa_best_arcv": 3.023,
+    "sa_best_w": 0.0339,
+    "sa_best_arcl": 3.794,
+    "sa_best_lag": 15.07,
+    "sa_best_age": 0.79,
+    "cape_town": {
+      "lagMin": 15.07,
+      "ageHours": 0.79,
+      "arcvDeg": 3.023,
+      "arclDeg": 3.794,
+      "dazDeg": 2.294,
+      "wArcmin": 0.0339,
+      "sdArcmin": 15.445,
+      "moonAltBest": 1.238,
+      "q": -0.8601,
+      "v": -3.9291
+    },
+    "pretoria": {
+      "lagMin": 11.35,
+      "ageHours": 0.3,
+      "arcvDeg": 2.476,
+      "arclDeg": 3.918,
+      "dazDeg": 3.037,
+      "wArcmin": 0.0361,
+      "sdArcmin": 15.441,
+      "moonAltBest": 1.015,
+      "q": -0.9134,
+      "v": -4.462
+    },
+    "durban": {
+      "lagMin": 12.42,
+      "ageHours": 0.04,
+      "arcvDeg": 2.609,
+      "arclDeg": 3.888,
+      "dazDeg": 2.883,
+      "wArcmin": 0.0355,
+      "sdArcmin": 15.439,
+      "moonAltBest": 1.018,
+      "q": -0.9005,
+      "v": -4.3325
+    },
+    "observer_cities": [],
+    "sources": [
+      "icop"
+    ]
+  },
+  {
+    "hijri_year": 1422,
+    "hijri_month_num": 8,
+    "hijri_month_name": "Shaban",
+    "decision_evening": "2001-10-17",
+    "recorded_decision_evening": "2001-10-17",
+    "first_of_month": "2001-10-18",
+    "eid_date": null,
+    "sighted": true,
+    "best_station": "pretoria",
+    "sa_best_q": 0.0795,
+    "sa_best_v": 5.4673,
+    "sa_best_arcv": 10.549,
+    "sa_best_w": 0.3425,
+    "sa_best_arcl": 11.775,
+    "sa_best_lag": 48.86,
+    "sa_best_age": 20.85,
+    "cape_town": {
+      "lagMin": 51.05,
+      "ageHours": 21.63,
+      "arcvDeg": 10.1,
+      "arclDeg": 12.256,
+      "dazDeg": 6.952,
+      "wArcmin": 0.3707,
+      "sdArcmin": 16.265,
+      "moonAltBest": 4.881,
+      "q": 0.0512,
+      "v": 5.1839
+    },
+    "pretoria": {
+      "lagMin": 48.86,
+      "ageHours": 20.85,
+      "arcvDeg": 10.549,
+      "arclDeg": 11.775,
+      "dazDeg": 5.24,
+      "wArcmin": 0.3425,
+      "sdArcmin": 16.273,
+      "moonAltBest": 5.17,
+      "q": 0.0795,
+      "v": 5.4673
+    },
+    "durban": {
+      "lagMin": 48.52,
+      "ageHours": 20.72,
+      "arcvDeg": 10.065,
+      "arclDeg": 11.743,
+      "dazDeg": 6.056,
+      "wArcmin": 0.3405,
+      "sdArcmin": 16.272,
+      "moonAltBest": 4.844,
+      "q": 0.03,
+      "v": 4.9723
+    },
+    "observer_cities": [
+      "Cape Town",
+      "Signal Hill"
+    ],
+    "sources": [
+      "icop"
+    ]
+  },
+  {
+    "hijri_year": 1422,
+    "hijri_month_num": 9,
+    "hijri_month_name": "Ramadan",
+    "decision_evening": "2001-11-15",
+    "recorded_decision_evening": "2001-11-15",
+    "first_of_month": "2001-11-17",
+    "eid_date": null,
+    "sighted": false,
+    "best_station": "pretoria",
+    "sa_best_q": -0.7773,
+    "sa_best_v": -3.1014,
+    "sa_best_arcv": 3.653,
+    "sa_best_w": 0.0655,
+    "sa_best_arcl": 5.201,
+    "sa_best_lag": 17.68,
+    "sa_best_age": 9.88,
+    "cape_town": {
+      "lagMin": 18.62,
+      "ageHours": 10.79,
+      "arcvDeg": 3.494,
+      "arclDeg": 5.711,
+      "dazDeg": 4.519,
+      "wArcmin": 0.0789,
+      "sdArcmin": 15.902,
+      "moonAltBest": 1.459,
+      "q": -0.7849,
+      "v": -3.1768
+    },
+    "pretoria": {
+      "lagMin": 17.68,
+      "ageHours": 9.88,
+      "arcvDeg": 3.653,
+      "arclDeg": 5.201,
+      "dazDeg": 3.703,
+      "wArcmin": 0.0655,
+      "sdArcmin": 15.909,
+      "moonAltBest": 1.584,
+      "q": -0.7773,
+      "v": -3.1014
+    },
+    "durban": {
+      "lagMin": 16.78,
+      "ageHours": 9.81,
+      "arcvDeg": 3.318,
+      "arclDeg": 5.224,
+      "dazDeg": 4.036,
+      "wArcmin": 0.0661,
+      "sdArcmin": 15.909,
+      "moonAltBest": 1.355,
+      "q": -0.8104,
+      "v": -3.4321
+    },
+    "observer_cities": [
+      "Cape Town"
+    ],
+    "sources": [
+      "icop"
+    ]
+  },
+  {
+    "hijri_year": 1422,
+    "hijri_month_num": 10,
+    "hijri_month_name": "Shawwal",
+    "decision_evening": "2001-12-15",
+    "recorded_decision_evening": "2001-12-15",
+    "first_of_month": "2001-12-16",
+    "eid_date": "2001-12-16",
+    "sighted": true,
+    "best_station": "pretoria",
+    "sa_best_q": -0.2191,
+    "sa_best_v": 2.4812,
+    "sa_best_arcv": 8.378,
+    "sa_best_w": 0.2054,
+    "sa_best_arcl": 9.373,
+    "sa_best_lag": 42.39,
+    "sa_best_age": 20.11,
+    "cape_town": {
+      "lagMin": 44.93,
+      "ageHours": 21.09,
+      "arcvDeg": 7.994,
+      "arclDeg": 9.948,
+      "dazDeg": 5.926,
+      "wArcmin": 0.2312,
+      "sdArcmin": 15.377,
+      "moonAltBest": 3.811,
+      "q": -0.242,
+      "v": 2.2524
+    },
+    "pretoria": {
+      "lagMin": 42.39,
+      "ageHours": 20.11,
+      "arcvDeg": 8.378,
+      "arclDeg": 9.373,
+      "dazDeg": 4.207,
+      "wArcmin": 0.2054,
+      "sdArcmin": 15.385,
+      "moonAltBest": 4.046,
+      "q": -0.2191,
+      "v": 2.4812
+    },
+    "durban": {
+      "lagMin": 42.44,
+      "ageHours": 20.08,
+      "arcvDeg": 7.995,
+      "arclDeg": 9.394,
+      "dazDeg": 4.937,
+      "wArcmin": 0.2063,
+      "sdArcmin": 15.384,
+      "moonAltBest": 3.783,
+      "q": -0.2568,
+      "v": 2.1041
+    },
+    "observer_cities": [
+      "Cape Town",
+      "Johannesburg",
+      "Three Anchor Bay"
+    ],
+    "sources": [
+      "icop"
+    ]
+  },
+  {
+    "hijri_year": 1422,
+    "hijri_month_num": 11,
+    "hijri_month_name": "Dhul Qadah",
+    "decision_evening": "2002-01-13",
+    "recorded_decision_evening": "2002-01-13",
+    "first_of_month": "2002-01-15",
+    "eid_date": null,
+    "sighted": false,
+    "best_station": "cape_town",
+    "sa_best_q": -0.9345,
+    "sa_best_v": -4.6726,
+    "sa_best_arcv": 2.409,
+    "sa_best_w": 0.0133,
+    "sa_best_arcl": 2.409,
+    "sa_best_lag": 13.23,
+    "sa_best_age": 4.52,
+    "cape_town": {
+      "lagMin": 13.23,
+      "ageHours": 4.52,
+      "arcvDeg": 2.409,
+      "arclDeg": 2.409,
+      "dazDeg": 0.066,
+      "wArcmin": 0.0133,
+      "sdArcmin": 15.056,
+      "moonAltBest": 0.92,
+      "q": -0.9345,
+      "v": -4.6726
+    },
+    "pretoria": {
+      "lagMin": 9.75,
+      "ageHours": 3.57,
+      "arcvDeg": 1.967,
+      "arclDeg": 2.143,
+      "dazDeg": 0.852,
+      "wArcmin": 0.0105,
+      "sdArcmin": 15.06,
+      "moonAltBest": 0.754,
+      "q": -0.9804,
+      "v": -5.1316
+    },
+    "durban": {
+      "lagMin": 10.44,
+      "ageHours": 3.53,
+      "arcvDeg": 2.01,
+      "arclDeg": 2.107,
+      "dazDeg": 0.632,
+      "wArcmin": 0.0102,
+      "sdArcmin": 15.06,
+      "moonAltBest": 0.714,
+      "q": -0.9762,
+      "v": -5.0903
+    },
+    "observer_cities": [],
+    "sources": [
+      "icop"
+    ]
+  },
+  {
+    "hijri_year": 1422,
+    "hijri_month_num": 12,
+    "hijri_month_name": "Dhul Hijjah",
+    "decision_evening": "2002-02-12",
+    "recorded_decision_evening": "2002-02-12",
+    "first_of_month": "2002-02-14",
+    "eid_date": "2002-02-23",
+    "sighted": false,
+    "best_station": "cape_town",
+    "sa_best_q": -0.5922,
+    "sa_best_v": -1.2504,
+    "sa_best_arcv": 5.47,
+    "sa_best_w": 0.0709,
+    "sa_best_arcl": 5.616,
+    "sa_best_lag": 27.98,
+    "sa_best_age": 10.01,
+    "cape_town": {
+      "lagMin": 27.98,
+      "ageHours": 10.01,
+      "arcvDeg": 5.47,
+      "arclDeg": 5.616,
+      "dazDeg": 1.27,
+      "wArcmin": 0.0709,
+      "sdArcmin": 14.772,
+      "moonAltBest": 2.465,
+      "q": -0.5922,
+      "v": -1.2504
+    },
+    "pretoria": {
+      "lagMin": 24.86,
+      "ageHours": 9.18,
+      "arcvDeg": 5.308,
+      "arclDeg": 5.308,
+      "dazDeg": 0.033,
+      "wArcmin": 0.0633,
+      "sdArcmin": 14.774,
+      "moonAltBest": 2.425,
+      "q": -0.6132,
+      "v": -1.4598
+    },
+    "durban": {
+      "lagMin": 25.65,
+      "ageHours": 9.07,
+      "arcvDeg": 5.259,
+      "arclDeg": 5.28,
+      "dazDeg": 0.464,
+      "wArcmin": 0.0627,
+      "sdArcmin": 14.773,
+      "moonAltBest": 2.336,
+      "q": -0.6185,
+      "v": -1.5125
+    },
+    "observer_cities": [
+      "Cape Town"
+    ],
+    "sources": [
+      "icop"
+    ]
+  },
+  {
+    "hijri_year": 1423,
+    "hijri_month_num": 1,
+    "hijri_month_name": "Muharram",
+    "decision_evening": "2002-03-14",
+    "recorded_decision_evening": "2002-03-14",
+    "first_of_month": "2002-03-16",
+    "eid_date": null,
+    "sighted": false,
+    "best_station": "pretoria",
+    "sa_best_q": -0.3923,
+    "sa_best_v": 0.7488,
+    "sa_best_arcv": 7.155,
+    "sa_best_w": 0.1217,
+    "sa_best_arcl": 7.375,
+    "sa_best_lag": 32.11,
+    "sa_best_age": 14.36,
+    "cape_town": {
+      "lagMin": 33.98,
+      "ageHours": 15.05,
+      "arcvDeg": 6.987,
+      "arclDeg": 7.677,
+      "dazDeg": 3.183,
+      "wArcmin": 0.1318,
+      "sdArcmin": 14.705,
+      "moonAltBest": 3.27,
+      "q": -0.4029,
+      "v": 0.6426
+    },
+    "pretoria": {
+      "lagMin": 32.11,
+      "ageHours": 14.36,
+      "arcvDeg": 7.155,
+      "arclDeg": 7.375,
+      "dazDeg": 1.788,
+      "wArcmin": 0.1217,
+      "sdArcmin": 14.706,
+      "moonAltBest": 3.404,
+      "q": -0.3923,
+      "v": 0.7488
+    },
+    "durban": {
+      "lagMin": 32.42,
+      "ageHours": 14.19,
+      "arcvDeg": 6.962,
+      "arclDeg": 7.331,
+      "dazDeg": 2.296,
+      "wArcmin": 0.1202,
+      "sdArcmin": 14.705,
+      "moonAltBest": 3.238,
+      "q": -0.4125,
+      "v": 0.5468
+    },
+    "observer_cities": [
+      "Bakoven",
+      "Signal Hill",
+      "Stellenbosch",
+      "Three Anchor Bay"
+    ],
+    "sources": [
+      "icop"
+    ]
+  },
+  {
+    "hijri_year": 1423,
+    "hijri_month_num": 2,
+    "hijri_month_name": "Safar",
+    "decision_evening": "2002-04-13",
+    "recorded_decision_evening": "2002-04-13",
+    "first_of_month": "2002-04-15",
+    "eid_date": null,
+    "sighted": false,
+    "best_station": "pretoria",
+    "sa_best_q": -0.2272,
+    "sa_best_v": 2.3998,
+    "sa_best_arcv": 8.317,
+    "sa_best_w": 0.202,
+    "sa_best_arcl": 9.457,
+    "sa_best_lag": 37.91,
+    "sa_best_age": 20.53,
+    "cape_town": {
+      "lagMin": 38.17,
+      "ageHours": 21.07,
+      "arcvDeg": 7.704,
+      "arclDeg": 9.761,
+      "dazDeg": 5.998,
+      "wArcmin": 0.2152,
+      "sdArcmin": 14.866,
+      "moonAltBest": 3.624,
+      "q": -0.2806,
+      "v": 1.8663
+    },
+    "pretoria": {
+      "lagMin": 37.91,
+      "ageHours": 20.53,
+      "arcvDeg": 8.317,
+      "arclDeg": 9.457,
+      "dazDeg": 4.506,
+      "wArcmin": 0.202,
+      "sdArcmin": 14.866,
+      "moonAltBest": 4.001,
+      "q": -0.2272,
+      "v": 2.3998
+    },
+    "durban": {
+      "lagMin": 37.41,
+      "ageHours": 20.29,
+      "arcvDeg": 7.902,
+      "arclDeg": 9.385,
+      "dazDeg": 5.067,
+      "wArcmin": 0.1989,
+      "sdArcmin": 14.864,
+      "moonAltBest": 3.714,
+      "q": -0.2706,
+      "v": 1.9661
+    },
+    "observer_cities": [
+      "Cape Town",
+      "Durban",
+      "Johannesburg",
+      "Kimberley",
+      "Port Elizabeth",
+      "Signal Hill",
+      "Three Anchor Bay"
+    ],
+    "sources": [
+      "icop"
+    ]
+  },
+  {
+    "hijri_year": 1423,
+    "hijri_month_num": 3,
+    "hijri_month_name": "Rabi al-Awwal",
+    "decision_evening": "2002-05-13",
+    "recorded_decision_evening": "2002-05-13",
+    "first_of_month": "2002-05-14",
+    "eid_date": null,
+    "sighted": true,
+    "best_station": "pretoria",
+    "sa_best_q": 0.1099,
+    "sa_best_v": 5.7714,
+    "sa_best_arcv": 10.47,
+    "sa_best_w": 0.4084,
+    "sa_best_arcl": 13.298,
+    "sa_best_lag": 50.95,
+    "sa_best_age": 28.74,
+    "cape_town": {
+      "lagMin": 49.28,
+      "ageHours": 29.16,
+      "arcvDeg": 9.203,
+      "arclDeg": 13.586,
+      "dazDeg": 10.005,
+      "wArcmin": 0.4261,
+      "sdArcmin": 15.229,
+      "moonAltBest": 4.314,
+      "q": -0.0065,
+      "v": 4.6073
+    },
+    "pretoria": {
+      "lagMin": 50.95,
+      "ageHours": 28.74,
+      "arcvDeg": 10.47,
+      "arclDeg": 13.298,
+      "dazDeg": 8.21,
+      "wArcmin": 0.4084,
+      "sdArcmin": 15.23,
+      "moonAltBest": 5.053,
+      "q": 0.1099,
+      "v": 5.7714
+    },
+    "durban": {
+      "lagMin": 49.32,
+      "ageHours": 28.44,
+      "arcvDeg": 9.709,
+      "arclDeg": 13.191,
+      "dazDeg": 8.94,
+      "wArcmin": 0.4017,
+      "sdArcmin": 15.227,
+      "moonAltBest": 4.577,
+      "q": 0.0301,
+      "v": 4.9725
+    },
+    "observer_cities": [
+      "Cape Town"
+    ],
+    "sources": [
+      "icop"
+    ]
+  },
+  {
+    "hijri_year": 1423,
+    "hijri_month_num": 4,
+    "hijri_month_name": "Rabi al-Thani",
+    "decision_evening": "2002-06-11",
+    "recorded_decision_evening": "2002-06-11",
+    "first_of_month": "2002-06-13",
+    "eid_date": null,
+    "sighted": false,
+    "best_station": "pretoria",
+    "sa_best_q": -0.5615,
+    "sa_best_v": -0.9432,
+    "sa_best_arcv": 5.428,
+    "sa_best_w": 0.1273,
+    "sa_best_arcl": 7.335,
+    "sa_best_lag": 27.52,
+    "sa_best_age": 15.6,
+    "cape_town": {
+      "lagMin": 26.35,
+      "ageHours": 15.94,
+      "arcvDeg": 4.686,
+      "arclDeg": 7.614,
+      "dazDeg": 6.003,
+      "wArcmin": 0.1372,
+      "sdArcmin": 15.56,
+      "moonAltBest": 2.009,
+      "q": -0.6297,
+      "v": -1.6254
+    },
+    "pretoria": {
+      "lagMin": 27.52,
+      "ageHours": 15.6,
+      "arcvDeg": 5.428,
+      "arclDeg": 7.335,
+      "dazDeg": 4.935,
+      "wArcmin": 0.1273,
+      "sdArcmin": 15.56,
+      "moonAltBest": 2.442,
+      "q": -0.5615,
+      "v": -0.9432
+    },
+    "durban": {
+      "lagMin": 25.92,
+      "ageHours": 15.27,
+      "arcvDeg": 4.88,
+      "arclDeg": 7.211,
+      "dazDeg": 5.311,
+      "wArcmin": 0.123,
+      "sdArcmin": 15.556,
+      "moonAltBest": 2.097,
+      "q": -0.619,
+      "v": -1.5184
+    },
+    "observer_cities": [
+      "Cape Town",
+      "Three Anchor Bay"
+    ],
+    "sources": [
+      "icop"
+    ]
+  },
+  {
+    "hijri_year": 1423,
+    "hijri_month_num": 5,
+    "hijri_month_name": "Jumada al-Ula",
+    "decision_evening": "2002-07-11",
+    "recorded_decision_evening": "2002-07-11",
+    "first_of_month": "2002-07-12",
+    "eid_date": null,
+    "sighted": true,
+    "best_station": "pretoria",
+    "sa_best_q": 0.493,
+    "sa_best_v": 9.6023,
+    "sa_best_arcv": 13.233,
+    "sa_best_w": 0.5968,
+    "sa_best_arcl": 15.65,
+    "sa_best_lag": 66.71,
+    "sa_best_age": 29.08,
+    "cape_town": {
+      "lagMin": 66.63,
+      "ageHours": 29.44,
+      "arcvDeg": 11.923,
+      "arclDeg": 15.933,
+      "dazDeg": 10.587,
+      "wArcmin": 0.6183,
+      "sdArcmin": 16.097,
+      "moonAltBest": 5.666,
+      "q": 0.374,
+      "v": 8.4119
+    },
+    "pretoria": {
+      "lagMin": 66.71,
+      "ageHours": 29.08,
+      "arcvDeg": 13.233,
+      "arclDeg": 15.65,
+      "dazDeg": 8.374,
+      "wArcmin": 0.5968,
+      "sdArcmin": 16.099,
+      "moonAltBest": 6.456,
+      "q": 0.493,
+      "v": 9.6023
+    },
+    "durban": {
+      "lagMin": 65.31,
+      "ageHours": 28.75,
+      "arcvDeg": 12.361,
+      "arclDeg": 15.51,
+      "dazDeg": 9.388,
+      "wArcmin": 0.5861,
+      "sdArcmin": 16.094,
+      "moonAltBest": 5.905,
+      "q": 0.3998,
+      "v": 8.6704
+    },
+    "observer_cities": [
+      "Cape Town"
+    ],
+    "sources": [
+      "icop"
+    ]
+  },
+  {
+    "hijri_year": 1423,
+    "hijri_month_num": 6,
+    "hijri_month_name": "Jumada al-Akhirah",
+    "decision_evening": "2002-08-09",
+    "recorded_decision_evening": "2002-08-09",
+    "first_of_month": "2002-08-10",
+    "eid_date": null,
+    "sighted": true,
+    "best_station": "pretoria",
+    "sa_best_q": 0.0475,
+    "sa_best_v": 5.1472,
+    "sa_best_arcv": 10.136,
+    "sa_best_w": 0.3583,
+    "sa_best_arcl": 11.989,
+    "sa_best_lag": 48.65,
+    "sa_best_age": 20.49,
+    "cape_town": {
+      "lagMin": 49.04,
+      "ageHours": 20.94,
+      "arcvDeg": 9.31,
+      "arclDeg": 12.317,
+      "dazDeg": 8.073,
+      "wArcmin": 0.3781,
+      "sdArcmin": 16.427,
+      "moonAltBest": 4.363,
+      "q": -0.0235,
+      "v": 4.4367
+    },
+    "pretoria": {
+      "lagMin": 48.65,
+      "ageHours": 20.49,
+      "arcvDeg": 10.136,
+      "arclDeg": 11.989,
+      "dazDeg": 6.412,
+      "wArcmin": 0.3583,
+      "sdArcmin": 16.427,
+      "moonAltBest": 4.87,
+      "q": 0.0475,
+      "v": 5.1472
+    },
+    "durban": {
+      "lagMin": 47.4,
+      "ageHours": 20.21,
+      "arcvDeg": 9.461,
+      "arclDeg": 11.876,
+      "dazDeg": 7.187,
+      "wArcmin": 0.3516,
+      "sdArcmin": 16.424,
+      "moonAltBest": 4.436,
+      "q": -0.024,
+      "v": 4.4322
+    },
+    "observer_cities": [
+      "Bakoven",
+      "Cape Town"
+    ],
+    "sources": [
+      "icop"
+    ]
+  },
+  {
+    "hijri_year": 1423,
+    "hijri_month_num": 7,
+    "hijri_month_name": "Rajab",
+    "decision_evening": "2002-09-07",
+    "recorded_decision_evening": "2002-09-07",
+    "first_of_month": "2002-09-09",
+    "eid_date": null,
+    "sighted": false,
+    "best_station": "pretoria",
+    "sa_best_q": -0.4346,
+    "sa_best_v": 0.3255,
+    "sa_best_arcv": 6.403,
+    "sa_best_w": 0.1754,
+    "sa_best_arcl": 8.323,
+    "sa_best_lag": 29.5,
+    "sa_best_age": 12.78,
+    "cape_town": {
+      "lagMin": 29.64,
+      "ageHours": 13.36,
+      "arcvDeg": 5.909,
+      "arclDeg": 8.696,
+      "dazDeg": 6.382,
+      "wArcmin": 0.1915,
+      "sdArcmin": 16.656,
+      "moonAltBest": 2.637,
+      "q": -0.4743,
+      "v": -0.0714
+    },
+    "pretoria": {
+      "lagMin": 29.5,
+      "ageHours": 12.78,
+      "arcvDeg": 6.403,
+      "arclDeg": 8.323,
+      "dazDeg": 5.32,
+      "wArcmin": 0.1754,
+      "sdArcmin": 16.657,
+      "moonAltBest": 2.949,
+      "q": -0.4346,
+      "v": 0.3255
+    },
+    "durban": {
+      "lagMin": 28.11,
+      "ageHours": 12.55,
+      "arcvDeg": 5.866,
+      "arclDeg": 8.263,
+      "dazDeg": 5.822,
+      "wArcmin": 0.1729,
+      "sdArcmin": 16.655,
+      "moonAltBest": 2.603,
+      "q": -0.4899,
+      "v": -0.2272
+    },
+    "observer_cities": [],
+    "sources": [
+      "icop"
+    ]
+  },
+  {
+    "hijri_year": 1423,
+    "hijri_month_num": 8,
+    "hijri_month_name": "Shaban",
+    "decision_evening": "2002-10-07",
+    "recorded_decision_evening": "2002-10-07",
+    "first_of_month": "2002-10-08",
+    "eid_date": null,
+    "sighted": true,
+    "best_station": "pretoria",
+    "sa_best_q": 0.8535,
+    "sa_best_v": 13.2073,
+    "sa_best_arcv": 16.194,
+    "sa_best_w": 0.714,
+    "sa_best_arcl": 16.806,
+    "sa_best_lag": 74.55,
+    "sa_best_age": 28.86,
+    "cape_town": {
+      "lagMin": 79.34,
+      "ageHours": 29.59,
+      "arcvDeg": 15.811,
+      "arclDeg": 17.291,
+      "dazDeg": 7.022,
+      "wArcmin": 0.7553,
+      "sdArcmin": 16.714,
+      "moonAltBest": 7.906,
+      "q": 0.8376,
+      "v": 13.0475
+    },
+    "pretoria": {
+      "lagMin": 74.55,
+      "ageHours": 28.86,
+      "arcvDeg": 16.194,
+      "arclDeg": 16.806,
+      "dazDeg": 4.508,
+      "wArcmin": 0.714,
+      "sdArcmin": 16.719,
+      "moonAltBest": 8.166,
+      "q": 0.8535,
+      "v": 13.2073
+    },
+    "durban": {
+      "lagMin": 75.37,
+      "ageHours": 28.71,
+      "arcvDeg": 15.738,
+      "arclDeg": 16.744,
+      "dazDeg": 5.735,
+      "wArcmin": 0.7088,
+      "sdArcmin": 16.718,
+      "moonAltBest": 7.851,
+      "q": 0.8051,
+      "v": 12.7228
+    },
+    "observer_cities": [
+      "Cape Town",
+      "Three Anchor Bay"
+    ],
+    "sources": [
+      "icop"
+    ]
+  },
+  {
+    "hijri_year": 1423,
+    "hijri_month_num": 9,
+    "hijri_month_name": "Ramadan",
+    "decision_evening": "2002-11-05",
+    "recorded_decision_evening": "2002-11-05",
+    "first_of_month": "2002-11-06",
+    "eid_date": null,
+    "sighted": true,
+    "best_station": "cape_town",
+    "sa_best_q": 0.036,
+    "sa_best_v": 5.032,
+    "sa_best_arcv": 10.173,
+    "sa_best_w": 0.3323,
+    "sa_best_arcl": 11.491,
+    "sa_best_lag": 53.86,
+    "sa_best_age": 20.72,
+    "cape_town": {
+      "lagMin": 53.86,
+      "ageHours": 20.72,
+      "arcvDeg": 10.173,
+      "arclDeg": 11.491,
+      "dazDeg": 5.351,
+      "wArcmin": 0.3323,
+      "sdArcmin": 16.577,
+      "moonAltBest": 4.904,
+      "q": 0.036,
+      "v": 5.032
+    },
+    "pretoria": {
+      "lagMin": 49.79,
+      "ageHours": 19.85,
+      "arcvDeg": 10.339,
+      "arclDeg": 10.923,
+      "dazDeg": 3.529,
+      "wArcmin": 0.3004,
+      "sdArcmin": 16.583,
+      "moonAltBest": 5.037,
+      "q": 0.0338,
+      "v": 5.0097
+    },
+    "durban": {
+      "lagMin": 50.24,
+      "ageHours": 19.76,
+      "arcvDeg": 9.992,
+      "arclDeg": 10.903,
+      "dazDeg": 4.369,
+      "wArcmin": 0.2993,
+      "sdArcmin": 16.582,
+      "moonAltBest": 4.788,
+      "q": -0.0016,
+      "v": 4.6561
+    },
+    "observer_cities": [
+      "Cape Town",
+      "Three Anchor Bay"
+    ],
+    "sources": [
+      "icop"
+    ]
+  },
+  {
+    "hijri_year": 1423,
+    "hijri_month_num": 10,
+    "hijri_month_name": "Shawwal",
+    "decision_evening": "2002-12-04",
+    "recorded_decision_evening": "2002-12-04",
+    "first_of_month": "2002-12-06",
+    "eid_date": "2002-12-06",
+    "sighted": false,
+    "best_station": "cape_town",
+    "sa_best_q": -0.6999,
+    "sa_best_v": -2.3267,
+    "sa_best_arcv": 4.451,
+    "sa_best_w": 0.0618,
+    "sa_best_arcl": 4.99,
+    "sa_best_lag": 25.03,
+    "sa_best_age": 10.17,
+    "cape_town": {
+      "lagMin": 25.03,
+      "ageHours": 10.17,
+      "arcvDeg": 4.451,
+      "arclDeg": 4.99,
+      "dazDeg": 2.257,
+      "wArcmin": 0.0618,
+      "sdArcmin": 16.3,
+      "moonAltBest": 1.917,
+      "q": -0.6999,
+      "v": -2.3267
+    },
+    "pretoria": {
+      "lagMin": 21.3,
+      "ageHours": 9.2,
+      "arcvDeg": 4.207,
+      "arclDeg": 4.372,
+      "dazDeg": 1.192,
+      "wArcmin": 0.0475,
+      "sdArcmin": 16.306,
+      "moonAltBest": 1.841,
+      "q": -0.7332,
+      "v": -2.6597
+    },
+    "durban": {
+      "lagMin": 21.65,
+      "ageHours": 9.16,
+      "arcvDeg": 4.076,
+      "arclDeg": 4.377,
+      "dazDeg": 1.596,
+      "wArcmin": 0.0476,
+      "sdArcmin": 16.306,
+      "moonAltBest": 1.711,
+      "q": -0.7462,
+      "v": -2.79
+    },
+    "observer_cities": [
+      "Cape Town",
+      "Three Anchor Bay"
+    ],
+    "sources": [
+      "icop"
+    ]
+  },
+  {
+    "hijri_year": 1423,
+    "hijri_month_num": 11,
+    "hijri_month_name": "Dhul Qadah",
+    "decision_evening": "2003-01-03",
+    "recorded_decision_evening": "2003-01-03",
+    "first_of_month": "2003-01-04",
+    "eid_date": null,
+    "sighted": true,
+    "best_station": "pretoria",
+    "sa_best_q": 0.0117,
+    "sa_best_v": 4.7886,
+    "sa_best_arcv": 10.228,
+    "sa_best_w": 0.2818,
+    "sa_best_arcl": 10.84,
+    "sa_best_lag": 51.87,
+    "sa_best_age": 20.65,
+    "cape_town": {
+      "lagMin": 55.63,
+      "ageHours": 21.63,
+      "arcvDeg": 9.887,
+      "arclDeg": 11.419,
+      "dazDeg": 5.719,
+      "wArcmin": 0.3124,
+      "sdArcmin": 15.783,
+      "moonAltBest": 4.809,
+      "q": -0.0043,
+      "v": 4.6291
+    },
+    "pretoria": {
+      "lagMin": 51.87,
+      "ageHours": 20.65,
+      "arcvDeg": 10.228,
+      "arclDeg": 10.84,
+      "dazDeg": 3.595,
+      "wArcmin": 0.2818,
+      "sdArcmin": 15.792,
+      "moonAltBest": 5.013,
+      "q": 0.0117,
+      "v": 4.7886
+    },
+    "durban": {
+      "lagMin": 52.6,
+      "ageHours": 20.62,
+      "arcvDeg": 9.889,
+      "arclDeg": 10.853,
+      "dazDeg": 4.478,
+      "wArcmin": 0.2825,
+      "sdArcmin": 15.791,
+      "moonAltBest": 4.775,
+      "q": -0.0218,
+      "v": 4.4537
+    },
+    "observer_cities": [
+      "Cape Town",
+      "Signal Hill",
+      "Three Anchor Bay"
+    ],
+    "sources": [
+      "icop"
+    ]
+  },
+  {
+    "hijri_year": 1423,
+    "hijri_month_num": 12,
+    "hijri_month_name": "Dhul Hijjah",
+    "decision_evening": "2003-02-01",
+    "recorded_decision_evening": "2003-02-01",
+    "first_of_month": "2003-02-03",
+    "eid_date": "2003-02-12",
+    "sighted": false,
+    "best_station": "cape_town",
+    "sa_best_q": -0.6436,
+    "sa_best_v": -1.7644,
+    "sa_best_arcv": 5.028,
+    "sa_best_w": 0.0593,
+    "sa_best_arcl": 5.029,
+    "sa_best_lag": 26.66,
+    "sa_best_age": 7.05,
+    "cape_town": {
+      "lagMin": 26.66,
+      "ageHours": 7.05,
+      "arcvDeg": 5.028,
+      "arclDeg": 5.029,
+      "dazDeg": 0.084,
+      "wArcmin": 0.0593,
+      "sdArcmin": 15.413,
+      "moonAltBest": 2.218,
+      "q": -0.6436,
+      "v": -1.7644
+    },
+    "pretoria": {
+      "lagMin": 22.37,
+      "ageHours": 6.16,
+      "arcvDeg": 4.631,
+      "arclDeg": 4.771,
+      "dazDeg": 1.145,
+      "wArcmin": 0.0534,
+      "sdArcmin": 15.418,
+      "moonAltBest": 2.06,
+      "q": -0.687,
+      "v": -2.1981
+    },
+    "durban": {
+      "lagMin": 23.6,
+      "ageHours": 6.09,
+      "arcvDeg": 4.68,
+      "arclDeg": 4.737,
+      "dazDeg": 0.738,
+      "wArcmin": 0.0527,
+      "sdArcmin": 15.418,
+      "moonAltBest": 2.021,
+      "q": -0.6827,
+      "v": -2.1546
+    },
+    "observer_cities": [
+      "Cape Town"
+    ],
+    "sources": [
+      "icop"
+    ]
+  },
+  {
+    "hijri_year": 1424,
+    "hijri_month_num": 1,
+    "hijri_month_name": "Muharram",
+    "decision_evening": "2003-03-03",
+    "recorded_decision_evening": "2003-03-03",
+    "first_of_month": "2003-03-05",
+    "eid_date": null,
+    "sighted": false,
+    "best_station": "pretoria",
+    "sa_best_q": -0.3913,
+    "sa_best_v": 0.7589,
+    "sa_best_arcv": 7.145,
+    "sa_best_w": 0.125,
+    "sa_best_arcl": 7.404,
+    "sa_best_lag": 32.39,
+    "sa_best_age": 14.01,
+    "cape_town": {
+      "lagMin": 34.28,
+      "ageHours": 14.75,
+      "arcvDeg": 6.968,
+      "arclDeg": 7.746,
+      "dazDeg": 3.386,
+      "wArcmin": 0.1368,
+      "sdArcmin": 14.988,
+      "moonAltBest": 3.26,
+      "q": -0.4018,
+      "v": 0.6537
+    },
+    "pretoria": {
+      "lagMin": 32.39,
+      "ageHours": 14.01,
+      "arcvDeg": 7.145,
+      "arclDeg": 7.404,
+      "dazDeg": 1.943,
+      "wArcmin": 0.125,
+      "sdArcmin": 14.992,
+      "moonAltBest": 3.396,
+      "q": -0.3913,
+      "v": 0.7589
+    },
+    "durban": {
+      "lagMin": 32.69,
+      "ageHours": 13.86,
+      "arcvDeg": 6.945,
+      "arclDeg": 7.369,
+      "dazDeg": 2.465,
+      "wArcmin": 0.1238,
+      "sdArcmin": 14.992,
+      "moonAltBest": 3.226,
+      "q": -0.412,
+      "v": 0.5515
+    },
+    "observer_cities": [
+      "Cape Town"
+    ],
+    "sources": [
+      "icop"
+    ]
+  },
+  {
+    "hijri_year": 1424,
+    "hijri_month_num": 2,
+    "hijri_month_name": "Safar",
+    "decision_evening": "2003-04-02",
+    "recorded_decision_evening": "2003-04-02",
+    "first_of_month": "2003-04-04",
+    "eid_date": null,
+    "sighted": false,
+    "best_station": "pretoria",
+    "sa_best_q": -0.2786,
+    "sa_best_v": 1.8864,
+    "sa_best_arcv": 7.845,
+    "sa_best_w": 0.1951,
+    "sa_best_arcl": 9.328,
+    "sa_best_lag": 35.34,
+    "sa_best_age": 20.76,
+    "cape_town": {
+      "lagMin": 35.03,
+      "ageHours": 21.35,
+      "arcvDeg": 7.17,
+      "arclDeg": 9.659,
+      "dazDeg": 6.476,
+      "wArcmin": 0.2091,
+      "sdArcmin": 14.748,
+      "moonAltBest": 3.354,
+      "q": -0.3376,
+      "v": 1.2961
+    },
+    "pretoria": {
+      "lagMin": 35.34,
+      "ageHours": 20.76,
+      "arcvDeg": 7.845,
+      "arclDeg": 9.328,
+      "dazDeg": 5.05,
+      "wArcmin": 0.1951,
+      "sdArcmin": 14.75,
+      "moonAltBest": 3.76,
+      "q": -0.2786,
+      "v": 1.8864
+    },
+    "durban": {
+      "lagMin": 34.62,
+      "ageHours": 20.54,
+      "arcvDeg": 7.407,
+      "arclDeg": 9.27,
+      "dazDeg": 5.578,
+      "wArcmin": 0.1926,
+      "sdArcmin": 14.749,
+      "moonAltBest": 3.462,
+      "q": -0.3239,
+      "v": 1.4332
+    },
+    "observer_cities": [],
+    "sources": [
+      "icop"
+    ]
+  },
+  {
+    "hijri_year": 1424,
+    "hijri_month_num": 4,
+    "hijri_month_name": "Rabi al-Thani",
+    "decision_evening": "2003-06-01",
+    "recorded_decision_evening": "2003-06-01",
+    "first_of_month": "2003-06-02",
+    "eid_date": null,
+    "sighted": true,
+    "best_station": "pretoria",
+    "sa_best_q": 0.2983,
+    "sa_best_v": 7.6553,
+    "sa_best_arcv": 11.421,
+    "sa_best_w": 0.5726,
+    "sa_best_arcl": 15.913,
+    "sa_best_lag": 58.17,
+    "sa_best_age": 35.05,
+    "cape_town": {
+      "lagMin": 54.39,
+      "ageHours": 35.41,
+      "arcvDeg": 9.611,
+      "arclDeg": 16.174,
+      "dazDeg": 13.024,
+      "wArcmin": 0.5912,
+      "sdArcmin": 14.938,
+      "moonAltBest": 4.423,
+      "q": 0.1277,
+      "v": 5.9491
+    },
+    "pretoria": {
+      "lagMin": 58.17,
+      "ageHours": 35.05,
+      "arcvDeg": 11.421,
+      "arclDeg": 15.913,
+      "dazDeg": 11.1,
+      "wArcmin": 0.5726,
+      "sdArcmin": 14.941,
+      "moonAltBest": 5.456,
+      "q": 0.2983,
+      "v": 7.6553
+    },
+    "durban": {
+      "lagMin": 55.42,
+      "ageHours": 34.73,
+      "arcvDeg": 10.378,
+      "arclDeg": 15.802,
+      "dazDeg": 11.933,
+      "wArcmin": 0.5645,
+      "sdArcmin": 14.937,
+      "moonAltBest": 4.828,
+      "q": 0.1895,
+      "v": 6.5673
+    },
+    "observer_cities": [],
+    "sources": [
+      "icop"
+    ]
+  },
+  {
+    "hijri_year": 1424,
+    "hijri_month_num": 6,
+    "hijri_month_name": "Jumada al-Akhirah",
+    "decision_evening": "2003-07-30",
+    "recorded_decision_evening": "2003-07-30",
+    "first_of_month": "2003-07-31",
+    "eid_date": null,
+    "sighted": true,
+    "best_station": "pretoria",
+    "sa_best_q": 0.721,
+    "sa_best_v": 11.882,
+    "sa_best_arcv": 15.022,
+    "sa_best_w": 0.6858,
+    "sa_best_arcl": 17.001,
+    "sa_best_lag": 73.05,
+    "sa_best_age": 32.78,
+    "cape_town": {
+      "lagMin": 74.12,
+      "ageHours": 33.19,
+      "arcvDeg": 13.844,
+      "arclDeg": 17.285,
+      "dazDeg": 10.374,
+      "wArcmin": 0.7087,
+      "sdArcmin": 15.693,
+      "moonAltBest": 6.731,
+      "q": 0.6156,
+      "v": 10.8281
+    },
+    "pretoria": {
+      "lagMin": 73.05,
+      "ageHours": 32.78,
+      "arcvDeg": 15.022,
+      "arclDeg": 17.001,
+      "dazDeg": 7.982,
+      "wArcmin": 0.6858,
+      "sdArcmin": 15.693,
+      "moonAltBest": 7.457,
+      "q": 0.721,
+      "v": 11.882
+    },
+    "durban": {
+      "lagMin": 72.24,
+      "ageHours": 32.48,
+      "arcvDeg": 14.213,
+      "arclDeg": 16.883,
+      "dazDeg": 9.135,
+      "wArcmin": 0.6762,
+      "sdArcmin": 15.689,
+      "moonAltBest": 6.934,
+      "q": 0.6348,
+      "v": 11.0205
+    },
+    "observer_cities": [],
+    "sources": [
+      "icop"
+    ]
+  },
+  {
+    "hijri_year": 1424,
+    "hijri_month_num": 7,
+    "hijri_month_name": "Rajab",
+    "decision_evening": "2003-08-28",
+    "recorded_decision_evening": "2003-08-28",
+    "first_of_month": "2003-08-29",
+    "eid_date": null,
+    "sighted": true,
+    "best_station": "pretoria",
+    "sa_best_q": 0.1478,
+    "sa_best_v": 6.15,
+    "sa_best_arcv": 11.069,
+    "sa_best_w": 0.3703,
+    "sa_best_arcl": 12.327,
+    "sa_best_lag": 51.23,
+    "sa_best_age": 22.44,
+    "cape_town": {
+      "lagMin": 52.79,
+      "ageHours": 22.97,
+      "arcvDeg": 10.458,
+      "arclDeg": 12.668,
+      "dazDeg": 7.16,
+      "wArcmin": 0.391,
+      "sdArcmin": 16.062,
+      "moonAltBest": 5.013,
+      "q": 0.0987,
+      "v": 5.6591
+    },
+    "pretoria": {
+      "lagMin": 51.23,
+      "ageHours": 22.44,
+      "arcvDeg": 11.069,
+      "arclDeg": 12.327,
+      "dazDeg": 5.433,
+      "wArcmin": 0.3703,
+      "sdArcmin": 16.061,
+      "moonAltBest": 5.407,
+      "q": 0.1478,
+      "v": 6.15
+    },
+    "durban": {
+      "lagMin": 50.63,
+      "ageHours": 22.19,
+      "arcvDeg": 10.508,
+      "arclDeg": 12.236,
+      "dazDeg": 6.277,
+      "wArcmin": 0.3648,
+      "sdArcmin": 16.058,
+      "moonAltBest": 5.032,
+      "q": 0.0885,
+      "v": 5.557
+    },
+    "observer_cities": [
+      "Cape Town",
+      "Johannesburg",
+      "Port Elizabeth"
+    ],
+    "sources": [
+      "icop"
+    ]
+  },
+  {
+    "hijri_year": 1424,
+    "hijri_month_num": 8,
+    "hijri_month_name": "Shaban",
+    "decision_evening": "2003-09-26",
+    "recorded_decision_evening": "2003-09-26",
+    "first_of_month": "2003-09-28",
+    "eid_date": null,
+    "sighted": false,
+    "best_station": "pretoria",
+    "sa_best_q": -0.4706,
+    "sa_best_v": -0.0338,
+    "sa_best_arcv": 6.304,
+    "sa_best_w": 0.1329,
+    "sa_best_arcl": 7.301,
+    "sa_best_lag": 28.72,
+    "sa_best_age": 12.92,
+    "cape_town": {
+      "lagMin": 30.21,
+      "ageHours": 13.59,
+      "arcvDeg": 6.095,
+      "arclDeg": 7.713,
+      "dazDeg": 4.73,
+      "wArcmin": 0.1483,
+      "sdArcmin": 16.397,
+      "moonAltBest": 2.753,
+      "q": -0.482,
+      "v": -0.1484
+    },
+    "pretoria": {
+      "lagMin": 28.72,
+      "ageHours": 12.92,
+      "arcvDeg": 6.304,
+      "arclDeg": 7.301,
+      "dazDeg": 3.686,
+      "wArcmin": 0.1329,
+      "sdArcmin": 16.395,
+      "moonAltBest": 2.916,
+      "q": -0.4706,
+      "v": -0.0338
+    },
+    "durban": {
+      "lagMin": 28.03,
+      "ageHours": 12.74,
+      "arcvDeg": 5.918,
+      "arclDeg": 7.251,
+      "dazDeg": 4.191,
+      "wArcmin": 0.1311,
+      "sdArcmin": 16.392,
+      "moonAltBest": 2.648,
+      "q": -0.5103,
+      "v": -0.4308
+    },
+    "observer_cities": [],
+    "sources": [
+      "icop"
+    ]
+  },
+  {
+    "hijri_year": 1424,
+    "hijri_month_num": 9,
+    "hijri_month_name": "Ramadan",
+    "decision_evening": "2003-10-26",
+    "recorded_decision_evening": "2003-10-26",
+    "first_of_month": "2003-10-27",
+    "eid_date": null,
+    "sighted": true,
+    "best_station": "cape_town",
+    "sa_best_q": 0.7143,
+    "sa_best_v": 11.8151,
+    "sa_best_arcv": 15.17,
+    "sa_best_w": 0.6467,
+    "sa_best_arcl": 15.999,
+    "sa_best_lag": 79.28,
+    "sa_best_age": 28.3,
+    "cape_town": {
+      "lagMin": 79.28,
+      "ageHours": 28.3,
+      "arcvDeg": 15.17,
+      "arclDeg": 15.999,
+      "dazDeg": 5.099,
+      "wArcmin": 0.6467,
+      "sdArcmin": 16.696,
+      "moonAltBest": 7.532,
+      "q": 0.7143,
+      "v": 11.8151
+    },
+    "pretoria": {
+      "lagMin": 72.6,
+      "ageHours": 27.48,
+      "arcvDeg": 15.239,
+      "arclDeg": 15.453,
+      "dazDeg": 2.57,
+      "wArcmin": 0.6037,
+      "sdArcmin": 16.698,
+      "moonAltBest": 7.616,
+      "q": 0.6975,
+      "v": 11.6467
+    },
+    "durban": {
+      "lagMin": 74.27,
+      "ageHours": 27.37,
+      "arcvDeg": 14.945,
+      "arclDeg": 15.412,
+      "dazDeg": 3.775,
+      "wArcmin": 0.6004,
+      "sdArcmin": 16.696,
+      "moonAltBest": 7.393,
+      "q": 0.6663,
+      "v": 11.3346
+    },
+    "observer_cities": [],
+    "sources": [
+      "icop"
+    ]
+  },
+  {
+    "hijri_year": 1424,
+    "hijri_month_num": 10,
+    "hijri_month_name": "Shawwal",
+    "decision_evening": "2003-11-24",
+    "recorded_decision_evening": "2003-11-24",
+    "first_of_month": "2003-11-25",
+    "eid_date": "2003-11-25",
+    "sighted": true,
+    "best_station": "cape_town",
+    "sa_best_q": -0.0203,
+    "sa_best_v": 4.4689,
+    "sa_best_arcv": 9.919,
+    "sa_best_w": 0.2799,
+    "sa_best_arcl": 10.493,
+    "sa_best_lag": 55.57,
+    "sa_best_age": 18.6,
+    "cape_town": {
+      "lagMin": 55.57,
+      "ageHours": 18.6,
+      "arcvDeg": 9.919,
+      "arclDeg": 10.493,
+      "dazDeg": 3.426,
+      "wArcmin": 0.2799,
+      "sdArcmin": 16.737,
+      "moonAltBest": 4.73,
+      "q": -0.0203,
+      "v": 4.4689
+    },
+    "pretoria": {
+      "lagMin": 49.27,
+      "ageHours": 17.67,
+      "arcvDeg": 9.758,
+      "arclDeg": 9.871,
+      "dazDeg": 1.486,
+      "wArcmin": 0.2478,
+      "sdArcmin": 16.74,
+      "moonAltBest": 4.688,
+      "q": -0.0555,
+      "v": 4.1167
+    },
+    "durban": {
+      "lagMin": 50.72,
+      "ageHours": 17.62,
+      "arcvDeg": 9.583,
+      "arclDeg": 9.862,
+      "dazDeg": 2.331,
+      "wArcmin": 0.2473,
+      "sdArcmin": 16.739,
+      "moonAltBest": 4.531,
+      "q": -0.0734,
+      "v": 3.9384
+    },
+    "observer_cities": [
+      "Bloemfontein",
+      "Cape Town",
+      "Port Elizabeth"
+    ],
+    "sources": [
+      "icop"
+    ]
+  },
+  {
+    "hijri_year": 1425,
+    "hijri_month_num": 1,
+    "hijri_month_name": "Muharram",
+    "decision_evening": "2004-02-20",
+    "recorded_decision_evening": "2004-02-20",
+    "first_of_month": "2004-02-22",
+    "eid_date": null,
+    "sighted": false,
+    "best_station": "cape_town",
+    "sa_best_q": -0.5953,
+    "sa_best_v": -1.2813,
+    "sa_best_arcv": 5.42,
+    "sa_best_w": 0.074,
+    "sa_best_arcl": 5.542,
+    "sa_best_lag": 27.35,
+    "sa_best_age": 8.26,
+    "cape_town": {
+      "lagMin": 27.35,
+      "ageHours": 8.26,
+      "arcvDeg": 5.42,
+      "arclDeg": 5.542,
+      "dazDeg": 1.159,
+      "wArcmin": 0.074,
+      "sdArcmin": 15.834,
+      "moonAltBest": 2.432,
+      "q": -0.5953,
+      "v": -1.2813
+    },
+    "pretoria": {
+      "lagMin": 24.29,
+      "ageHours": 7.47,
+      "arcvDeg": 5.239,
+      "arclDeg": 5.241,
+      "dazDeg": 0.124,
+      "wArcmin": 0.0662,
+      "sdArcmin": 15.839,
+      "moonAltBest": 2.382,
+      "q": -0.6182,
+      "v": -1.5104
+    },
+    "durban": {
+      "lagMin": 25.06,
+      "ageHours": 7.35,
+      "arcvDeg": 5.196,
+      "arclDeg": 5.204,
+      "dazDeg": 0.285,
+      "wArcmin": 0.0653,
+      "sdArcmin": 15.84,
+      "moonAltBest": 2.297,
+      "q": -0.6231,
+      "v": -1.5589
+    },
+    "observer_cities": [],
+    "sources": [
+      "icop"
+    ]
+  },
+  {
+    "hijri_year": 1425,
+    "hijri_month_num": 2,
+    "hijri_month_name": "Safar",
+    "decision_evening": "2004-03-21",
+    "recorded_decision_evening": "2004-03-21",
+    "first_of_month": "2004-03-23",
+    "eid_date": null,
+    "sighted": false,
+    "best_station": "pretoria",
+    "sa_best_q": -0.3898,
+    "sa_best_v": 0.7743,
+    "sa_best_arcv": 6.902,
+    "sa_best_w": 0.1673,
+    "sa_best_arcl": 8.475,
+    "sa_best_lag": 30.97,
+    "sa_best_age": 17.58,
+    "cape_town": {
+      "lagMin": 30.51,
+      "ageHours": 18.23,
+      "arcvDeg": 6.276,
+      "arclDeg": 8.864,
+      "dazDeg": 6.263,
+      "wArcmin": 0.1829,
+      "sdArcmin": 15.315,
+      "moonAltBest": 2.89,
+      "q": -0.4428,
+      "v": 0.2437
+    },
+    "pretoria": {
+      "lagMin": 30.97,
+      "ageHours": 17.58,
+      "arcvDeg": 6.902,
+      "arclDeg": 8.475,
+      "dazDeg": 4.922,
+      "wArcmin": 0.1673,
+      "sdArcmin": 15.321,
+      "moonAltBest": 3.264,
+      "q": -0.3898,
+      "v": 0.7743
+    },
+    "durban": {
+      "lagMin": 30.17,
+      "ageHours": 17.39,
+      "arcvDeg": 6.48,
+      "arclDeg": 8.424,
+      "dazDeg": 5.385,
+      "wArcmin": 0.1653,
+      "sdArcmin": 15.321,
+      "moonAltBest": 2.979,
+      "q": -0.4331,
+      "v": 0.3406
+    },
+    "observer_cities": [],
+    "sources": [
+      "icop"
+    ]
+  },
+  {
+    "hijri_year": 1425,
+    "hijri_month_num": 3,
+    "hijri_month_name": "Rabi al-Awwal",
+    "decision_evening": "2004-04-20",
+    "recorded_decision_evening": "2004-04-20",
+    "first_of_month": "2004-04-21",
+    "eid_date": null,
+    "sighted": true,
+    "best_station": "pretoria",
+    "sa_best_q": -0.2212,
+    "sa_best_v": 2.4605,
+    "sa_best_arcv": 7.669,
+    "sa_best_w": 0.3208,
+    "sa_best_arcl": 11.901,
+    "sa_best_lag": 35.84,
+    "sa_best_age": 26.41,
+    "cape_town": {
+      "lagMin": 32.42,
+      "ageHours": 26.92,
+      "arcvDeg": 6.356,
+      "arclDeg": 12.232,
+      "dazDeg": 10.457,
+      "wArcmin": 0.3388,
+      "sdArcmin": 14.921,
+      "moonAltBest": 2.87,
+      "q": -0.3419,
+      "v": 1.2527
+    },
+    "pretoria": {
+      "lagMin": 35.84,
+      "ageHours": 26.41,
+      "arcvDeg": 7.669,
+      "arclDeg": 11.901,
+      "dazDeg": 9.108,
+      "wArcmin": 0.3208,
+      "sdArcmin": 14.926,
+      "moonAltBest": 3.608,
+      "q": -0.2212,
+      "v": 2.4605
+    },
+    "durban": {
+      "lagMin": 33.56,
+      "ageHours": 26.15,
+      "arcvDeg": 6.903,
+      "arclDeg": 11.825,
+      "dazDeg": 9.607,
+      "wArcmin": 0.3167,
+      "sdArcmin": 14.925,
+      "moonAltBest": 3.142,
+      "q": -0.3002,
+      "v": 1.6704
+    },
+    "observer_cities": [
+      "Cape Town",
+      "Three Anchor Bay"
+    ],
+    "sources": [
+      "icop"
+    ]
+  },
+  {
+    "hijri_year": 1425,
+    "hijri_month_num": 4,
+    "hijri_month_name": "Rabi al-Thani",
+    "decision_evening": "2004-05-19",
+    "recorded_decision_evening": "2004-05-19",
+    "first_of_month": "2004-05-21",
+    "eid_date": null,
+    "sighted": false,
+    "best_station": "pretoria",
+    "sa_best_q": -0.9949,
+    "sa_best_v": -5.2772,
+    "sa_best_arcv": 1.55,
+    "sa_best_w": 0.0538,
+    "sa_best_arcl": 4.897,
+    "sa_best_lag": 7.57,
+    "sa_best_age": 10.58,
+    "cape_town": {
+      "lagMin": 4.82,
+      "ageHours": 10.97,
+      "arcvDeg": 0.901,
+      "arclDeg": 5.183,
+      "dazDeg": 5.104,
+      "wArcmin": 0.0603,
+      "sdArcmin": 14.748,
+      "moonAltBest": 0.214,
+      "q": -1.0557,
+      "v": -5.8851
+    },
+    "pretoria": {
+      "lagMin": 7.57,
+      "ageHours": 10.58,
+      "arcvDeg": 1.55,
+      "arclDeg": 4.897,
+      "dazDeg": 4.646,
+      "wArcmin": 0.0538,
+      "sdArcmin": 14.75,
+      "moonAltBest": 0.558,
+      "q": -0.9949,
+      "v": -5.2772
+    },
+    "durban": {
+      "lagMin": 5.5,
+      "ageHours": 10.26,
+      "arcvDeg": 1.083,
+      "arclDeg": 4.83,
+      "dazDeg": 4.708,
+      "wArcmin": 0.0524,
+      "sdArcmin": 14.749,
+      "moonAltBest": 0.283,
+      "q": -1.0425,
+      "v": -5.7526
+    },
+    "observer_cities": [],
+    "sources": [
+      "icop"
+    ]
+  },
+  {
+    "hijri_year": 1425,
+    "hijri_month_num": 5,
+    "hijri_month_name": "Jumada al-Ula",
+    "decision_evening": "2004-06-18",
+    "recorded_decision_evening": "2004-06-18",
+    "first_of_month": "2004-06-20",
+    "eid_date": null,
+    "sighted": false,
+    "best_station": "pretoria",
+    "sa_best_q": -0.5895,
+    "sa_best_v": -1.2234,
+    "sa_best_arcv": 4.781,
+    "sa_best_w": 0.1876,
+    "sa_best_arcl": 9.16,
+    "sa_best_lag": 24.65,
+    "sa_best_age": 18.94,
+    "cape_town": {
+      "lagMin": 20.39,
+      "ageHours": 19.28,
+      "arcvDeg": 3.552,
+      "arclDeg": 9.411,
+      "dazDeg": 8.717,
+      "wArcmin": 0.198,
+      "sdArcmin": 14.709,
+      "moonAltBest": 1.428,
+      "q": -0.7061,
+      "v": -2.389
+    },
+    "pretoria": {
+      "lagMin": 24.65,
+      "ageHours": 18.94,
+      "arcvDeg": 4.781,
+      "arclDeg": 9.16,
+      "dazDeg": 7.816,
+      "wArcmin": 0.1876,
+      "sdArcmin": 14.712,
+      "moonAltBest": 2.088,
+      "q": -0.5895,
+      "v": -1.2234
+    },
+    "durban": {
+      "lagMin": 21.61,
+      "ageHours": 18.6,
+      "arcvDeg": 3.995,
+      "arclDeg": 9.078,
+      "dazDeg": 8.154,
+      "wArcmin": 0.1842,
+      "sdArcmin": 14.71,
+      "moonAltBest": 1.633,
+      "q": -0.6702,
+      "v": -2.0296
+    },
+    "observer_cities": [],
+    "sources": [
+      "icop"
+    ]
+  },
+  {
+    "hijri_year": 1425,
+    "hijri_month_num": 6,
+    "hijri_month_name": "Jumada al-Akhirah",
+    "decision_evening": "2004-07-18",
+    "recorded_decision_evening": "2004-07-18",
+    "first_of_month": "2004-07-19",
+    "eid_date": null,
+    "sighted": true,
+    "best_station": "pretoria",
+    "sa_best_q": 0.1297,
+    "sa_best_v": 5.9688,
+    "sa_best_arcv": 10.666,
+    "sa_best_w": 0.4086,
+    "sa_best_arcl": 13.445,
+    "sa_best_lag": 53.21,
+    "sa_best_age": 28.18,
+    "cape_town": {
+      "lagMin": 51.97,
+      "ageHours": 28.55,
+      "arcvDeg": 9.412,
+      "arclDeg": 13.696,
+      "dazDeg": 9.961,
+      "wArcmin": 0.4239,
+      "sdArcmin": 14.908,
+      "moonAltBest": 4.385,
+      "q": 0.0131,
+      "v": 4.8035
+    },
+    "pretoria": {
+      "lagMin": 53.21,
+      "ageHours": 28.18,
+      "arcvDeg": 10.666,
+      "arclDeg": 13.445,
+      "dazDeg": 8.198,
+      "wArcmin": 0.4086,
+      "sdArcmin": 14.91,
+      "moonAltBest": 5.125,
+      "q": 0.1297,
+      "v": 5.9688
+    },
+    "durban": {
+      "lagMin": 51.43,
+      "ageHours": 27.85,
+      "arcvDeg": 9.842,
+      "arclDeg": 13.347,
+      "dazDeg": 9.026,
+      "wArcmin": 0.4026,
+      "sdArcmin": 14.906,
+      "moonAltBest": 4.61,
+      "q": 0.0438,
+      "v": 5.1105
+    },
+    "observer_cities": [
+      "Kimberley",
+      "Signal Hill",
+      "Stellenbosch"
+    ],
+    "sources": [
+      "icop"
+    ]
+  },
+  {
+    "hijri_year": 1425,
+    "hijri_month_num": 7,
+    "hijri_month_name": "Rajab",
+    "decision_evening": "2004-08-16",
+    "recorded_decision_evening": "2004-08-16",
+    "first_of_month": "2004-08-18",
+    "eid_date": null,
+    "sighted": false,
+    "best_station": "pretoria",
+    "sa_best_q": -0.5437,
+    "sa_best_v": -0.7651,
+    "sa_best_arcv": 5.56,
+    "sa_best_w": 0.1349,
+    "sa_best_arcl": 7.652,
+    "sa_best_lag": 26.22,
+    "sa_best_age": 14.4,
+    "cape_town": {
+      "lagMin": 25.52,
+      "ageHours": 14.88,
+      "arcvDeg": 4.944,
+      "arclDeg": 7.93,
+      "dazDeg": 6.202,
+      "wArcmin": 0.1449,
+      "sdArcmin": 15.15,
+      "moonAltBest": 2.152,
+      "q": -0.5992,
+      "v": -1.3199
+    },
+    "pretoria": {
+      "lagMin": 26.22,
+      "ageHours": 14.4,
+      "arcvDeg": 5.56,
+      "arclDeg": 7.652,
+      "dazDeg": 5.259,
+      "wArcmin": 0.1349,
+      "sdArcmin": 15.149,
+      "moonAltBest": 2.523,
+      "q": -0.5437,
+      "v": -0.7651
+    },
+    "durban": {
+      "lagMin": 24.67,
+      "ageHours": 14.13,
+      "arcvDeg": 5.019,
+      "arclDeg": 7.596,
+      "dazDeg": 5.704,
+      "wArcmin": 0.1329,
+      "sdArcmin": 15.146,
+      "moonAltBest": 2.178,
+      "q": -0.5991,
+      "v": -1.3187
+    },
+    "observer_cities": [],
+    "sources": [
+      "icop"
+    ]
+  },
+  {
+    "hijri_year": 1425,
+    "hijri_month_num": 8,
+    "hijri_month_name": "Shaban",
+    "decision_evening": "2004-09-15",
+    "recorded_decision_evening": "2004-09-15",
+    "first_of_month": "2004-09-16",
+    "eid_date": null,
+    "sighted": true,
+    "best_station": "pretoria",
+    "sa_best_q": 0.2567,
+    "sa_best_v": 7.2385,
+    "sa_best_arcv": 12.159,
+    "sa_best_w": 0.3701,
+    "sa_best_arcl": 12.485,
+    "sa_best_lag": 55.17,
+    "sa_best_age": 25.52,
+    "cape_town": {
+      "lagMin": 59.01,
+      "ageHours": 26.14,
+      "arcvDeg": 11.959,
+      "arclDeg": 12.848,
+      "dazDeg": 4.707,
+      "wArcmin": 0.3919,
+      "sdArcmin": 15.652,
+      "moonAltBest": 5.854,
+      "q": 0.2493,
+      "v": 7.1649
+    },
+    "pretoria": {
+      "lagMin": 55.17,
+      "ageHours": 25.52,
+      "arcvDeg": 12.159,
+      "arclDeg": 12.485,
+      "dazDeg": 2.84,
+      "wArcmin": 0.3701,
+      "sdArcmin": 15.649,
+      "moonAltBest": 6.024,
+      "q": 0.2567,
+      "v": 7.2385
+    },
+    "durban": {
+      "lagMin": 55.75,
+      "ageHours": 25.31,
+      "arcvDeg": 11.821,
+      "arclDeg": 12.404,
+      "dazDeg": 3.766,
+      "wArcmin": 0.3652,
+      "sdArcmin": 15.647,
+      "moonAltBest": 5.769,
+      "q": 0.22,
+      "v": 6.8723
+    },
+    "observer_cities": [
+      "Cape Town"
+    ],
+    "sources": [
+      "icop"
+    ]
+  },
+  {
+    "hijri_year": 1425,
+    "hijri_month_num": 9,
+    "hijri_month_name": "Ramadan",
+    "decision_evening": "2004-10-14",
+    "recorded_decision_evening": "2004-10-14",
+    "first_of_month": "2004-10-16",
+    "eid_date": null,
+    "sighted": false,
+    "best_station": "cape_town",
+    "sa_best_q": -0.4608,
+    "sa_best_v": 0.0639,
+    "sa_best_arcv": 6.521,
+    "sa_best_w": 0.1134,
+    "sa_best_arcl": 6.821,
+    "sa_best_lag": 32.95,
+    "sa_best_age": 14.17,
+    "cape_town": {
+      "lagMin": 32.95,
+      "ageHours": 14.17,
+      "arcvDeg": 6.521,
+      "arclDeg": 6.821,
+      "dazDeg": 2.002,
+      "wArcmin": 0.1134,
+      "sdArcmin": 16.024,
+      "moonAltBest": 2.973,
+      "q": -0.4608,
+      "v": 0.0639
+    },
+    "pretoria": {
+      "lagMin": 29.17,
+      "ageHours": 13.41,
+      "arcvDeg": 6.302,
+      "arclDeg": 6.365,
+      "dazDeg": 0.897,
+      "wArcmin": 0.0988,
+      "sdArcmin": 16.019,
+      "moonAltBest": 2.914,
+      "q": -0.4918,
+      "v": -0.2457
+    },
+    "durban": {
+      "lagMin": 29.62,
+      "ageHours": 13.27,
+      "arcvDeg": 6.147,
+      "arclDeg": 6.308,
+      "dazDeg": 1.419,
+      "wArcmin": 0.097,
+      "sdArcmin": 16.017,
+      "moonAltBest": 2.766,
+      "q": -0.5084,
+      "v": -0.4121
+    },
+    "observer_cities": [],
+    "sources": [
+      "icop"
+    ]
+  },
+  {
+    "hijri_year": 1426,
+    "hijri_month_num": 3,
+    "hijri_month_name": "Rabi al-Awwal",
+    "decision_evening": "2005-04-09",
+    "recorded_decision_evening": "2005-04-09",
+    "first_of_month": "2005-04-11",
+    "eid_date": null,
+    "sighted": false,
+    "best_station": "pretoria",
+    "sa_best_q": -0.4995,
+    "sa_best_v": -0.3229,
+    "sa_best_arcv": 5.45,
+    "sa_best_w": 0.2259,
+    "sa_best_arcl": 9.728,
+    "sa_best_lag": 25.03,
+    "sa_best_age": 19.41,
+    "cape_town": {
+      "lagMin": 21.76,
+      "ageHours": 19.97,
+      "arcvDeg": 4.357,
+      "arclDeg": 10.125,
+      "dazDeg": 9.142,
+      "wArcmin": 0.2446,
+      "sdArcmin": 15.704,
+      "moonAltBest": 1.868,
+      "q": -0.5976,
+      "v": -1.3044
+    },
+    "pretoria": {
+      "lagMin": 25.03,
+      "ageHours": 19.41,
+      "arcvDeg": 5.45,
+      "arclDeg": 9.728,
+      "dazDeg": 8.062,
+      "wArcmin": 0.2259,
+      "sdArcmin": 15.711,
+      "moonAltBest": 2.474,
+      "q": -0.4995,
+      "v": -0.3229
+    },
+    "durban": {
+      "lagMin": 22.81,
+      "ageHours": 19.18,
+      "arcvDeg": 4.78,
+      "arclDeg": 9.656,
+      "dazDeg": 8.393,
+      "wArcmin": 0.2226,
+      "sdArcmin": 15.711,
+      "moonAltBest": 2.068,
+      "q": -0.5684,
+      "v": -1.0124
+    },
+    "observer_cities": [],
+    "sources": [
+      "icop"
+    ]
+  },
+  {
+    "hijri_year": 1426,
+    "hijri_month_num": 4,
+    "hijri_month_name": "Rabi al-Thani",
+    "decision_evening": "2005-05-09",
+    "recorded_decision_evening": "2005-05-09",
+    "first_of_month": "2005-05-10",
+    "eid_date": null,
+    "sighted": true,
+    "best_station": "pretoria",
+    "sa_best_q": -0.0433,
+    "sa_best_v": 4.2388,
+    "sa_best_arcv": 8.245,
+    "sa_best_w": 0.5298,
+    "sa_best_arcl": 15.165,
+    "sa_best_lag": 40.84,
+    "sa_best_age": 30.77,
+    "cape_town": {
+      "lagMin": 34.35,
+      "ageHours": 31.2,
+      "arcvDeg": 6.284,
+      "arclDeg": 15.469,
+      "dazDeg": 14.143,
+      "wArcmin": 0.5508,
+      "sdArcmin": 15.205,
+      "moonAltBest": 2.74,
+      "q": -0.2275,
+      "v": 2.3971
+    },
+    "pretoria": {
+      "lagMin": 40.84,
+      "ageHours": 30.77,
+      "arcvDeg": 8.245,
+      "arclDeg": 15.165,
+      "dazDeg": 12.74,
+      "wArcmin": 0.5298,
+      "sdArcmin": 15.212,
+      "moonAltBest": 3.805,
+      "q": -0.0433,
+      "v": 4.2388
+    },
+    "durban": {
+      "lagMin": 36.92,
+      "ageHours": 30.48,
+      "arcvDeg": 7.131,
+      "arclDeg": 15.07,
+      "dazDeg": 13.286,
+      "wArcmin": 0.5232,
+      "sdArcmin": 15.211,
+      "moonAltBest": 3.163,
+      "q": -0.1584,
+      "v": 3.0884
+    },
+    "observer_cities": [
+      "Signal Hill",
+      "Stellenbosch"
+    ],
+    "sources": [
+      "icop"
+    ]
+  },
+  {
+    "hijri_year": 1426,
+    "hijri_month_num": 6,
+    "hijri_month_name": "Jumada al-Akhirah",
+    "decision_evening": "2005-07-07",
+    "recorded_decision_evening": "2005-07-07",
+    "first_of_month": "2005-07-08",
+    "eid_date": null,
+    "sighted": true,
+    "best_station": "pretoria",
+    "sa_best_q": -0.0059,
+    "sa_best_v": 4.6128,
+    "sa_best_arcv": 9.501,
+    "sa_best_w": 0.3756,
+    "sa_best_arcl": 12.965,
+    "sa_best_lag": 48.37,
+    "sa_best_age": 27.45,
+    "cape_town": {
+      "lagMin": 45.88,
+      "ageHours": 27.8,
+      "arcvDeg": 8.106,
+      "arclDeg": 13.206,
+      "dazDeg": 10.436,
+      "wArcmin": 0.3896,
+      "sdArcmin": 14.73,
+      "moonAltBest": 3.686,
+      "q": -0.1373,
+      "v": 3.2985
+    },
+    "pretoria": {
+      "lagMin": 48.37,
+      "ageHours": 27.45,
+      "arcvDeg": 9.501,
+      "arclDeg": 12.965,
+      "dazDeg": 8.833,
+      "wArcmin": 0.3756,
+      "sdArcmin": 14.734,
+      "moonAltBest": 4.491,
+      "q": -0.0059,
+      "v": 4.6128
+    },
+    "durban": {
+      "lagMin": 46.04,
+      "ageHours": 27.11,
+      "arcvDeg": 8.616,
+      "arclDeg": 12.871,
+      "dazDeg": 9.571,
+      "wArcmin": 0.3701,
+      "sdArcmin": 14.732,
+      "moonAltBest": 3.95,
+      "q": -0.0976,
+      "v": 3.6963
+    },
+    "observer_cities": [
+      "Cape Town",
+      "Signal Hill"
+    ],
+    "sources": [
+      "icop"
+    ]
+  },
+  {
+    "hijri_year": 1426,
+    "hijri_month_num": 7,
+    "hijri_month_name": "Rajab",
+    "decision_evening": "2005-08-05",
+    "recorded_decision_evening": "2005-08-05",
+    "first_of_month": "2005-08-07",
+    "eid_date": null,
+    "sighted": false,
+    "best_station": "pretoria",
+    "sa_best_q": -0.7116,
+    "sa_best_v": -2.4439,
+    "sa_best_arcv": 4.118,
+    "sa_best_w": 0.0965,
+    "sa_best_arcl": 6.569,
+    "sa_best_lag": 19.81,
+    "sa_best_age": 12.63,
+    "cape_town": {
+      "lagMin": 18.38,
+      "ageHours": 13.07,
+      "arcvDeg": 3.479,
+      "arclDeg": 6.817,
+      "dazDeg": 5.864,
+      "wArcmin": 0.1039,
+      "sdArcmin": 14.702,
+      "moonAltBest": 1.424,
+      "q": -0.7709,
+      "v": -3.037
+    },
+    "pretoria": {
+      "lagMin": 19.81,
+      "ageHours": 12.63,
+      "arcvDeg": 4.118,
+      "arclDeg": 6.569,
+      "dazDeg": 5.119,
+      "wArcmin": 0.0965,
+      "sdArcmin": 14.704,
+      "moonAltBest": 1.795,
+      "q": -0.7116,
+      "v": -2.4439
+    },
+    "durban": {
+      "lagMin": 17.97,
+      "ageHours": 12.34,
+      "arcvDeg": 3.58,
+      "arclDeg": 6.525,
+      "dazDeg": 5.457,
+      "wArcmin": 0.0952,
+      "sdArcmin": 14.702,
+      "moonAltBest": 1.461,
+      "q": -0.7662,
+      "v": -2.9899
+    },
+    "observer_cities": [
+      "Cape Town"
+    ],
+    "sources": [
+      "icop"
+    ]
+  },
+  {
+    "hijri_year": 1426,
+    "hijri_month_num": 8,
+    "hijri_month_name": "Shaban",
+    "decision_evening": "2005-09-04",
+    "recorded_decision_evening": "2005-09-04",
+    "first_of_month": "2005-09-06",
+    "eid_date": null,
+    "sighted": false,
+    "best_station": "pretoria",
+    "sa_best_q": -0.178,
+    "sa_best_v": 2.8919,
+    "sa_best_arcv": 8.872,
+    "sa_best_w": 0.1916,
+    "sa_best_arcl": 9.202,
+    "sa_best_lag": 40.37,
+    "sa_best_age": 21.17,
+    "cape_town": {
+      "lagMin": 43.06,
+      "ageHours": 21.74,
+      "arcvDeg": 8.696,
+      "arclDeg": 9.506,
+      "dazDeg": 3.843,
+      "wArcmin": 0.2044,
+      "sdArcmin": 14.887,
+      "moonAltBest": 4.132,
+      "q": -0.1879,
+      "v": 2.7934
+    },
+    "pretoria": {
+      "lagMin": 40.37,
+      "ageHours": 21.17,
+      "arcvDeg": 8.872,
+      "arclDeg": 9.202,
+      "dazDeg": 2.447,
+      "wArcmin": 0.1916,
+      "sdArcmin": 14.886,
+      "moonAltBest": 4.286,
+      "q": -0.178,
+      "v": 2.8919
+    },
+    "durban": {
+      "lagMin": 40.53,
+      "ageHours": 20.94,
+      "arcvDeg": 8.566,
+      "arclDeg": 9.121,
+      "dazDeg": 3.138,
+      "wArcmin": 0.1882,
+      "sdArcmin": 14.884,
+      "moonAltBest": 4.051,
+      "q": -0.2107,
+      "v": 2.5653
+    },
+    "observer_cities": [
+      "Cape Town"
+    ],
+    "sources": [
+      "icop"
+    ]
+  },
+  {
+    "hijri_year": 1426,
+    "hijri_month_num": 9,
+    "hijri_month_name": "Ramadan",
+    "decision_evening": "2005-10-04",
+    "recorded_decision_evening": "2005-10-04",
+    "first_of_month": "2005-10-05",
+    "eid_date": null,
+    "sighted": true,
+    "best_station": "cape_town",
+    "sa_best_q": 0.4773,
+    "sa_best_v": 9.4452,
+    "sa_best_arcv": 13.879,
+    "sa_best_w": 0.4544,
+    "sa_best_arcl": 14.011,
+    "sa_best_lag": 69.41,
+    "sa_best_age": 30.38,
+    "cape_town": {
+      "lagMin": 69.41,
+      "ageHours": 30.38,
+      "arcvDeg": 13.879,
+      "arclDeg": 14.011,
+      "dazDeg": 1.929,
+      "wArcmin": 0.4544,
+      "sdArcmin": 15.274,
+      "moonAltBest": 6.862,
+      "q": 0.4773,
+      "v": 9.4452
+    },
+    "pretoria": {
+      "lagMin": 62.53,
+      "ageHours": 29.66,
+      "arcvDeg": 13.627,
+      "arclDeg": 13.629,
+      "dazDeg": 0.221,
+      "wArcmin": 0.43,
+      "sdArcmin": 15.27,
+      "moonAltBest": 6.786,
+      "q": 0.4381,
+      "v": 9.0532
+    },
+    "durban": {
+      "lagMin": 64.61,
+      "ageHours": 29.5,
+      "arcvDeg": 13.535,
+      "arclDeg": 13.56,
+      "dazDeg": 0.831,
+      "wArcmin": 0.4256,
+      "sdArcmin": 15.268,
+      "moonAltBest": 6.666,
+      "q": 0.4264,
+      "v": 8.9361
+    },
+    "observer_cities": [
+      "Cape Town"
+    ],
+    "sources": [
+      "icop"
+    ]
+  },
+  {
+    "hijri_year": 1426,
+    "hijri_month_num": 10,
+    "hijri_month_name": "Shawwal",
+    "decision_evening": "2005-11-02",
+    "recorded_decision_evening": "2005-11-02",
+    "first_of_month": "2005-11-04",
+    "eid_date": "2005-11-04",
+    "sighted": false,
+    "best_station": "cape_town",
+    "sa_best_q": -0.3141,
+    "sa_best_v": 1.5312,
+    "sa_best_arcv": 7.797,
+    "sa_best_w": 0.1445,
+    "sa_best_arcl": 7.801,
+    "sa_best_lag": 41.44,
+    "sa_best_age": 15.84,
+    "cape_town": {
+      "lagMin": 41.44,
+      "ageHours": 15.84,
+      "arcvDeg": 7.797,
+      "arclDeg": 7.801,
+      "dazDeg": 0.244,
+      "wArcmin": 0.1445,
+      "sdArcmin": 15.615,
+      "moonAltBest": 3.604,
+      "q": -0.3141,
+      "v": 1.5312
+    },
+    "pretoria": {
+      "lagMin": 34.74,
+      "ageHours": 14.98,
+      "arcvDeg": 7.195,
+      "arclDeg": 7.375,
+      "dazDeg": 1.621,
+      "wArcmin": 0.1291,
+      "sdArcmin": 15.608,
+      "moonAltBest": 3.348,
+      "q": -0.3837,
+      "v": 0.8347
+    },
+    "durban": {
+      "lagMin": 36.59,
+      "ageHours": 14.89,
+      "arcvDeg": 7.255,
+      "arclDeg": 7.324,
+      "dazDeg": 1.003,
+      "wArcmin": 0.1273,
+      "sdArcmin": 15.608,
+      "moonAltBest": 3.31,
+      "q": -0.3788,
+      "v": 0.8835
+    },
+    "observer_cities": [
+      "Cape Town",
+      "Three Anchor Bay"
+    ],
+    "sources": [
+      "icop"
+    ]
+  },
+  {
+    "hijri_year": 1426,
+    "hijri_month_num": 11,
+    "hijri_month_name": "Dhul Qadah",
+    "decision_evening": "2005-12-02",
+    "recorded_decision_evening": "2005-12-02",
+    "first_of_month": "2005-12-03",
+    "eid_date": null,
+    "sighted": true,
+    "best_station": "cape_town",
+    "sa_best_q": 0.5534,
+    "sa_best_v": 10.2055,
+    "sa_best_arcv": 14.198,
+    "sa_best_w": 0.5322,
+    "sa_best_arcl": 14.746,
+    "sa_best_lag": 81.85,
+    "sa_best_age": 26.7,
+    "cape_town": {
+      "lagMin": 81.85,
+      "ageHours": 26.7,
+      "arcvDeg": 14.198,
+      "arclDeg": 14.746,
+      "dazDeg": 3.995,
+      "wArcmin": 0.5322,
+      "sdArcmin": 16.158,
+      "moonAltBest": 6.985,
+      "q": 0.5534,
+      "v": 10.2055
+    },
+    "pretoria": {
+      "lagMin": 73.03,
+      "ageHours": 25.74,
+      "arcvDeg": 14.122,
+      "arclDeg": 14.174,
+      "dazDeg": 1.208,
+      "wArcmin": 0.4917,
+      "sdArcmin": 16.153,
+      "moonAltBest": 6.97,
+      "q": 0.5229,
+      "v": 9.9014
+    },
+    "durban": {
+      "lagMin": 75.87,
+      "ageHours": 25.7,
+      "arcvDeg": 13.963,
+      "arclDeg": 14.173,
+      "dazDeg": 2.44,
+      "wArcmin": 0.4917,
+      "sdArcmin": 16.153,
+      "moonAltBest": 6.827,
+      "q": 0.507,
+      "v": 9.7417
+    },
+    "observer_cities": [
+      "Cape Town"
+    ],
+    "sources": [
+      "icop"
+    ]
+  },
+  {
+    "hijri_year": 1426,
+    "hijri_month_num": 12,
+    "hijri_month_name": "Dhul Hijjah",
+    "decision_evening": "2005-12-31",
+    "recorded_decision_evening": "2005-12-31",
+    "first_of_month": "2006-01-02",
+    "eid_date": "2006-01-11",
+    "sighted": false,
+    "best_station": "cape_town",
+    "sa_best_q": -0.1898,
+    "sa_best_v": 2.7737,
+    "sa_best_arcv": 8.673,
+    "sa_best_w": 0.2049,
+    "sa_best_arcl": 9.044,
+    "sa_best_lag": 49.71,
+    "sa_best_age": 14.8,
+    "cape_town": {
+      "lagMin": 49.71,
+      "ageHours": 14.8,
+      "arcvDeg": 8.673,
+      "arclDeg": 9.044,
+      "dazDeg": 2.566,
+      "wArcmin": 0.2049,
+      "sdArcmin": 16.482,
+      "moonAltBest": 4.092,
+      "q": -0.1898,
+      "v": 2.7737
+    },
+    "pretoria": {
+      "lagMin": 43.74,
+      "ageHours": 13.83,
+      "arcvDeg": 8.486,
+      "arclDeg": 8.506,
+      "dazDeg": 0.591,
+      "wArcmin": 0.1813,
+      "sdArcmin": 16.478,
+      "moonAltBest": 4.026,
+      "q": -0.2229,
+      "v": 2.4433
+    },
+    "durban": {
+      "lagMin": 45.45,
+      "ageHours": 13.79,
+      "arcvDeg": 8.397,
+      "arclDeg": 8.506,
+      "dazDeg": 1.357,
+      "wArcmin": 0.1812,
+      "sdArcmin": 16.477,
+      "moonAltBest": 3.918,
+      "q": -0.2318,
+      "v": 2.3542
+    },
+    "observer_cities": [
+      "Bakoven",
+      "Cape Town"
+    ],
+    "sources": [
+      "icop"
+    ]
+  },
+  {
+    "hijri_year": 1427,
+    "hijri_month_num": 1,
+    "hijri_month_name": "Muharram",
+    "decision_evening": "2006-01-30",
+    "recorded_decision_evening": "2006-01-30",
+    "first_of_month": "2006-01-31",
+    "eid_date": null,
+    "sighted": true,
+    "best_station": "pretoria",
+    "sa_best_q": 0.4408,
+    "sa_best_v": 9.0799,
+    "sa_best_arcv": 12.616,
+    "sa_best_w": 0.6139,
+    "sa_best_arcl": 15.573,
+    "sa_best_lag": 60.02,
+    "sa_best_age": 26.74,
+    "cape_town": {
+      "lagMin": 59.05,
+      "ageHours": 27.63,
+      "arcvDeg": 11.353,
+      "arclDeg": 16.182,
+      "dazDeg": 11.551,
+      "wArcmin": 0.6623,
+      "sdArcmin": 16.717,
+      "moonAltBest": 5.698,
+      "q": 0.3411,
+      "v": 8.0835
+    },
+    "pretoria": {
+      "lagMin": 60.02,
+      "ageHours": 26.74,
+      "arcvDeg": 12.616,
+      "arclDeg": 15.573,
+      "dazDeg": 9.148,
+      "wArcmin": 0.6139,
+      "sdArcmin": 16.722,
+      "moonAltBest": 6.395,
+      "q": 0.4408,
+      "v": 9.0799
+    },
+    "durban": {
+      "lagMin": 58.8,
+      "ageHours": 26.67,
+      "arcvDeg": 11.856,
+      "arclDeg": 15.572,
+      "dazDeg": 10.113,
+      "wArcmin": 0.6137,
+      "sdArcmin": 16.72,
+      "moonAltBest": 5.93,
+      "q": 0.3647,
+      "v": 8.3194
+    },
+    "observer_cities": [
+      "Cape Town"
+    ],
+    "sources": [
+      "icop"
+    ]
+  },
+  {
+    "hijri_year": 1427,
+    "hijri_month_num": 2,
+    "hijri_month_name": "Safar",
+    "decision_evening": "2006-02-28",
+    "recorded_decision_evening": "2006-02-28",
+    "first_of_month": "2006-03-02",
+    "eid_date": null,
+    "sighted": false,
+    "best_station": "pretoria",
+    "sa_best_q": -0.4176,
+    "sa_best_v": 0.4959,
+    "sa_best_arcv": 6.381,
+    "sa_best_w": 0.2072,
+    "sa_best_arcl": 9.031,
+    "sa_best_lag": 29.03,
+    "sa_best_age": 16.12,
+    "cape_town": {
+      "lagMin": 27.6,
+      "ageHours": 16.88,
+      "arcvDeg": 5.594,
+      "arclDeg": 9.579,
+      "dazDeg": 7.779,
+      "wArcmin": 0.233,
+      "sdArcmin": 16.714,
+      "moonAltBest": 2.541,
+      "q": -0.4808,
+      "v": -0.136
+    },
+    "pretoria": {
+      "lagMin": 29.03,
+      "ageHours": 16.12,
+      "arcvDeg": 6.381,
+      "arclDeg": 9.031,
+      "dazDeg": 6.394,
+      "wArcmin": 0.2072,
+      "sdArcmin": 16.719,
+      "moonAltBest": 2.993,
+      "q": -0.4176,
+      "v": 0.4959
+    },
+    "durban": {
+      "lagMin": 27.66,
+      "ageHours": 15.98,
+      "arcvDeg": 5.856,
+      "arclDeg": 8.997,
+      "dazDeg": 6.834,
+      "wArcmin": 0.2057,
+      "sdArcmin": 16.718,
+      "moonAltBest": 2.656,
+      "q": -0.471,
+      "v": -0.0385
+    },
+    "observer_cities": [
+      "Cape Town"
+    ],
+    "sources": [
+      "icop"
+    ]
+  },
+  {
+    "hijri_year": 1427,
+    "hijri_month_num": 5,
+    "hijri_month_name": "Jumada al-Ula",
+    "decision_evening": "2006-05-28",
+    "recorded_decision_evening": "2006-05-28",
+    "first_of_month": "2006-05-29",
+    "eid_date": null,
+    "sighted": true,
+    "best_station": "pretoria",
+    "sa_best_q": 0.3567,
+    "sa_best_v": 8.2388,
+    "sa_best_arcv": 10.924,
+    "sa_best_w": 0.7699,
+    "sa_best_arcl": 18.082,
+    "sa_best_lag": 56.66,
+    "sa_best_age": 33.97,
+    "cape_town": {
+      "lagMin": 49.61,
+      "ageHours": 34.34,
+      "arcvDeg": 8.578,
+      "arclDeg": 18.362,
+      "dazDeg": 16.252,
+      "wArcmin": 0.7933,
+      "sdArcmin": 15.58,
+      "moonAltBest": 3.795,
+      "q": 0.1347,
+      "v": 6.0191
+    },
+    "pretoria": {
+      "lagMin": 56.66,
+      "ageHours": 33.97,
+      "arcvDeg": 10.924,
+      "arclDeg": 18.082,
+      "dazDeg": 14.432,
+      "wArcmin": 0.7699,
+      "sdArcmin": 15.588,
+      "moonAltBest": 5.084,
+      "q": 0.3567,
+      "v": 8.2388
+    },
+    "durban": {
+      "lagMin": 52.2,
+      "ageHours": 33.65,
+      "arcvDeg": 9.584,
+      "arclDeg": 17.968,
+      "dazDeg": 15.218,
+      "wArcmin": 0.7602,
+      "sdArcmin": 15.587,
+      "moonAltBest": 4.313,
+      "q": 0.2175,
+      "v": 6.847
+    },
+    "observer_cities": [
+      "Cape Town"
+    ],
+    "sources": [
+      "icop"
+    ]
+  },
+  {
+    "hijri_year": 1427,
+    "hijri_month_num": 6,
+    "hijri_month_name": "Jumada al-Akhirah",
+    "decision_evening": "2006-06-26",
+    "recorded_decision_evening": "2006-06-26",
+    "first_of_month": "2006-06-28",
+    "eid_date": null,
+    "sighted": false,
+    "best_station": "pretoria",
+    "sa_best_q": -0.1964,
+    "sa_best_v": 2.7084,
+    "sa_best_arcv": 7.828,
+    "sa_best_w": 0.3359,
+    "sa_best_arcl": 12.048,
+    "sa_best_lag": 40.53,
+    "sa_best_age": 23.33,
+    "cape_town": {
+      "lagMin": 36.78,
+      "ageHours": 23.67,
+      "arcvDeg": 6.372,
+      "arclDeg": 12.303,
+      "dazDeg": 10.531,
+      "wArcmin": 0.3501,
+      "sdArcmin": 15.246,
+      "moonAltBest": 2.785,
+      "q": -0.3337,
+      "v": 1.3351
+    },
+    "pretoria": {
+      "lagMin": 40.53,
+      "ageHours": 23.33,
+      "arcvDeg": 7.828,
+      "arclDeg": 12.048,
+      "dazDeg": 9.165,
+      "wArcmin": 0.3359,
+      "sdArcmin": 15.252,
+      "moonAltBest": 3.601,
+      "q": -0.1964,
+      "v": 2.7084
+    },
+    "durban": {
+      "lagMin": 37.53,
+      "ageHours": 23,
+      "arcvDeg": 6.9,
+      "arclDeg": 11.948,
+      "dazDeg": 9.761,
+      "wArcmin": 0.3304,
+      "sdArcmin": 15.252,
+      "moonAltBest": 3.05,
+      "q": -0.2924,
+      "v": 1.7477
+    },
+    "observer_cities": [],
+    "sources": [
+      "icop"
+    ]
+  },
+  {
+    "hijri_year": 1427,
+    "hijri_month_num": 7,
+    "hijri_month_name": "Rajab",
+    "decision_evening": "2006-07-26",
+    "recorded_decision_evening": "2006-07-26",
+    "first_of_month": "2006-07-27",
+    "eid_date": null,
+    "sighted": true,
+    "best_station": "pretoria",
+    "sa_best_q": 0.6568,
+    "sa_best_v": 11.2398,
+    "sa_best_arcv": 14.914,
+    "sa_best_w": 0.589,
+    "sa_best_arcl": 16.166,
+    "sa_best_lag": 72.29,
+    "sa_best_age": 35.12,
+    "cape_town": {
+      "lagMin": 74.58,
+      "ageHours": 35.51,
+      "arcvDeg": 13.974,
+      "arclDeg": 16.413,
+      "dazDeg": 8.63,
+      "wArcmin": 0.6069,
+      "sdArcmin": 14.894,
+      "moonAltBest": 6.864,
+      "q": 0.5728,
+      "v": 10.3999
+    },
+    "pretoria": {
+      "lagMin": 72.29,
+      "ageHours": 35.12,
+      "arcvDeg": 14.914,
+      "arclDeg": 16.166,
+      "dazDeg": 6.255,
+      "wArcmin": 0.589,
+      "sdArcmin": 14.898,
+      "moonAltBest": 7.461,
+      "q": 0.6568,
+      "v": 11.2398
+    },
+    "durban": {
+      "lagMin": 72.19,
+      "ageHours": 34.81,
+      "arcvDeg": 14.249,
+      "arclDeg": 16.055,
+      "dazDeg": 7.417,
+      "wArcmin": 0.5811,
+      "sdArcmin": 14.897,
+      "moonAltBest": 7.015,
+      "q": 0.5859,
+      "v": 10.531
+    },
+    "observer_cities": [
+      "Cape Town",
+      "Pietermaritzburg"
+    ],
+    "sources": [
+      "icop"
+    ]
+  },
+  {
+    "hijri_year": 1427,
+    "hijri_month_num": 8,
+    "hijri_month_name": "Shaban",
+    "decision_evening": "2006-08-24",
+    "recorded_decision_evening": "2006-08-24",
+    "first_of_month": "2006-08-26",
+    "eid_date": null,
+    "sighted": false,
+    "best_station": "pretoria",
+    "sa_best_q": -0.2261,
+    "sa_best_v": 2.4114,
+    "sa_best_arcv": 8.51,
+    "sa_best_w": 0.1719,
+    "sa_best_arcl": 8.758,
+    "sa_best_lag": 39.17,
+    "sa_best_age": 20.69,
+    "cape_town": {
+      "lagMin": 41.93,
+      "ageHours": 21.2,
+      "arcvDeg": 8.357,
+      "arclDeg": 9.034,
+      "dazDeg": 3.435,
+      "wArcmin": 0.1829,
+      "sdArcmin": 14.744,
+      "moonAltBest": 3.955,
+      "q": -0.2348,
+      "v": 2.3245
+    },
+    "pretoria": {
+      "lagMin": 39.17,
+      "ageHours": 20.69,
+      "arcvDeg": 8.51,
+      "arclDeg": 8.758,
+      "dazDeg": 2.071,
+      "wArcmin": 0.1719,
+      "sdArcmin": 14.745,
+      "moonAltBest": 4.098,
+      "q": -0.2261,
+      "v": 2.4114
+    },
+    "durban": {
+      "lagMin": 39.37,
+      "ageHours": 20.43,
+      "arcvDeg": 8.221,
+      "arclDeg": 8.665,
+      "dazDeg": 2.742,
+      "wArcmin": 0.1683,
+      "sdArcmin": 14.745,
+      "moonAltBest": 3.872,
+      "q": -0.2573,
+      "v": 2.0995
+    },
+    "observer_cities": [
+      "Cape Town"
+    ],
+    "sources": [
+      "icop"
+    ]
+  },
+  {
+    "hijri_year": 1427,
+    "hijri_month_num": 9,
+    "hijri_month_name": "Ramadan",
+    "decision_evening": "2006-09-23",
+    "recorded_decision_evening": "2006-09-23",
+    "first_of_month": "2006-09-24",
+    "eid_date": null,
+    "sighted": true,
+    "best_station": "cape_town",
+    "sa_best_q": 0.2735,
+    "sa_best_v": 7.4067,
+    "sa_best_arcv": 12.453,
+    "sa_best_w": 0.3484,
+    "sa_best_arcl": 12.48,
+    "sa_best_lag": 61.42,
+    "sa_best_age": 28.96,
+    "cape_town": {
+      "lagMin": 61.42,
+      "ageHours": 28.96,
+      "arcvDeg": 12.453,
+      "arclDeg": 12.48,
+      "dazDeg": 0.808,
+      "wArcmin": 0.3484,
+      "sdArcmin": 14.746,
+      "moonAltBest": 6.127,
+      "q": 0.2735,
+      "v": 7.4067
+    },
+    "pretoria": {
+      "lagMin": 54.92,
+      "ageHours": 28.3,
+      "arcvDeg": 12.112,
+      "arclDeg": 12.16,
+      "dazDeg": 1.088,
+      "wArcmin": 0.3308,
+      "sdArcmin": 14.745,
+      "moonAltBest": 6.004,
+      "q": 0.229,
+      "v": 6.9617
+    },
+    "durban": {
+      "lagMin": 56.92,
+      "ageHours": 28.11,
+      "arcvDeg": 12.079,
+      "arclDeg": 12.08,
+      "dazDeg": 0.155,
+      "wArcmin": 0.3265,
+      "sdArcmin": 14.744,
+      "moonAltBest": 5.914,
+      "q": 0.2231,
+      "v": 6.903
+    },
+    "observer_cities": [
+      "Cape Town"
+    ],
+    "sources": [
+      "icop"
+    ]
+  },
+  {
+    "hijri_year": 1427,
+    "hijri_month_num": 10,
+    "hijri_month_name": "Shawwal",
+    "decision_evening": "2006-10-22",
+    "recorded_decision_evening": "2006-10-22",
+    "first_of_month": "2006-10-24",
+    "eid_date": "2006-10-24",
+    "sighted": false,
+    "best_station": "cape_town",
+    "sa_best_q": -0.609,
+    "sa_best_v": -1.4177,
+    "sa_best_arcv": 5.303,
+    "sa_best_w": 0.0709,
+    "sa_best_arcl": 5.6,
+    "sa_best_lag": 27.23,
+    "sa_best_age": 11.84,
+    "cape_town": {
+      "lagMin": 27.23,
+      "ageHours": 11.84,
+      "arcvDeg": 5.303,
+      "arclDeg": 5.6,
+      "dazDeg": 1.801,
+      "wArcmin": 0.0709,
+      "sdArcmin": 14.859,
+      "moonAltBest": 2.34,
+      "q": -0.609,
+      "v": -1.4177
+    },
+    "pretoria": {
+      "lagMin": 21.45,
+      "ageHours": 11.04,
+      "arcvDeg": 4.577,
+      "arclDeg": 5.321,
+      "dazDeg": 2.715,
+      "wArcmin": 0.064,
+      "sdArcmin": 14.855,
+      "moonAltBest": 2.028,
+      "q": -0.6859,
+      "v": -2.1866
+    },
+    "durban": {
+      "lagMin": 23.03,
+      "ageHours": 10.93,
+      "arcvDeg": 4.714,
+      "arclDeg": 5.248,
+      "dazDeg": 2.307,
+      "wArcmin": 0.0623,
+      "sdArcmin": 14.855,
+      "moonAltBest": 2.03,
+      "q": -0.6732,
+      "v": -2.0599
+    },
+    "observer_cities": [],
+    "sources": [
+      "icop"
+    ]
+  },
+  {
+    "hijri_year": 1427,
+    "hijri_month_num": 11,
+    "hijri_month_name": "Dhul Qadah",
+    "decision_evening": "2006-11-21",
+    "recorded_decision_evening": "2006-11-21",
+    "first_of_month": "2006-11-22",
+    "eid_date": null,
+    "sighted": true,
+    "best_station": "cape_town",
+    "sa_best_q": -0.0711,
+    "sa_best_v": 3.961,
+    "sa_best_arcv": 9.765,
+    "sa_best_w": 0.2207,
+    "sa_best_arcl": 9.766,
+    "sa_best_lag": 54.94,
+    "sa_best_age": 19.24,
+    "cape_town": {
+      "lagMin": 54.94,
+      "ageHours": 19.24,
+      "arcvDeg": 9.765,
+      "arclDeg": 9.766,
+      "dazDeg": 0.139,
+      "wArcmin": 0.2207,
+      "sdArcmin": 15.231,
+      "moonAltBest": 4.601,
+      "q": -0.0711,
+      "v": 3.961
+    },
+    "pretoria": {
+      "lagMin": 46.25,
+      "ageHours": 18.31,
+      "arcvDeg": 9.137,
+      "arclDeg": 9.352,
+      "dazDeg": 1.999,
+      "wArcmin": 0.2024,
+      "sdArcmin": 15.225,
+      "moonAltBest": 4.327,
+      "q": -0.145,
+      "v": 3.222
+    },
+    "durban": {
+      "lagMin": 49.11,
+      "ageHours": 18.26,
+      "arcvDeg": 9.248,
+      "arclDeg": 9.325,
+      "dazDeg": 1.191,
+      "wArcmin": 0.2012,
+      "sdArcmin": 15.225,
+      "moonAltBest": 4.317,
+      "q": -0.1346,
+      "v": 3.3264
+    },
+    "observer_cities": [
+      "Signal Hill",
+      "Stellenbosch"
+    ],
+    "sources": [
+      "icop"
+    ]
+  },
+  {
+    "hijri_year": 1427,
+    "hijri_month_num": 12,
+    "hijri_month_name": "Dhul Hijjah",
+    "decision_evening": "2006-12-20",
+    "recorded_decision_evening": "2006-12-20",
+    "first_of_month": "2006-12-22",
+    "eid_date": "2006-12-31",
+    "sighted": false,
+    "best_station": "cape_town",
+    "sa_best_q": -0.7796,
+    "sa_best_v": -3.1241,
+    "sa_best_arcv": 3.735,
+    "sa_best_w": 0.0486,
+    "sa_best_arcl": 4.529,
+    "sa_best_lag": 21.68,
+    "sa_best_age": 3.91,
+    "cape_town": {
+      "lagMin": 21.68,
+      "ageHours": 3.91,
+      "arcvDeg": 3.735,
+      "arclDeg": 4.529,
+      "dazDeg": 2.561,
+      "wArcmin": 0.0486,
+      "sdArcmin": 15.568,
+      "moonAltBest": 1.53,
+      "q": -0.7796,
+      "v": -3.1241
+    },
+    "pretoria": {
+      "lagMin": 14.45,
+      "ageHours": 2.93,
+      "arcvDeg": 2.783,
+      "arclDeg": 4.525,
+      "dazDeg": 3.568,
+      "wArcmin": 0.0485,
+      "sdArcmin": 15.559,
+      "moonAltBest": 1.12,
+      "q": -0.8749,
+      "v": -4.0768
+    },
+    "durban": {
+      "lagMin": 16.71,
+      "ageHours": 2.9,
+      "arcvDeg": 3.06,
+      "arclDeg": 4.465,
+      "dazDeg": 3.252,
+      "wArcmin": 0.0472,
+      "sdArcmin": 15.559,
+      "moonAltBest": 1.188,
+      "q": -0.8481,
+      "v": -3.8086
+    },
+    "observer_cities": [],
+    "sources": [
+      "icop"
+    ]
+  },
+  {
+    "hijri_year": 1428,
+    "hijri_month_num": 1,
+    "hijri_month_name": "Muharram",
+    "decision_evening": "2007-01-19",
+    "recorded_decision_evening": "2007-01-19",
+    "first_of_month": "2007-01-21",
+    "eid_date": null,
+    "sighted": false,
+    "best_station": "pretoria",
+    "sa_best_q": -0.4418,
+    "sa_best_v": 0.2537,
+    "sa_best_arcv": 6.664,
+    "sa_best_w": 0.1211,
+    "sa_best_arcl": 7.031,
+    "sa_best_lag": 32.84,
+    "sa_best_age": 13.03,
+    "cape_town": {
+      "lagMin": 35.38,
+      "ageHours": 13.96,
+      "arcvDeg": 6.519,
+      "arclDeg": 7.567,
+      "dazDeg": 3.844,
+      "wArcmin": 0.1403,
+      "sdArcmin": 16.107,
+      "moonAltBest": 3.017,
+      "q": -0.4445,
+      "v": 0.2266
+    },
+    "pretoria": {
+      "lagMin": 32.84,
+      "ageHours": 13.03,
+      "arcvDeg": 6.664,
+      "arclDeg": 7.031,
+      "dazDeg": 2.244,
+      "wArcmin": 0.1211,
+      "sdArcmin": 16.102,
+      "moonAltBest": 3.126,
+      "q": -0.4418,
+      "v": 0.2537
+    },
+    "durban": {
+      "lagMin": 33.22,
+      "ageHours": 12.98,
+      "arcvDeg": 6.446,
+      "arclDeg": 7.034,
+      "dazDeg": 2.816,
+      "wArcmin": 0.1212,
+      "sdArcmin": 16.101,
+      "moonAltBest": 2.951,
+      "q": -0.4635,
+      "v": 0.0366
+    },
+    "observer_cities": [],
+    "sources": [
+      "icop"
+    ]
+  },
+  {
+    "hijri_year": 1428,
+    "hijri_month_num": 2,
+    "hijri_month_name": "Safar",
+    "decision_evening": "2007-02-18",
+    "recorded_decision_evening": "2007-02-18",
+    "first_of_month": "2007-02-20",
+    "eid_date": null,
+    "sighted": false,
+    "best_station": "pretoria",
+    "sa_best_q": -0.0359,
+    "sa_best_v": 4.3132,
+    "sa_best_arcv": 8.701,
+    "sa_best_w": 0.4625,
+    "sa_best_arcl": 13.585,
+    "sa_best_lag": 39.86,
+    "sa_best_age": 24.55,
+    "cape_town": {
+      "lagMin": 36.34,
+      "ageHours": 25.35,
+      "arcvDeg": 7.301,
+      "arclDeg": 14.154,
+      "dazDeg": 12.134,
+      "wArcmin": 0.5017,
+      "sdArcmin": 16.529,
+      "moonAltBest": 3.472,
+      "q": -0.1535,
+      "v": 3.1367
+    },
+    "pretoria": {
+      "lagMin": 39.86,
+      "ageHours": 24.55,
+      "arcvDeg": 8.701,
+      "arclDeg": 13.585,
+      "dazDeg": 10.444,
+      "wArcmin": 0.4625,
+      "sdArcmin": 16.531,
+      "moonAltBest": 4.255,
+      "q": -0.0359,
+      "v": 4.3132
+    },
+    "durban": {
+      "lagMin": 37.5,
+      "ageHours": 24.43,
+      "arcvDeg": 7.878,
+      "arclDeg": 13.566,
+      "dazDeg": 11.054,
+      "wArcmin": 0.4611,
+      "sdArcmin": 16.528,
+      "moonAltBest": 3.754,
+      "q": -0.119,
+      "v": 3.4824
+    },
+    "observer_cities": [],
+    "sources": [
+      "icop"
+    ]
+  },
+  {
+    "hijri_year": 1428,
+    "hijri_month_num": 3,
+    "hijri_month_name": "Rabi al-Awwal",
+    "decision_evening": "2007-03-20",
+    "recorded_decision_evening": "2007-03-20",
+    "first_of_month": "2007-03-21",
+    "eid_date": null,
+    "sighted": true,
+    "best_station": "pretoria",
+    "sa_best_q": 0.6246,
+    "sa_best_v": 10.9184,
+    "sa_best_arcv": 11.251,
+    "sa_best_w": 1.2248,
+    "sa_best_arcl": 22.09,
+    "sa_best_lag": 51.64,
+    "sa_best_age": 37.59,
+    "cape_town": {
+      "lagMin": 42.9,
+      "ageHours": 38.25,
+      "arcvDeg": 8.596,
+      "arclDeg": 22.564,
+      "dazDeg": 20.883,
+      "wArcmin": 1.2765,
+      "sdArcmin": 16.676,
+      "moonAltBest": 4.019,
+      "q": 0.3849,
+      "v": 8.5213
+    },
+    "pretoria": {
+      "lagMin": 51.64,
+      "ageHours": 37.59,
+      "arcvDeg": 11.251,
+      "arclDeg": 22.09,
+      "dazDeg": 19.041,
+      "wArcmin": 1.2248,
+      "sdArcmin": 16.686,
+      "moonAltBest": 5.474,
+      "q": 0.6246,
+      "v": 10.9184
+    },
+    "durban": {
+      "lagMin": 46.71,
+      "ageHours": 37.41,
+      "arcvDeg": 9.797,
+      "arclDeg": 22.021,
+      "dazDeg": 19.746,
+      "wArcmin": 1.217,
+      "sdArcmin": 16.682,
+      "moonAltBest": 4.638,
+      "q": 0.4754,
+      "v": 9.4262
+    },
+    "observer_cities": [],
+    "sources": [
+      "icop"
+    ]
+  },
+  {
+    "hijri_year": 1428,
+    "hijri_month_num": 4,
+    "hijri_month_name": "Rabi al-Thani",
+    "decision_evening": "2007-04-18",
+    "recorded_decision_evening": "2007-04-18",
+    "first_of_month": "2007-04-20",
+    "eid_date": null,
+    "sighted": false,
+    "best_station": "pretoria",
+    "sa_best_q": -0.018,
+    "sa_best_v": 4.4919,
+    "sa_best_arcv": 7.407,
+    "sa_best_w": 0.7272,
+    "sa_best_arcl": 16.996,
+    "sa_best_lag": 35.53,
+    "sa_best_age": 28.21,
+    "cape_town": {
+      "lagMin": 27.34,
+      "ageHours": 28.73,
+      "arcvDeg": 5.2,
+      "arclDeg": 17.393,
+      "dazDeg": 16.604,
+      "wArcmin": 0.761,
+      "sdArcmin": 16.643,
+      "moonAltBest": 2.204,
+      "q": -0.2204,
+      "v": 2.4677
+    },
+    "pretoria": {
+      "lagMin": 35.53,
+      "ageHours": 28.21,
+      "arcvDeg": 7.407,
+      "arclDeg": 16.996,
+      "dazDeg": 15.308,
+      "wArcmin": 0.7272,
+      "sdArcmin": 16.652,
+      "moonAltBest": 3.374,
+      "q": -0.018,
+      "v": 4.4919
+    },
+    "durban": {
+      "lagMin": 30.72,
+      "ageHours": 27.96,
+      "arcvDeg": 6.147,
+      "arclDeg": 16.899,
+      "dazDeg": 15.75,
+      "wArcmin": 0.719,
+      "sdArcmin": 16.65,
+      "moonAltBest": 2.668,
+      "q": -0.1485,
+      "v": 3.1873
+    },
+    "observer_cities": [],
+    "sources": [
+      "icop"
+    ]
+  },
+  {
+    "hijri_year": 1428,
+    "hijri_month_num": 8,
+    "hijri_month_name": "Shaban",
+    "decision_evening": "2007-08-13",
+    "recorded_decision_evening": "2007-08-13",
+    "first_of_month": "2007-08-15",
+    "eid_date": null,
+    "sighted": false,
+    "best_station": "pretoria",
+    "sa_best_q": -0.3706,
+    "sa_best_v": 0.966,
+    "sa_best_arcv": 7.311,
+    "sa_best_w": 0.1316,
+    "sa_best_arcl": 7.523,
+    "sa_best_lag": 34.32,
+    "sa_best_age": 16.73,
+    "cape_town": {
+      "lagMin": 36.96,
+      "ageHours": 17.2,
+      "arcvDeg": 7.2,
+      "arclDeg": 7.799,
+      "dazDeg": 3.001,
+      "wArcmin": 0.1414,
+      "sdArcmin": 15.288,
+      "moonAltBest": 3.337,
+      "q": -0.3758,
+      "v": 0.9142
+    },
+    "pretoria": {
+      "lagMin": 34.32,
+      "ageHours": 16.73,
+      "arcvDeg": 7.311,
+      "arclDeg": 7.523,
+      "dazDeg": 1.774,
+      "wArcmin": 0.1316,
+      "sdArcmin": 15.291,
+      "moonAltBest": 3.456,
+      "q": -0.3706,
+      "v": 0.966
+    },
+    "durban": {
+      "lagMin": 34.35,
+      "ageHours": 16.45,
+      "arcvDeg": 7.022,
+      "arclDeg": 7.408,
+      "dazDeg": 2.364,
+      "wArcmin": 0.1277,
+      "sdArcmin": 15.292,
+      "moonAltBest": 3.233,
+      "q": -0.402,
+      "v": 0.652
+    },
+    "observer_cities": [],
+    "sources": [
+      "icop"
+    ]
+  },
+  {
+    "hijri_year": 1428,
+    "hijri_month_num": 9,
+    "hijri_month_name": "Ramadan",
+    "decision_evening": "2007-09-11",
+    "recorded_decision_evening": "2007-09-11",
+    "first_of_month": "2007-09-13",
+    "eid_date": null,
+    "sighted": false,
+    "best_station": "cape_town",
+    "sa_best_q": -1.0698,
+    "sa_best_v": -6.0259,
+    "sa_best_arcv": 1.111,
+    "sa_best_w": 0.0045,
+    "sa_best_arcl": 1.399,
+    "sa_best_lag": 5.41,
+    "sa_best_age": 3.83,
+    "cape_town": {
+      "lagMin": 5.41,
+      "ageHours": 3.83,
+      "arcvDeg": 1.111,
+      "arclDeg": 1.399,
+      "dazDeg": 0.85,
+      "wArcmin": 0.0045,
+      "sdArcmin": 14.987,
+      "moonAltBest": 0.314,
+      "q": -1.0698,
+      "v": -6.0259
+    },
+    "pretoria": {
+      "lagMin": 3.02,
+      "ageHours": 3.23,
+      "arcvDeg": 0.679,
+      "arclDeg": 1.304,
+      "dazDeg": 1.113,
+      "wArcmin": 0.0039,
+      "sdArcmin": 14.989,
+      "moonAltBest": 0.16,
+      "q": -1.1134,
+      "v": -6.4617
+    },
+    "durban": {
+      "lagMin": 3.01,
+      "ageHours": 3.02,
+      "arcvDeg": 0.653,
+      "arclDeg": 1.194,
+      "dazDeg": 0.999,
+      "wArcmin": 0.0033,
+      "sdArcmin": 14.989,
+      "moonAltBest": 0.089,
+      "q": -1.1163,
+      "v": -6.4915
+    },
+    "observer_cities": [
+      "Cape Town",
+      "Johannesburg",
+      "Rustenburg"
+    ],
+    "sources": [
+      "icop"
+    ]
+  },
+  {
+    "hijri_year": 1428,
+    "hijri_month_num": 10,
+    "hijri_month_name": "Shawwal",
+    "decision_evening": "2007-10-11",
+    "recorded_decision_evening": "2007-10-11",
+    "first_of_month": "2007-10-13",
+    "eid_date": "2007-10-13",
+    "sighted": false,
+    "best_station": "cape_town",
+    "sa_best_q": -0.6063,
+    "sa_best_v": -1.3907,
+    "sa_best_arcv": 5.292,
+    "sa_best_w": 0.077,
+    "sa_best_arcl": 5.857,
+    "sa_best_lag": 26.58,
+    "sa_best_age": 11.91,
+    "cape_town": {
+      "lagMin": 26.58,
+      "ageHours": 11.91,
+      "arcvDeg": 5.292,
+      "arclDeg": 5.857,
+      "dazDeg": 2.51,
+      "wArcmin": 0.077,
+      "sdArcmin": 14.741,
+      "moonAltBest": 2.342,
+      "q": -0.6063,
+      "v": -1.3907
+    },
+    "pretoria": {
+      "lagMin": 20.71,
+      "ageHours": 11.17,
+      "arcvDeg": 4.503,
+      "arclDeg": 5.631,
+      "dazDeg": 3.382,
+      "wArcmin": 0.0711,
+      "sdArcmin": 14.741,
+      "moonAltBest": 1.996,
+      "q": -0.6888,
+      "v": -2.2163
+    },
+    "durban": {
+      "lagMin": 22.38,
+      "ageHours": 11.02,
+      "arcvDeg": 4.675,
+      "arclDeg": 5.546,
+      "dazDeg": 2.986,
+      "wArcmin": 0.069,
+      "sdArcmin": 14.742,
+      "moonAltBest": 2.016,
+      "q": -0.6729,
+      "v": -2.0574
+    },
+    "observer_cities": [],
+    "sources": [
+      "icop"
+    ]
+  },
+  {
+    "hijri_year": 1428,
+    "hijri_month_num": 11,
+    "hijri_month_name": "Dhul Qadah",
+    "decision_evening": "2007-11-10",
+    "recorded_decision_evening": "2007-11-10",
+    "first_of_month": "2007-11-12",
+    "eid_date": null,
+    "sighted": false,
+    "best_station": "cape_town",
+    "sa_best_q": -0.195,
+    "sa_best_v": 2.7224,
+    "sa_best_arcv": 8.785,
+    "sa_best_w": 0.1779,
+    "sa_best_arcl": 8.916,
+    "sa_best_lag": 47.91,
+    "sa_best_age": 18.31,
+    "cape_town": {
+      "lagMin": 47.91,
+      "ageHours": 18.31,
+      "arcvDeg": 8.785,
+      "arclDeg": 8.916,
+      "dazDeg": 1.525,
+      "wArcmin": 0.1779,
+      "sdArcmin": 14.722,
+      "moonAltBest": 4.096,
+      "q": -0.195,
+      "v": 2.7224
+    },
+    "pretoria": {
+      "lagMin": 39.47,
+      "ageHours": 17.43,
+      "arcvDeg": 8.005,
+      "arclDeg": 8.589,
+      "dazDeg": 3.114,
+      "wArcmin": 0.1651,
+      "sdArcmin": 14.719,
+      "moonAltBest": 3.749,
+      "q": -0.2808,
+      "v": 1.8643
+    },
+    "durban": {
+      "lagMin": 42.31,
+      "ageHours": 17.35,
+      "arcvDeg": 8.197,
+      "arclDeg": 8.545,
+      "dazDeg": 2.416,
+      "wArcmin": 0.1634,
+      "sdArcmin": 14.719,
+      "moonAltBest": 3.778,
+      "q": -0.2626,
+      "v": 2.0457
+    },
+    "observer_cities": [],
+    "sources": [
+      "icop"
+    ]
+  },
+  {
+    "hijri_year": 1428,
+    "hijri_month_num": 12,
+    "hijri_month_name": "Dhul Hijjah",
+    "decision_evening": "2007-12-10",
+    "recorded_decision_evening": "2007-12-10",
+    "first_of_month": "2007-12-11",
+    "eid_date": "2007-12-20",
+    "sighted": true,
+    "best_station": "cape_town",
+    "sa_best_q": 0.0867,
+    "sa_best_v": 5.5394,
+    "sa_best_arcv": 10.921,
+    "sa_best_w": 0.2915,
+    "sa_best_arcl": 11.339,
+    "sa_best_lag": 62.68,
+    "sa_best_age": 24.14,
+    "cape_town": {
+      "lagMin": 62.68,
+      "ageHours": 24.14,
+      "arcvDeg": 10.921,
+      "arclDeg": 11.339,
+      "dazDeg": 3.055,
+      "wArcmin": 0.2915,
+      "sdArcmin": 14.933,
+      "moonAltBest": 5.291,
+      "q": 0.0867,
+      "v": 5.5394
+    },
+    "pretoria": {
+      "lagMin": 55.84,
+      "ageHours": 23.17,
+      "arcvDeg": 10.843,
+      "arclDeg": 10.874,
+      "dazDeg": 0.822,
+      "wArcmin": 0.2681,
+      "sdArcmin": 14.929,
+      "moonAltBest": 5.28,
+      "q": 0.065,
+      "v": 5.3222
+    },
+    "durban": {
+      "lagMin": 58.06,
+      "ageHours": 23.13,
+      "arcvDeg": 10.729,
+      "arclDeg": 10.875,
+      "dazDeg": 1.781,
+      "wArcmin": 0.2681,
+      "sdArcmin": 14.928,
+      "moonAltBest": 5.159,
+      "q": 0.0537,
+      "v": 5.2085
+    },
+    "observer_cities": [
+      "Cape Town"
+    ],
+    "sources": [
+      "icop"
+    ]
+  },
+  {
+    "hijri_year": 1429,
+    "hijri_month_num": 5,
+    "hijri_month_name": "Jumada al-Ula",
+    "decision_evening": "2008-05-06",
+    "recorded_decision_evening": "2008-05-06",
+    "first_of_month": "2008-05-07",
+    "eid_date": null,
+    "sighted": true,
+    "best_station": "pretoria",
+    "sa_best_q": 0.0056,
+    "sa_best_v": 4.7282,
+    "sa_best_arcv": 7.799,
+    "sa_best_w": 0.6985,
+    "sa_best_arcl": 16.629,
+    "sa_best_lag": 39.12,
+    "sa_best_age": 27.26,
+    "cape_town": {
+      "lagMin": 30.93,
+      "ageHours": 27.69,
+      "arcvDeg": 5.576,
+      "arclDeg": 16.98,
+      "dazDeg": 16.046,
+      "wArcmin": 0.7278,
+      "sdArcmin": 16.696,
+      "moonAltBest": 2.341,
+      "q": -0.2008,
+      "v": 2.664
+    },
+    "pretoria": {
+      "lagMin": 39.12,
+      "ageHours": 27.26,
+      "arcvDeg": 7.799,
+      "arclDeg": 16.629,
+      "dazDeg": 14.699,
+      "wArcmin": 0.6985,
+      "sdArcmin": 16.703,
+      "moonAltBest": 3.518,
+      "q": 0.0056,
+      "v": 4.7282
+    },
+    "durban": {
+      "lagMin": 34.1,
+      "ageHours": 26.97,
+      "arcvDeg": 6.499,
+      "arclDeg": 16.516,
+      "dazDeg": 15.193,
+      "wArcmin": 0.689,
+      "sdArcmin": 16.7,
+      "moonAltBest": 2.793,
+      "q": -0.1296,
+      "v": 3.3756
+    },
+    "observer_cities": [
+      "Cape Town"
+    ],
+    "sources": [
+      "icop"
+    ]
+  },
+  {
+    "hijri_year": 1429,
+    "hijri_month_num": 6,
+    "hijri_month_name": "Jumada al-Akhirah",
+    "decision_evening": "2008-06-04",
+    "recorded_decision_evening": "2008-06-04",
+    "first_of_month": "2008-06-06",
+    "eid_date": null,
+    "sighted": false,
+    "best_station": "pretoria",
+    "sa_best_q": -0.2697,
+    "sa_best_v": 1.9748,
+    "sa_best_arcv": 6.876,
+    "sa_best_w": 0.3733,
+    "sa_best_arcl": 12.144,
+    "sa_best_lag": 35.77,
+    "sa_best_age": 20,
+    "cape_town": {
+      "lagMin": 30.83,
+      "ageHours": 20.35,
+      "arcvDeg": 5.315,
+      "arclDeg": 12.451,
+      "dazDeg": 11.265,
+      "wArcmin": 0.3922,
+      "sdArcmin": 16.676,
+      "moonAltBest": 2.234,
+      "q": -0.4148,
+      "v": 0.5238
+    },
+    "pretoria": {
+      "lagMin": 35.77,
+      "ageHours": 20,
+      "arcvDeg": 6.876,
+      "arclDeg": 12.144,
+      "dazDeg": 10.016,
+      "wArcmin": 0.3733,
+      "sdArcmin": 16.682,
+      "moonAltBest": 3.082,
+      "q": -0.2697,
+      "v": 1.9748
+    },
+    "durban": {
+      "lagMin": 32.05,
+      "ageHours": 19.67,
+      "arcvDeg": 5.865,
+      "arclDeg": 12.02,
+      "dazDeg": 10.498,
+      "wArcmin": 0.3657,
+      "sdArcmin": 16.68,
+      "moonAltBest": 2.502,
+      "q": -0.3752,
+      "v": 0.9196
+    },
+    "observer_cities": [],
+    "sources": [
+      "icop"
+    ]
+  },
+  {
+    "hijri_year": 1429,
+    "hijri_month_num": 7,
+    "hijri_month_name": "Rajab",
+    "decision_evening": "2008-07-04",
+    "recorded_decision_evening": "2008-07-04",
+    "first_of_month": "2008-07-05",
+    "eid_date": null,
+    "sighted": true,
+    "best_station": "pretoria",
+    "sa_best_q": 1.3532,
+    "sa_best_v": 18.2043,
+    "sa_best_arcv": 19.285,
+    "sa_best_w": 1.0763,
+    "sa_best_arcl": 20.895,
+    "sa_best_lag": 96.57,
+    "sa_best_age": 37.16,
+    "cape_town": {
+      "lagMin": 99.76,
+      "ageHours": 37.51,
+      "arcvDeg": 17.983,
+      "arclDeg": 21.17,
+      "dazDeg": 11.217,
+      "wArcmin": 1.104,
+      "sdArcmin": 16.358,
+      "moonAltBest": 8.894,
+      "q": 1.2371,
+      "v": 17.0428
+    },
+    "pretoria": {
+      "lagMin": 96.57,
+      "ageHours": 37.16,
+      "arcvDeg": 19.285,
+      "arclDeg": 20.895,
+      "dazDeg": 8.081,
+      "wArcmin": 1.0763,
+      "sdArcmin": 16.365,
+      "moonAltBest": 9.724,
+      "q": 1.3532,
+      "v": 18.2043
+    },
+    "durban": {
+      "lagMin": 96.62,
+      "ageHours": 36.83,
+      "arcvDeg": 18.409,
+      "arclDeg": 20.74,
+      "dazDeg": 9.595,
+      "wArcmin": 1.0605,
+      "sdArcmin": 16.365,
+      "moonAltBest": 9.144,
+      "q": 1.2575,
+      "v": 17.247
+    },
+    "observer_cities": [
+      "Cape Town"
+    ],
+    "sources": [
+      "icop"
+    ]
+  },
+  {
+    "hijri_year": 1429,
+    "hijri_month_num": 8,
+    "hijri_month_name": "Shaban",
+    "decision_evening": "2008-08-02",
+    "recorded_decision_evening": "2008-08-02",
+    "first_of_month": "2008-08-03",
+    "eid_date": null,
+    "sighted": true,
+    "best_station": "pretoria",
+    "sa_best_q": 0.7143,
+    "sa_best_v": 11.8149,
+    "sa_best_arcv": 15.485,
+    "sa_best_w": 0.5898,
+    "sa_best_arcl": 15.581,
+    "sa_best_lag": 73.37,
+    "sa_best_age": 29.48,
+    "cape_town": {
+      "lagMin": 79.4,
+      "ageHours": 29.91,
+      "arcvDeg": 15.3,
+      "arclDeg": 15.863,
+      "dazDeg": 4.203,
+      "wArcmin": 0.611,
+      "sdArcmin": 16.045,
+      "moonAltBest": 7.66,
+      "q": 0.7076,
+      "v": 11.748
+    },
+    "pretoria": {
+      "lagMin": 73.37,
+      "ageHours": 29.48,
+      "arcvDeg": 15.485,
+      "arclDeg": 15.581,
+      "dazDeg": 1.736,
+      "wArcmin": 0.5898,
+      "sdArcmin": 16.05,
+      "moonAltBest": 7.841,
+      "q": 0.7143,
+      "v": 11.8149
+    },
+    "durban": {
+      "lagMin": 74.89,
+      "ageHours": 29.19,
+      "arcvDeg": 15.155,
+      "arclDeg": 15.436,
+      "dazDeg": 2.941,
+      "wArcmin": 0.579,
+      "sdArcmin": 16.051,
+      "moonAltBest": 7.578,
+      "q": 0.6753,
+      "v": 11.4248
+    },
+    "observer_cities": [],
+    "sources": [
+      "icop"
+    ]
+  },
+  {
+    "hijri_year": 1429,
+    "hijri_month_num": 9,
+    "hijri_month_name": "Ramadan",
+    "decision_evening": "2008-08-31",
+    "recorded_decision_evening": "2008-08-31",
+    "first_of_month": "2008-09-01",
+    "eid_date": null,
+    "sighted": true,
+    "best_station": "cape_town",
+    "sa_best_q": -0.0014,
+    "sa_best_v": 4.6584,
+    "sa_best_arcv": 10.275,
+    "sa_best_w": 0.252,
+    "sa_best_arcl": 10.287,
+    "sa_best_lag": 50.99,
+    "sa_best_age": 20.49,
+    "cape_town": {
+      "lagMin": 50.99,
+      "ageHours": 20.49,
+      "arcvDeg": 10.275,
+      "arclDeg": 10.287,
+      "dazDeg": 0.489,
+      "wArcmin": 0.252,
+      "sdArcmin": 15.679,
+      "moonAltBest": 4.975,
+      "q": -0.0014,
+      "v": 4.6584
+    },
+    "pretoria": {
+      "lagMin": 44.62,
+      "ageHours": 19.94,
+      "arcvDeg": 9.781,
+      "arclDeg": 9.998,
+      "dazDeg": 2.072,
+      "wArcmin": 0.2381,
+      "sdArcmin": 15.682,
+      "moonAltBest": 4.772,
+      "q": -0.059,
+      "v": 4.0816
+    },
+    "durban": {
+      "lagMin": 46.4,
+      "ageHours": 19.7,
+      "arcvDeg": 9.785,
+      "arclDeg": 9.871,
+      "dazDeg": 1.303,
+      "wArcmin": 0.2322,
+      "sdArcmin": 15.684,
+      "moonAltBest": 4.702,
+      "q": -0.0622,
+      "v": 4.0502
+    },
+    "observer_cities": [
+      "Bakoven",
+      "Cape Town",
+      "Johannesburg",
+      "Pretoria",
+      "Signal Hill"
+    ],
+    "sources": [
+      "icop"
+    ]
+  },
+  {
+    "hijri_year": 1429,
+    "hijri_month_num": 10,
+    "hijri_month_name": "Shawwal",
+    "decision_evening": "2008-09-29",
+    "recorded_decision_evening": "2008-09-29",
+    "first_of_month": "2008-10-01",
+    "eid_date": "2008-10-01",
+    "sighted": false,
+    "best_station": "cape_town",
+    "sa_best_q": -0.7338,
+    "sa_best_v": -2.6659,
+    "sa_best_arcv": 4.1,
+    "sa_best_w": 0.0636,
+    "sa_best_arcl": 5.222,
+    "sa_best_lag": 20.34,
+    "sa_best_age": 8.58,
+    "cape_town": {
+      "lagMin": 20.34,
+      "ageHours": 8.58,
+      "arcvDeg": 4.1,
+      "arclDeg": 5.222,
+      "dazDeg": 3.235,
+      "wArcmin": 0.0636,
+      "sdArcmin": 15.315,
+      "moonAltBest": 1.742,
+      "q": -0.7338,
+      "v": -2.6659
+    },
+    "pretoria": {
+      "lagMin": 14.68,
+      "ageHours": 7.89,
+      "arcvDeg": 3.224,
+      "arclDeg": 5.071,
+      "dazDeg": 3.915,
+      "wArcmin": 0.06,
+      "sdArcmin": 15.317,
+      "moonAltBest": 1.36,
+      "q": -0.8237,
+      "v": -3.5648
+    },
+    "durban": {
+      "lagMin": 16.17,
+      "ageHours": 7.72,
+      "arcvDeg": 3.415,
+      "arclDeg": 4.971,
+      "dazDeg": 3.612,
+      "wArcmin": 0.0576,
+      "sdArcmin": 15.319,
+      "moonAltBest": 1.389,
+      "q": -0.806,
+      "v": -3.3882
+    },
+    "observer_cities": [
+      "Cape Town",
+      "Signal Hill"
+    ],
+    "sources": [
+      "icop"
+    ]
+  },
+  {
+    "hijri_year": 1429,
+    "hijri_month_num": 11,
+    "hijri_month_name": "Dhul Qadah",
+    "decision_evening": "2008-10-29",
+    "recorded_decision_evening": "2008-10-29",
+    "first_of_month": "2008-10-31",
+    "eid_date": null,
+    "sighted": false,
+    "best_station": "cape_town",
+    "sa_best_q": -0.189,
+    "sa_best_v": 2.7815,
+    "sa_best_arcv": 8.793,
+    "sa_best_w": 0.1863,
+    "sa_best_arcl": 9.063,
+    "sa_best_lag": 46.58,
+    "sa_best_age": 17.96,
+    "cape_town": {
+      "lagMin": 46.58,
+      "ageHours": 17.96,
+      "arcvDeg": 8.793,
+      "arclDeg": 9.063,
+      "dazDeg": 2.196,
+      "wArcmin": 0.1863,
+      "sdArcmin": 14.923,
+      "moonAltBest": 4.104,
+      "q": -0.189,
+      "v": 2.7815
+    },
+    "pretoria": {
+      "lagMin": 38.18,
+      "ageHours": 17.12,
+      "arcvDeg": 7.93,
+      "arclDeg": 8.755,
+      "dazDeg": 3.714,
+      "wArcmin": 0.1739,
+      "sdArcmin": 14.925,
+      "moonAltBest": 3.715,
+      "q": -0.2829,
+      "v": 1.8429
+    },
+    "durban": {
+      "lagMin": 40.98,
+      "ageHours": 17.02,
+      "arcvDeg": 8.15,
+      "arclDeg": 8.698,
+      "dazDeg": 3.04,
+      "wArcmin": 0.1716,
+      "sdArcmin": 14.926,
+      "moonAltBest": 3.758,
+      "q": -0.2623,
+      "v": 2.0493
+    },
+    "observer_cities": [
+      "Cape Town"
+    ],
+    "sources": [
+      "icop"
+    ]
+  },
+  {
+    "hijri_year": 1429,
+    "hijri_month_num": 12,
+    "hijri_month_name": "Dhul Hijjah",
+    "decision_evening": "2008-11-28",
+    "recorded_decision_evening": "2008-11-28",
+    "first_of_month": "2008-11-29",
+    "eid_date": "2008-12-08",
+    "sighted": true,
+    "best_station": "cape_town",
+    "sa_best_q": 0.0914,
+    "sa_best_v": 5.586,
+    "sa_best_arcv": 11.019,
+    "sa_best_w": 0.2829,
+    "sa_best_arcl": 11.248,
+    "sa_best_lag": 62.34,
+    "sa_best_age": 24.75,
+    "cape_town": {
+      "lagMin": 62.34,
+      "ageHours": 24.75,
+      "arcvDeg": 11.019,
+      "arclDeg": 11.248,
+      "dazDeg": 2.264,
+      "wArcmin": 0.2829,
+      "sdArcmin": 14.728,
+      "moonAltBest": 5.323,
+      "q": 0.0914,
+      "v": 5.586
+    },
+    "pretoria": {
+      "lagMin": 55,
+      "ageHours": 23.8,
+      "arcvDeg": 10.812,
+      "arclDeg": 10.813,
+      "dazDeg": 0.099,
+      "wArcmin": 0.2615,
+      "sdArcmin": 14.729,
+      "moonAltBest": 5.252,
+      "q": 0.058,
+      "v": 5.2521
+    },
+    "durban": {
+      "lagMin": 57.43,
+      "ageHours": 23.75,
+      "arcvDeg": 10.755,
+      "arclDeg": 10.805,
+      "dazDeg": 1.043,
+      "wArcmin": 0.2611,
+      "sdArcmin": 14.729,
+      "moonAltBest": 5.158,
+      "q": 0.052,
+      "v": 5.1925
+    },
+    "observer_cities": [],
+    "sources": [
+      "icop"
+    ]
+  },
+  {
+    "hijri_year": 1430,
+    "hijri_month_num": 2,
+    "hijri_month_name": "Safar",
+    "decision_evening": "2009-01-26",
+    "recorded_decision_evening": "2009-01-26",
+    "first_of_month": "2009-01-28",
+    "eid_date": null,
+    "sighted": false,
+    "best_station": "pretoria",
+    "sa_best_q": -0.9558,
+    "sa_best_v": -4.8862,
+    "sa_best_arcv": 2.09,
+    "sa_best_w": 0.03,
+    "sa_best_arcl": 3.639,
+    "sa_best_lag": 9.9,
+    "sa_best_age": 9.08,
+    "cape_town": {
+      "lagMin": 9.47,
+      "ageHours": 9.99,
+      "arcvDeg": 1.826,
+      "arclDeg": 4.174,
+      "dazDeg": 3.753,
+      "wArcmin": 0.0395,
+      "sdArcmin": 14.893,
+      "moonAltBest": 0.66,
+      "q": -0.9762,
+      "v": -5.0901
+    },
+    "pretoria": {
+      "lagMin": 9.9,
+      "ageHours": 9.08,
+      "arcvDeg": 2.09,
+      "arclDeg": 3.639,
+      "dazDeg": 2.979,
+      "wArcmin": 0.03,
+      "sdArcmin": 14.891,
+      "moonAltBest": 0.83,
+      "q": -0.9558,
+      "v": -4.8862
+    },
+    "durban": {
+      "lagMin": 9.05,
+      "ageHours": 9.02,
+      "arcvDeg": 1.833,
+      "arclDeg": 3.663,
+      "dazDeg": 3.172,
+      "wArcmin": 0.0304,
+      "sdArcmin": 14.89,
+      "moonAltBest": 0.646,
+      "q": -0.9812,
+      "v": -5.1404
+    },
+    "observer_cities": [],
+    "sources": [
+      "icop"
+    ]
+  },
+  {
+    "hijri_year": 1430,
+    "hijri_month_num": 3,
+    "hijri_month_name": "Rabi al-Awwal",
+    "decision_evening": "2009-02-25",
+    "recorded_decision_evening": "2009-02-25",
+    "first_of_month": "2009-02-27",
+    "eid_date": null,
+    "sighted": false,
+    "best_station": "pretoria",
+    "sa_best_q": -0.9255,
+    "sa_best_v": -4.5829,
+    "sa_best_arcv": 1.723,
+    "sa_best_w": 0.1381,
+    "sa_best_arcl": 7.711,
+    "sa_best_lag": 7.74,
+    "sa_best_age": 15.09,
+    "cape_town": {
+      "lagMin": 3.84,
+      "ageHours": 15.86,
+      "arcvDeg": 0.795,
+      "arclDeg": 8.175,
+      "dazDeg": 8.137,
+      "wArcmin": 0.1552,
+      "sdArcmin": 15.275,
+      "moonAltBest": 0.171,
+      "q": -1.0078,
+      "v": -5.4055
+    },
+    "pretoria": {
+      "lagMin": 7.74,
+      "ageHours": 15.09,
+      "arcvDeg": 1.723,
+      "arclDeg": 7.711,
+      "dazDeg": 7.517,
+      "wArcmin": 0.1381,
+      "sdArcmin": 15.273,
+      "moonAltBest": 0.651,
+      "q": -0.9255,
+      "v": -4.5829
+    },
+    "durban": {
+      "lagMin": 5.28,
+      "ageHours": 14.96,
+      "arcvDeg": 1.137,
+      "arclDeg": 7.709,
+      "dazDeg": 7.626,
+      "wArcmin": 0.138,
+      "sdArcmin": 15.271,
+      "moonAltBest": 0.315,
+      "q": -0.9842,
+      "v": -5.1696
+    },
+    "observer_cities": [],
+    "sources": [
+      "icop"
+    ]
+  },
+  {
+    "hijri_year": 1430,
+    "hijri_month_num": 6,
+    "hijri_month_name": "Jumada al-Akhirah",
+    "decision_evening": "2009-05-25",
+    "recorded_decision_evening": "2009-05-25",
+    "first_of_month": "2009-05-26",
+    "eid_date": null,
+    "sighted": true,
+    "best_station": "pretoria",
+    "sa_best_q": 0.1767,
+    "sa_best_v": 6.4388,
+    "sa_best_arcv": 9.957,
+    "sa_best_w": 0.6171,
+    "sa_best_arcl": 15.693,
+    "sa_best_lag": 51.11,
+    "sa_best_age": 27.23,
+    "cape_town": {
+      "lagMin": 45.94,
+      "ageHours": 27.6,
+      "arcvDeg": 8.05,
+      "arclDeg": 16.007,
+      "dazDeg": 13.847,
+      "wArcmin": 0.6417,
+      "sdArcmin": 16.55,
+      "moonAltBest": 3.571,
+      "q": -0.0004,
+      "v": 4.6676
+    },
+    "pretoria": {
+      "lagMin": 51.11,
+      "ageHours": 27.23,
+      "arcvDeg": 9.957,
+      "arclDeg": 15.693,
+      "dazDeg": 12.145,
+      "wArcmin": 0.6171,
+      "sdArcmin": 16.555,
+      "moonAltBest": 4.63,
+      "q": 0.1767,
+      "v": 6.4388
+    },
+    "durban": {
+      "lagMin": 47.33,
+      "ageHours": 26.91,
+      "arcvDeg": 8.792,
+      "arclDeg": 15.563,
+      "dazDeg": 12.855,
+      "wArcmin": 0.6068,
+      "sdArcmin": 16.551,
+      "moonAltBest": 3.951,
+      "q": 0.0544,
+      "v": 5.2163
+    },
+    "observer_cities": [],
+    "sources": [
+      "icop"
+    ]
+  },
+  {
+    "hijri_year": 1430,
+    "hijri_month_num": 7,
+    "hijri_month_name": "Rajab",
+    "decision_evening": "2009-06-23",
+    "recorded_decision_evening": "2009-06-23",
+    "first_of_month": "2009-06-24",
+    "eid_date": null,
+    "sighted": true,
+    "best_station": "pretoria",
+    "sa_best_q": -0.0703,
+    "sa_best_v": 3.9686,
+    "sa_best_arcv": 9.2,
+    "sa_best_w": 0.3169,
+    "sa_best_arcl": 11.178,
+    "sa_best_lag": 47.12,
+    "sa_best_age": 19.83,
+    "cape_town": {
+      "lagMin": 46.92,
+      "ageHours": 20.16,
+      "arcvDeg": 8.241,
+      "arclDeg": 11.471,
+      "dazDeg": 7.987,
+      "wArcmin": 0.3336,
+      "sdArcmin": 16.703,
+      "moonAltBest": 3.767,
+      "q": -0.1565,
+      "v": 3.1072
+    },
+    "pretoria": {
+      "lagMin": 47.12,
+      "ageHours": 19.83,
+      "arcvDeg": 9.2,
+      "arclDeg": 11.178,
+      "dazDeg": 6.356,
+      "wArcmin": 0.3169,
+      "sdArcmin": 16.706,
+      "moonAltBest": 4.344,
+      "q": -0.0703,
+      "v": 3.9686
+    },
+    "durban": {
+      "lagMin": 45.52,
+      "ageHours": 19.49,
+      "arcvDeg": 8.468,
+      "arclDeg": 11.026,
+      "dazDeg": 7.067,
+      "wArcmin": 0.3083,
+      "sdArcmin": 16.704,
+      "moonAltBest": 3.884,
+      "q": -0.1486,
+      "v": 3.186
+    },
+    "observer_cities": [
+      "Cape Town",
+      "Johannesburg"
+    ],
+    "sources": [
+      "icop"
+    ]
+  },
+  {
+    "hijri_year": 1430,
+    "hijri_month_num": 8,
+    "hijri_month_name": "Shaban",
+    "decision_evening": "2009-07-22",
+    "recorded_decision_evening": "2009-07-22",
+    "first_of_month": "2009-07-24",
+    "eid_date": null,
+    "sighted": false,
+    "best_station": "cape_town",
+    "sa_best_q": -0.4276,
+    "sa_best_v": 0.3956,
+    "sa_best_arcv": 6.747,
+    "sa_best_w": 0.1306,
+    "sa_best_arcl": 7.171,
+    "sa_best_lag": 36.38,
+    "sa_best_age": 13.41,
+    "cape_town": {
+      "lagMin": 36.38,
+      "ageHours": 13.41,
+      "arcvDeg": 6.747,
+      "arclDeg": 7.171,
+      "dazDeg": 2.432,
+      "wArcmin": 0.1306,
+      "sdArcmin": 16.695,
+      "moonAltBest": 3.082,
+      "q": -0.4276,
+      "v": 0.3956
+    },
+    "pretoria": {
+      "lagMin": 33.22,
+      "ageHours": 13.03,
+      "arcvDeg": 6.785,
+      "arclDeg": 6.889,
+      "dazDeg": 1.194,
+      "wArcmin": 0.1205,
+      "sdArcmin": 16.697,
+      "moonAltBest": 3.163,
+      "q": -0.4301,
+      "v": 0.3714
+    },
+    "durban": {
+      "lagMin": 33.21,
+      "ageHours": 12.71,
+      "arcvDeg": 6.487,
+      "arclDeg": 6.718,
+      "dazDeg": 1.747,
+      "wArcmin": 0.1147,
+      "sdArcmin": 16.697,
+      "moonAltBest": 2.936,
+      "q": -0.4634,
+      "v": 0.0378
+    },
+    "observer_cities": [],
+    "sources": [
+      "icop"
+    ]
+  },
+  {
     "hijri_year": 1430,
     "hijri_month_num": 10,
     "hijri_month_name": "Shawwal",
@@ -57,7 +5193,8 @@
       "Durban"
     ],
     "sources": [
-      "mcw"
+      "mcw",
+      "icop"
     ]
   },
   {
@@ -181,7 +5318,68 @@
       "Signal Hill"
     ],
     "sources": [
-      "mcw"
+      "mcw",
+      "icop"
+    ]
+  },
+  {
+    "hijri_year": 1431,
+    "hijri_month_num": 1,
+    "hijri_month_name": "Muharram",
+    "decision_evening": "2009-12-16",
+    "recorded_decision_evening": "2009-12-16",
+    "first_of_month": "2009-12-18",
+    "eid_date": null,
+    "sighted": false,
+    "best_station": "cape_town",
+    "sa_best_q": -0.917,
+    "sa_best_v": -4.4976,
+    "sa_best_arcv": 2.572,
+    "sa_best_w": 0.0151,
+    "sa_best_arcl": 2.573,
+    "sa_best_lag": 14.49,
+    "sa_best_age": 5.86,
+    "cape_town": {
+      "lagMin": 14.49,
+      "ageHours": 5.86,
+      "arcvDeg": 2.572,
+      "arclDeg": 2.573,
+      "dazDeg": 0.034,
+      "wArcmin": 0.0151,
+      "sdArcmin": 14.94,
+      "moonAltBest": 0.998,
+      "q": -0.917,
+      "v": -4.4976
+    },
+    "pretoria": {
+      "lagMin": 10.72,
+      "ageHours": 4.87,
+      "arcvDeg": 2.12,
+      "arclDeg": 2.285,
+      "dazDeg": 0.854,
+      "wArcmin": 0.0119,
+      "sdArcmin": 14.944,
+      "moonAltBest": 0.826,
+      "q": -0.9642,
+      "v": -4.9704
+    },
+    "durban": {
+      "lagMin": 11.52,
+      "ageHours": 4.84,
+      "arcvDeg": 2.17,
+      "arclDeg": 2.255,
+      "dazDeg": 0.613,
+      "wArcmin": 0.0116,
+      "sdArcmin": 14.944,
+      "moonAltBest": 0.789,
+      "q": -0.9594,
+      "v": -4.9222
+    },
+    "observer_cities": [
+      "Cape Town"
+    ],
+    "sources": [
+      "icop"
     ]
   },
   {
@@ -242,7 +5440,8 @@
       "Durban"
     ],
     "sources": [
-      "mcw"
+      "mcw",
+      "icop"
     ]
   },
   {
@@ -303,7 +5502,8 @@
       "Durban"
     ],
     "sources": [
-      "mcw"
+      "mcw",
+      "icop"
     ]
   },
   {
@@ -360,10 +5560,12 @@
       "v": -5.2183
     },
     "observer_cities": [
+      "Cape Town",
       "Durban"
     ],
     "sources": [
-      "mcw"
+      "mcw",
+      "icop"
     ]
   },
   {
@@ -425,7 +5627,8 @@
       "Johannesburg"
     ],
     "sources": [
-      "mcw"
+      "mcw",
+      "icop"
     ]
   },
   {
@@ -486,7 +5689,8 @@
       "Durban"
     ],
     "sources": [
-      "mcw"
+      "mcw",
+      "icop"
     ]
   },
   {
@@ -548,7 +5752,8 @@
       "Johannesburg"
     ],
     "sources": [
-      "mcw"
+      "mcw",
+      "icop"
     ]
   },
   {
@@ -612,7 +5817,8 @@
       "Three Anchor Bay"
     ],
     "sources": [
-      "mcw"
+      "mcw",
+      "icop"
     ]
   },
   {
@@ -673,7 +5879,8 @@
       "Durban"
     ],
     "sources": [
-      "mcw"
+      "mcw",
+      "icop"
     ]
   },
   {
@@ -735,7 +5942,8 @@
       "Pietermaritzburg"
     ],
     "sources": [
-      "mcw"
+      "mcw",
+      "icop"
     ]
   },
   {
@@ -798,7 +6006,8 @@
       "Signal Hill"
     ],
     "sources": [
-      "mcw"
+      "mcw",
+      "icop"
     ]
   },
   {
@@ -859,7 +6068,130 @@
       "Durban"
     ],
     "sources": [
-      "mcw"
+      "mcw",
+      "icop"
+    ]
+  },
+  {
+    "hijri_year": 1432,
+    "hijri_month_num": 1,
+    "hijri_month_name": "Muharram",
+    "decision_evening": "2010-12-06",
+    "recorded_decision_evening": "2010-12-06",
+    "first_of_month": "2010-12-07",
+    "eid_date": null,
+    "sighted": true,
+    "best_station": "pretoria",
+    "sa_best_q": 0.0424,
+    "sa_best_v": 5.0961,
+    "sa_best_arcv": 10.404,
+    "sa_best_w": 0.304,
+    "sa_best_arcl": 11.324,
+    "sa_best_lag": 52.42,
+    "sa_best_age": 23.2,
+    "cape_town": {
+      "lagMin": 55.43,
+      "ageHours": 24.17,
+      "arcvDeg": 9.925,
+      "arclDeg": 11.903,
+      "dazDeg": 6.578,
+      "wArcmin": 0.3356,
+      "sdArcmin": 15.607,
+      "moonAltBest": 4.848,
+      "q": 0.0131,
+      "v": 4.8029
+    },
+    "pretoria": {
+      "lagMin": 52.42,
+      "ageHours": 23.2,
+      "arcvDeg": 10.404,
+      "arclDeg": 11.324,
+      "dazDeg": 4.479,
+      "wArcmin": 0.304,
+      "sdArcmin": 15.616,
+      "moonAltBest": 5.126,
+      "q": 0.0424,
+      "v": 5.0961
+    },
+    "durban": {
+      "lagMin": 52.79,
+      "ageHours": 23.17,
+      "arcvDeg": 9.994,
+      "arclDeg": 11.34,
+      "dazDeg": 5.366,
+      "wArcmin": 0.3048,
+      "sdArcmin": 15.615,
+      "moonAltBest": 4.85,
+      "q": 0.0019,
+      "v": 4.6908
+    },
+    "observer_cities": [
+      "Cape Town"
+    ],
+    "sources": [
+      "icop"
+    ]
+  },
+  {
+    "hijri_year": 1432,
+    "hijri_month_num": 2,
+    "hijri_month_name": "Safar",
+    "decision_evening": "2011-01-04",
+    "recorded_decision_evening": "2011-01-05",
+    "first_of_month": "2011-01-06",
+    "eid_date": null,
+    "sighted": false,
+    "best_station": "pretoria",
+    "sa_best_q": -1.0125,
+    "sa_best_v": -5.4531,
+    "sa_best_arcv": 1.512,
+    "sa_best_w": 0.0318,
+    "sa_best_arcl": 3.7,
+    "sa_best_lag": 7.42,
+    "sa_best_age": 7.99,
+    "cape_town": {
+      "lagMin": 6.76,
+      "ageHours": 8.96,
+      "arcvDeg": 1.251,
+      "arclDeg": 4.268,
+      "dazDeg": 4.081,
+      "wArcmin": 0.0423,
+      "sdArcmin": 15.244,
+      "moonAltBest": 0.384,
+      "q": -1.032,
+      "v": -5.6481
+    },
+    "pretoria": {
+      "lagMin": 7.42,
+      "ageHours": 7.99,
+      "arcvDeg": 1.512,
+      "arclDeg": 3.7,
+      "dazDeg": 3.377,
+      "wArcmin": 0.0318,
+      "sdArcmin": 15.251,
+      "moonAltBest": 0.55,
+      "q": -1.0125,
+      "v": -5.4531
+    },
+    "durban": {
+      "lagMin": 6.26,
+      "ageHours": 7.96,
+      "arcvDeg": 1.222,
+      "arclDeg": 3.749,
+      "dazDeg": 3.544,
+      "wArcmin": 0.0326,
+      "sdArcmin": 15.25,
+      "moonAltBest": 0.354,
+      "q": -1.041,
+      "v": -5.7377
+    },
+    "observer_cities": [
+      "Cape Town",
+      "Durban"
+    ],
+    "sources": [
+      "mcw",
+      "icop"
     ]
   },
   {
@@ -920,7 +6252,8 @@
       "Durban"
     ],
     "sources": [
-      "mcw"
+      "mcw",
+      "icop"
     ]
   },
   {
@@ -981,7 +6314,8 @@
       "Durban"
     ],
     "sources": [
-      "mcw"
+      "mcw",
+      "icop"
     ]
   },
   {
@@ -1042,7 +6376,8 @@
       "Durban"
     ],
     "sources": [
-      "mcw"
+      "mcw",
+      "icop"
     ]
   },
   {
@@ -1102,7 +6437,8 @@
       "Cape Town"
     ],
     "sources": [
-      "mcw"
+      "mcw",
+      "icop"
     ]
   },
   {
@@ -1159,10 +6495,12 @@
       "v": 15.119
     },
     "observer_cities": [
+      "Cape Town",
       "Durban"
     ],
     "sources": [
-      "mcw"
+      "mcw",
+      "icop"
     ]
   },
   {
@@ -1223,7 +6561,8 @@
       "Durban"
     ],
     "sources": [
-      "mcw"
+      "mcw",
+      "icop"
     ]
   },
   {
@@ -1284,7 +6623,8 @@
       "Durban"
     ],
     "sources": [
-      "mcw"
+      "mcw",
+      "icop"
     ]
   },
   {
@@ -1342,10 +6682,72 @@
     },
     "observer_cities": [
       "Cape Town",
-      "Durban"
+      "Durban",
+      "Three Anchor Bay"
     ],
     "sources": [
-      "mcw"
+      "mcw",
+      "icop"
+    ]
+  },
+  {
+    "hijri_year": 1432,
+    "hijri_month_num": 11,
+    "hijri_month_name": "Dhul Qadah",
+    "decision_evening": "2011-09-28",
+    "recorded_decision_evening": "2011-09-28",
+    "first_of_month": "2011-09-29",
+    "eid_date": null,
+    "sighted": true,
+    "best_station": "cape_town",
+    "sa_best_q": 1.0091,
+    "sa_best_v": 14.7635,
+    "sa_best_arcv": 17.446,
+    "sa_best_w": 0.7702,
+    "sa_best_arcl": 17.453,
+    "sa_best_lag": 87.74,
+    "sa_best_age": 29.62,
+    "cape_town": {
+      "lagMin": 87.74,
+      "ageHours": 29.62,
+      "arcvDeg": 17.446,
+      "arclDeg": 17.453,
+      "dazDeg": 0.481,
+      "wArcmin": 0.7702,
+      "sdArcmin": 16.731,
+      "moonAltBest": 8.694,
+      "q": 1.0091,
+      "v": 14.7635
+    },
+    "pretoria": {
+      "lagMin": 77.28,
+      "ageHours": 28.94,
+      "arcvDeg": 16.735,
+      "arclDeg": 17.035,
+      "dazDeg": 3.196,
+      "wArcmin": 0.7341,
+      "sdArcmin": 16.731,
+      "moonAltBest": 8.376,
+      "q": 0.9184,
+      "v": 13.8565
+    },
+    "durban": {
+      "lagMin": 80.83,
+      "ageHours": 28.77,
+      "arcvDeg": 16.832,
+      "arclDeg": 16.94,
+      "dazDeg": 1.917,
+      "wArcmin": 0.726,
+      "sdArcmin": 16.731,
+      "moonAltBest": 8.355,
+      "q": 0.9238,
+      "v": 13.91
+    },
+    "observer_cities": [
+      "Cape Town"
+    ],
+    "sources": [
+      "icop"
     ]
   },
   {
@@ -1406,7 +6808,8 @@
       "Johannesburg"
     ],
     "sources": [
-      "mcw"
+      "mcw",
+      "icop"
     ]
   },
   {
@@ -1467,7 +6870,8 @@
       "Durban"
     ],
     "sources": [
-      "mcw"
+      "mcw",
+      "icop"
     ]
   },
   {
@@ -1524,10 +6928,13 @@
       "v": 2.5756
     },
     "observer_cities": [
-      "Durban"
+      "Cape Town",
+      "Durban",
+      "Signal Hill"
     ],
     "sources": [
-      "mcw"
+      "mcw",
+      "icop"
     ]
   },
   {
@@ -1588,7 +6995,8 @@
       "Durban"
     ],
     "sources": [
-      "mcw"
+      "mcw",
+      "icop"
     ]
   },
   {
@@ -1650,7 +7058,8 @@
       "Johannesburg"
     ],
     "sources": [
-      "mcw"
+      "mcw",
+      "icop"
     ]
   },
   {
@@ -1773,7 +7182,8 @@
       "Rustenburg"
     ],
     "sources": [
-      "mcw"
+      "mcw",
+      "icop"
     ]
   },
   {
@@ -1834,7 +7244,8 @@
       "Durban"
     ],
     "sources": [
-      "mcw"
+      "mcw",
+      "icop"
     ]
   },
   {
@@ -1896,7 +7307,8 @@
       "Signal Hill"
     ],
     "sources": [
-      "mcw"
+      "mcw",
+      "icop"
     ]
   },
   {
@@ -1956,7 +7368,8 @@
       "Cape Town"
     ],
     "sources": [
-      "mcw"
+      "mcw",
+      "icop"
     ]
   },
   {
@@ -2016,7 +7429,8 @@
       "Cape Town"
     ],
     "sources": [
-      "mcw"
+      "mcw",
+      "icop"
     ]
   },
   {
@@ -2077,7 +7491,8 @@
       "Durban"
     ],
     "sources": [
-      "mcw"
+      "mcw",
+      "icop"
     ]
   },
   {
@@ -2134,10 +7549,12 @@
       "v": 12.0193
     },
     "observer_cities": [
+      "Cape Town",
       "Durban"
     ],
     "sources": [
-      "mcw"
+      "mcw",
+      "icop"
     ]
   },
   {
@@ -2198,7 +7615,8 @@
       "Durban"
     ],
     "sources": [
-      "mcw"
+      "mcw",
+      "icop"
     ]
   },
   {
@@ -2259,7 +7677,8 @@
       "Durban"
     ],
     "sources": [
-      "mcw"
+      "mcw",
+      "icop"
     ]
   },
   {
@@ -2320,7 +7739,8 @@
       "Durban"
     ],
     "sources": [
-      "mcw"
+      "mcw",
+      "icop"
     ]
   },
   {
@@ -2381,7 +7801,8 @@
       "Durban"
     ],
     "sources": [
-      "mcw"
+      "mcw",
+      "icop"
     ]
   },
   {
@@ -2438,10 +7859,12 @@
       "v": -3.017
     },
     "observer_cities": [
+      "Cape Town",
       "Durban"
     ],
     "sources": [
-      "mcw"
+      "mcw",
+      "icop"
     ]
   },
   {
@@ -2502,7 +7925,8 @@
       "Durban"
     ],
     "sources": [
-      "mcw"
+      "mcw",
+      "icop"
     ]
   },
   {
@@ -2563,7 +7987,8 @@
       "Durban"
     ],
     "sources": [
-      "mcw"
+      "mcw",
+      "icop"
     ]
   },
   {
@@ -2625,7 +8050,8 @@
       "Johannesburg"
     ],
     "sources": [
-      "mcw"
+      "mcw",
+      "icop"
     ]
   },
   {
@@ -2686,7 +8112,8 @@
       "Durban"
     ],
     "sources": [
-      "mcw"
+      "mcw",
+      "icop"
     ]
   },
   {
@@ -2748,7 +8175,8 @@
       "Witbank"
     ],
     "sources": [
-      "mcw"
+      "mcw",
+      "icop"
     ]
   },
   {
@@ -2809,7 +8237,8 @@
       "Durban"
     ],
     "sources": [
-      "mcw"
+      "mcw",
+      "icop"
     ]
   },
   {
@@ -2866,10 +8295,12 @@
       "v": 0.971
     },
     "observer_cities": [
+      "Cape Town",
       "Durban"
     ],
     "sources": [
-      "mcw"
+      "mcw",
+      "icop"
     ]
   },
   {
@@ -2989,7 +8420,8 @@
       "Durban"
     ],
     "sources": [
-      "mcw"
+      "mcw",
+      "icop"
     ]
   },
   {
@@ -3046,11 +8478,13 @@
       "v": 6.9406
     },
     "observer_cities": [
+      "Cape Town",
       "Durban",
       "Johannesburg"
     ],
     "sources": [
-      "mcw"
+      "mcw",
+      "icop"
     ]
   },
   {
@@ -3107,10 +8541,12 @@
       "v": -1.8042
     },
     "observer_cities": [
+      "Cape Town",
       "Durban"
     ],
     "sources": [
-      "mcw"
+      "mcw",
+      "icop"
     ]
   },
   {
@@ -3350,11 +8786,13 @@
       "v": 3.6064
     },
     "observer_cities": [
+      "Cape Town",
       "Durban",
       "Witbank"
     ],
     "sources": [
-      "mcw"
+      "mcw",
+      "icop"
     ]
   },
   {
@@ -3417,7 +8855,8 @@
       "Lagoon Beach"
     ],
     "sources": [
-      "mcw"
+      "mcw",
+      "icop"
     ]
   },
   {
@@ -3602,7 +9041,8 @@
       "Witbank"
     ],
     "sources": [
-      "mcw"
+      "mcw",
+      "icop"
     ]
   },
   {
@@ -3659,12 +9099,14 @@
       "v": 1.4883
     },
     "observer_cities": [
+      "Cape Town",
       "Durban",
       "Malabar",
       "Port Elizabeth"
     ],
     "sources": [
-      "mcw"
+      "mcw",
+      "icop"
     ]
   },
   {
@@ -3720,9 +9162,12 @@
       "q": 0.2481,
       "v": 7.1527
     },
-    "observer_cities": [],
+    "observer_cities": [
+      "Cape Town"
+    ],
     "sources": [
-      "mcw"
+      "mcw",
+      "icop"
     ]
   },
   {
@@ -3785,7 +9230,8 @@
       "Port Elizabeth"
     ],
     "sources": [
-      "mcw"
+      "mcw",
+      "icop"
     ]
   },
   {
@@ -3842,11 +9288,14 @@
       "v": 4.091
     },
     "observer_cities": [
+      "Cape Town",
       "Durban",
+      "Johannesburg",
       "Pretoria"
     ],
     "sources": [
-      "mcw"
+      "mcw",
+      "icop"
     ]
   },
   {
@@ -3854,7 +9303,7 @@
     "hijri_month_num": 5,
     "hijri_month_name": "Jumada al-Ula",
     "decision_evening": "2015-02-19",
-    "recorded_decision_evening": null,
+    "recorded_decision_evening": "2015-02-19",
     "first_of_month": "2015-02-21",
     "eid_date": null,
     "sighted": false,
@@ -3910,7 +9359,8 @@
       "Pretoria"
     ],
     "sources": [
-      "mcw"
+      "mcw",
+      "icop"
     ]
   },
   {
@@ -3967,10 +9417,12 @@
       "v": 7.7656
     },
     "observer_cities": [
+      "Cape Town",
       "Durban"
     ],
     "sources": [
-      "mcw"
+      "mcw",
+      "icop"
     ]
   },
   {
@@ -4094,6 +9546,126 @@
     ],
     "sources": [
       "mcw"
+    ]
+  },
+  {
+    "hijri_year": 1436,
+    "hijri_month_num": 9,
+    "hijri_month_name": "Ramadan",
+    "decision_evening": "2015-06-17",
+    "recorded_decision_evening": "2015-06-17",
+    "first_of_month": "2015-06-18",
+    "eid_date": null,
+    "sighted": true,
+    "best_station": "pretoria",
+    "sa_best_q": 0.3744,
+    "sa_best_v": 8.4157,
+    "sa_best_arcv": 13.113,
+    "sa_best_w": 0.4085,
+    "sa_best_arcl": 13.194,
+    "sa_best_lag": 64.64,
+    "sa_best_age": 25.3,
+    "cape_town": {
+      "lagMin": 70.03,
+      "ageHours": 25.64,
+      "arcvDeg": 12.874,
+      "arclDeg": 13.4,
+      "dazDeg": 3.725,
+      "wArcmin": 0.4212,
+      "sdArcmin": 15.471,
+      "moonAltBest": 6.39,
+      "q": 0.3578,
+      "v": 8.2501
+    },
+    "pretoria": {
+      "lagMin": 64.64,
+      "ageHours": 25.3,
+      "arcvDeg": 13.113,
+      "arclDeg": 13.194,
+      "dazDeg": 1.458,
+      "wArcmin": 0.4085,
+      "sdArcmin": 15.475,
+      "moonAltBest": 6.592,
+      "q": 0.3744,
+      "v": 8.4157
+    },
+    "durban": {
+      "lagMin": 66.06,
+      "ageHours": 24.96,
+      "arcvDeg": 12.815,
+      "arclDeg": 13.049,
+      "dazDeg": 2.464,
+      "wArcmin": 0.3996,
+      "sdArcmin": 15.476,
+      "moonAltBest": 6.352,
+      "q": 0.3394,
+      "v": 8.0659
+    },
+    "observer_cities": [
+      "Cape Town"
+    ],
+    "sources": [
+      "icop"
+    ]
+  },
+  {
+    "hijri_year": 1436,
+    "hijri_month_num": 10,
+    "hijri_month_name": "Shawwal",
+    "decision_evening": "2015-07-16",
+    "recorded_decision_evening": "2015-07-16",
+    "first_of_month": "2015-07-18",
+    "eid_date": "2015-07-18",
+    "sighted": false,
+    "best_station": "cape_town",
+    "sa_best_q": -0.3519,
+    "sa_best_v": 1.1532,
+    "sa_best_arcv": 7.497,
+    "sa_best_w": 0.1319,
+    "sa_best_arcl": 7.567,
+    "sa_best_lag": 39.81,
+    "sa_best_age": 14.51,
+    "cape_town": {
+      "lagMin": 39.81,
+      "ageHours": 14.51,
+      "arcvDeg": 7.497,
+      "arclDeg": 7.567,
+      "dazDeg": 1.027,
+      "wArcmin": 0.1319,
+      "sdArcmin": 15.142,
+      "moonAltBest": 3.553,
+      "q": -0.3519,
+      "v": 1.1532
+    },
+    "pretoria": {
+      "lagMin": 34.09,
+      "ageHours": 14.15,
+      "arcvDeg": 7.057,
+      "arclDeg": 7.438,
+      "dazDeg": 2.352,
+      "wArcmin": 0.1274,
+      "sdArcmin": 15.143,
+      "moonAltBest": 3.373,
+      "q": -0.3986,
+      "v": 0.6855
+    },
+    "durban": {
+      "lagMin": 35.68,
+      "ageHours": 13.82,
+      "arcvDeg": 7.074,
+      "arclDeg": 7.298,
+      "dazDeg": 1.795,
+      "wArcmin": 0.1227,
+      "sdArcmin": 15.145,
+      "moonAltBest": 3.314,
+      "q": -0.3998,
+      "v": 0.6736
+    },
+    "observer_cities": [
+      "Cape Town"
+    ],
+    "sources": [
+      "icop"
     ]
   },
   {
@@ -4514,11 +10086,14 @@
     },
     "observer_cities": [
       "Cape Town",
+      "Carolina",
       "Durban",
       "Witbank"
     ],
     "sources": [
-      "mcw"
+      "mcw",
+      "icop",
+      "icouk"
     ]
   },
   {
@@ -4886,7 +10461,8 @@
       "Durban"
     ],
     "sources": [
-      "mcw"
+      "mcw",
+      "icop"
     ]
   },
   {
@@ -4947,7 +10523,8 @@
       "Durban"
     ],
     "sources": [
-      "mcw"
+      "mcw",
+      "icop"
     ]
   },
   {
@@ -5186,10 +10763,12 @@
       "v": 9.884
     },
     "observer_cities": [
+      "Cape Town",
       "Durban"
     ],
     "sources": [
-      "mcw"
+      "mcw",
+      "icop"
     ]
   },
   {
@@ -5246,10 +10825,12 @@
       "v": 4.8393
     },
     "observer_cities": [
+      "Cape Town",
       "Durban"
     ],
     "sources": [
-      "mcw"
+      "mcw",
+      "icop"
     ]
   },
   {
@@ -5306,10 +10887,13 @@
       "v": -0.2835
     },
     "observer_cities": [
+      "Cape Town",
       "Durban"
     ],
     "sources": [
-      "mcw"
+      "mcw",
+      "icop",
+      "icouk"
     ]
   },
   {
@@ -5366,11 +10950,13 @@
       "v": 12.8389
     },
     "observer_cities": [
+      "Cape Town",
       "Durban",
       "Witbank"
     ],
     "sources": [
-      "mcw"
+      "mcw",
+      "icop"
     ]
   },
   {
@@ -5431,7 +11017,8 @@
       "Durban"
     ],
     "sources": [
-      "mcw"
+      "mcw",
+      "icop"
     ]
   },
   {
@@ -5488,10 +11075,12 @@
       "v": -1.2355
     },
     "observer_cities": [
+      "Cape Town",
       "Durban"
     ],
     "sources": [
-      "mcw"
+      "mcw",
+      "icop"
     ]
   },
   {
@@ -5552,7 +11141,8 @@
       "Durban"
     ],
     "sources": [
-      "mcw"
+      "mcw",
+      "icop"
     ]
   },
   {
@@ -5613,7 +11203,8 @@
       "Durban"
     ],
     "sources": [
-      "mcw"
+      "mcw",
+      "icop"
     ]
   },
   {
@@ -5673,7 +11264,8 @@
       "Cape Town"
     ],
     "sources": [
-      "mcw"
+      "mcw",
+      "icop"
     ]
   },
   {
@@ -5734,7 +11326,8 @@
       "Durban"
     ],
     "sources": [
-      "mcw"
+      "mcw",
+      "icop"
     ]
   },
   {
@@ -5911,11 +11504,13 @@
       "v": 1.8447
     },
     "observer_cities": [
+      "Cape Town",
       "Durban",
       "Witbank"
     ],
     "sources": [
-      "mcw"
+      "mcw",
+      "icop"
     ]
   },
   {
@@ -5972,10 +11567,12 @@
       "v": 8.8864
     },
     "observer_cities": [
+      "Cape Town",
       "Durban"
     ],
     "sources": [
-      "mcw"
+      "mcw",
+      "icop"
     ]
   },
   {
@@ -6036,7 +11633,8 @@
       "Johannesburg"
     ],
     "sources": [
-      "mcw"
+      "mcw",
+      "icop"
     ]
   },
   {
@@ -6093,10 +11691,12 @@
       "v": -1.1012
     },
     "observer_cities": [
+      "Cape Town",
       "Durban"
     ],
     "sources": [
-      "mcw"
+      "mcw",
+      "icop"
     ]
   },
   {
@@ -6157,7 +11757,8 @@
       "Durban"
     ],
     "sources": [
-      "mcw"
+      "mcw",
+      "icop"
     ]
   },
   {
@@ -6334,10 +11935,12 @@
       "v": 6.2816
     },
     "observer_cities": [
+      "Cape Town",
       "Durban"
     ],
     "sources": [
-      "mcw"
+      "mcw",
+      "icop"
     ]
   },
   {
@@ -6394,10 +11997,12 @@
       "v": -2.7343
     },
     "observer_cities": [
+      "Cape Town",
       "Durban"
     ],
     "sources": [
-      "mcw"
+      "mcw",
+      "icop"
     ]
   },
   {
@@ -6454,10 +12059,12 @@
       "v": 1.6066
     },
     "observer_cities": [
+      "Cape Town",
       "Durban"
     ],
     "sources": [
-      "mcw"
+      "mcw",
+      "icop"
     ]
   },
   {
@@ -6514,10 +12121,12 @@
       "v": 4.6633
     },
     "observer_cities": [
+      "Cape Town",
       "Durban"
     ],
     "sources": [
-      "mcw"
+      "mcw",
+      "icop"
     ]
   },
   {
@@ -6577,7 +12186,8 @@
       "Cape Town"
     ],
     "sources": [
-      "mcw"
+      "mcw",
+      "icop"
     ]
   },
   {
@@ -6634,10 +12244,12 @@
       "v": -0.5695
     },
     "observer_cities": [
+      "Cape Town",
       "Durban"
     ],
     "sources": [
-      "mcw"
+      "mcw",
+      "icop"
     ]
   },
   {
@@ -6694,11 +12306,13 @@
       "v": 1.9862
     },
     "observer_cities": [
+      "Cape Town",
       "Durban",
       "Rustenburg"
     ],
     "sources": [
-      "mcw"
+      "mcw",
+      "icop"
     ]
   },
   {
@@ -6878,8 +12492,7 @@
       "Durban"
     ],
     "sources": [
-      "mcw",
-      "wifaq_sa"
+      "mcw"
     ]
   },
   {
@@ -6999,8 +12612,7 @@
       "Durban"
     ],
     "sources": [
-      "mcw",
-      "wifaq_sa"
+      "mcw"
     ]
   },
   {
@@ -7060,8 +12672,7 @@
       "Durban"
     ],
     "sources": [
-      "mcw",
-      "wifaq_sa"
+      "mcw"
     ]
   },
   {
@@ -7181,8 +12792,8 @@
       "Durban"
     ],
     "sources": [
-      "mcw",
-      "wifaq_sa"
+      "wifaq_sa",
+      "mcw"
     ]
   },
   {
@@ -7242,8 +12853,7 @@
       "Durban"
     ],
     "sources": [
-      "mcw",
-      "wifaq_sa"
+      "mcw"
     ]
   },
   {
@@ -7303,8 +12913,7 @@
       "Durban"
     ],
     "sources": [
-      "mcw",
-      "wifaq_sa"
+      "mcw"
     ]
   },
   {
@@ -7365,8 +12974,8 @@
       "Zeerust"
     ],
     "sources": [
-      "mcw",
-      "wifaq_sa"
+      "wifaq_sa",
+      "mcw"
     ]
   },
   {
@@ -7426,8 +13035,7 @@
       "Durban"
     ],
     "sources": [
-      "mcw",
-      "wifaq_sa"
+      "mcw"
     ]
   },
   {
@@ -7487,8 +13095,7 @@
       "Durban"
     ],
     "sources": [
-      "mcw",
-      "wifaq_sa"
+      "mcw"
     ]
   },
   {
@@ -7548,8 +13155,7 @@
       "Durban"
     ],
     "sources": [
-      "mcw",
-      "wifaq_sa"
+      "mcw"
     ]
   },
   {
@@ -7609,8 +13215,7 @@
       "Durban"
     ],
     "sources": [
-      "mcw",
-      "wifaq_sa"
+      "mcw"
     ]
   },
   {
@@ -7670,8 +13275,7 @@
       "Durban"
     ],
     "sources": [
-      "mcw",
-      "wifaq_sa"
+      "mcw"
     ]
   },
   {
@@ -7732,8 +13336,7 @@
       "Pretoria"
     ],
     "sources": [
-      "mcw",
-      "wifaq_sa"
+      "mcw"
     ]
   },
   {
@@ -7794,8 +13397,7 @@
       "Pretoria"
     ],
     "sources": [
-      "mcw",
-      "wifaq_sa"
+      "mcw"
     ]
   },
   {
@@ -7856,8 +13458,7 @@
       "Pretoria"
     ],
     "sources": [
-      "mcw",
-      "wifaq_sa"
+      "mcw"
     ]
   },
   {
@@ -7918,8 +13519,7 @@
       "Pretoria"
     ],
     "sources": [
-      "mcw",
-      "wifaq_sa"
+      "mcw"
     ]
   },
   {
@@ -7980,8 +13580,8 @@
       "Pretoria"
     ],
     "sources": [
-      "mcw",
-      "wifaq_sa"
+      "wifaq_sa",
+      "mcw"
     ]
   },
   {
@@ -8042,8 +13642,8 @@
       "Pretoria"
     ],
     "sources": [
-      "mcw",
-      "wifaq_sa"
+      "wifaq_sa",
+      "mcw"
     ]
   },
   {
@@ -8104,8 +13704,8 @@
       "Pretoria"
     ],
     "sources": [
-      "mcw",
-      "wifaq_sa"
+      "wifaq_sa",
+      "mcw"
     ]
   },
   {
@@ -8166,8 +13766,9 @@
       "Pretoria"
     ],
     "sources": [
+      "wifaq_sa",
       "mcw",
-      "wifaq_sa"
+      "hilalwatch_za"
     ]
   },
   {
@@ -8228,8 +13829,8 @@
       "Pretoria"
     ],
     "sources": [
-      "mcw",
-      "wifaq_sa"
+      "wifaq_sa",
+      "mcw"
     ]
   },
   {
@@ -8290,8 +13891,9 @@
       "Pretoria"
     ],
     "sources": [
+      "wifaq_sa",
       "mcw",
-      "wifaq_sa"
+      "hilalwatch_za"
     ]
   },
   {
@@ -8352,8 +13954,8 @@
       "Pretoria"
     ],
     "sources": [
-      "mcw",
-      "wifaq_sa"
+      "wifaq_sa",
+      "mcw"
     ]
   },
   {
@@ -8414,8 +14016,9 @@
       "Pretoria"
     ],
     "sources": [
+      "wifaq_sa",
       "mcw",
-      "wifaq_sa"
+      "hilalwatch_za"
     ]
   },
   {
@@ -8476,8 +14079,8 @@
       "Pretoria"
     ],
     "sources": [
-      "mcw",
-      "wifaq_sa"
+      "wifaq_sa",
+      "mcw"
     ]
   },
   {
@@ -8538,8 +14141,9 @@
       "Pretoria"
     ],
     "sources": [
+      "wifaq_sa",
       "mcw",
-      "wifaq_sa"
+      "hilalwatch_za"
     ]
   },
   {
@@ -8600,8 +14204,8 @@
       "Pretoria"
     ],
     "sources": [
-      "mcw",
-      "wifaq_sa"
+      "wifaq_sa",
+      "mcw"
     ]
   },
   {
@@ -8662,8 +14266,8 @@
       "Pretoria"
     ],
     "sources": [
-      "mcw",
-      "wifaq_sa"
+      "wifaq_sa",
+      "mcw"
     ]
   },
   {
@@ -8724,8 +14328,8 @@
       "Pretoria"
     ],
     "sources": [
-      "mcw",
-      "wifaq_sa"
+      "wifaq_sa",
+      "mcw"
     ]
   },
   {
@@ -8787,8 +14391,9 @@
       "Rustenburg"
     ],
     "sources": [
+      "wifaq_sa",
       "mcw",
-      "wifaq_sa"
+      "hilalwatch_za"
     ]
   },
   {
@@ -8849,8 +14454,8 @@
       "Pretoria"
     ],
     "sources": [
-      "mcw",
-      "wifaq_sa"
+      "wifaq_sa",
+      "mcw"
     ]
   },
   {
@@ -8910,8 +14515,8 @@
       "Durban"
     ],
     "sources": [
-      "mcw",
-      "wifaq_sa"
+      "wifaq_sa",
+      "mcw"
     ]
   },
   {
@@ -8969,7 +14574,6 @@
     },
     "observer_cities": [],
     "sources": [
-      "mcw",
       "wifaq_sa"
     ]
   },
@@ -9028,8 +14632,9 @@
     },
     "observer_cities": [],
     "sources": [
+      "wifaq_sa",
       "mcw",
-      "wifaq_sa"
+      "hilalwatch_za"
     ]
   },
   {
@@ -9089,8 +14694,8 @@
       "Durban"
     ],
     "sources": [
-      "mcw",
-      "wifaq_sa"
+      "wifaq_sa",
+      "mcw"
     ]
   },
   {
@@ -9151,8 +14756,8 @@
       "Pretoria"
     ],
     "sources": [
-      "mcw",
-      "wifaq_sa"
+      "wifaq_sa",
+      "mcw"
     ]
   },
   {
@@ -9212,8 +14817,8 @@
       "Durban"
     ],
     "sources": [
-      "mcw",
-      "wifaq_sa"
+      "wifaq_sa",
+      "mcw"
     ]
   },
   {
@@ -9273,8 +14878,8 @@
       "Durban"
     ],
     "sources": [
-      "mcw",
-      "wifaq_sa"
+      "wifaq_sa",
+      "mcw"
     ]
   },
   {
@@ -9332,7 +14937,6 @@
     },
     "observer_cities": [],
     "sources": [
-      "mcw",
       "wifaq_sa"
     ]
   },
@@ -9393,8 +14997,9 @@
       "Pretoria"
     ],
     "sources": [
+      "wifaq_sa",
       "mcw",
-      "wifaq_sa"
+      "hilalwatch_za"
     ]
   },
   {
@@ -9452,7 +15057,6 @@
     },
     "observer_cities": [],
     "sources": [
-      "mcw",
       "wifaq_sa"
     ]
   },
@@ -9511,8 +15115,8 @@
     },
     "observer_cities": [],
     "sources": [
-      "mcw",
-      "wifaq_sa"
+      "wifaq_sa",
+      "hilalwatch_za"
     ]
   },
   {
@@ -9570,8 +15174,9 @@
     },
     "observer_cities": [],
     "sources": [
-      "mcw",
-      "wifaq_sa"
+      "wifaq_sa",
+      "icop",
+      "hilalwatch_za"
     ]
   },
   {
@@ -9687,7 +15292,8 @@
     },
     "observer_cities": [],
     "sources": [
-      "wifaq_sa"
+      "wifaq_sa",
+      "hilalwatch_za"
     ]
   },
   {
@@ -9745,7 +15351,8 @@
     },
     "observer_cities": [],
     "sources": [
-      "wifaq_sa"
+      "wifaq_sa",
+      "hilalwatch_za"
     ]
   },
   {
@@ -9803,7 +15410,8 @@
     },
     "observer_cities": [],
     "sources": [
-      "wifaq_sa"
+      "wifaq_sa",
+      "hilalwatch_za"
     ]
   },
   {
@@ -9861,7 +15469,8 @@
     },
     "observer_cities": [],
     "sources": [
-      "wifaq_sa"
+      "wifaq_sa",
+      "hilalwatch_za"
     ]
   },
   {
@@ -9919,7 +15528,8 @@
     },
     "observer_cities": [],
     "sources": [
-      "wifaq_sa"
+      "wifaq_sa",
+      "hilalwatch_za"
     ]
   },
   {
@@ -10035,7 +15645,8 @@
     },
     "observer_cities": [],
     "sources": [
-      "wifaq_sa"
+      "wifaq_sa",
+      "hilalwatch_za"
     ]
   },
   {
@@ -10093,7 +15704,8 @@
     },
     "observer_cities": [],
     "sources": [
-      "wifaq_sa"
+      "wifaq_sa",
+      "hilalwatch_za"
     ]
   },
   {
@@ -10151,7 +15763,8 @@
     },
     "observer_cities": [],
     "sources": [
-      "wifaq_sa"
+      "wifaq_sa",
+      "hilalwatch_za"
     ]
   },
   {
@@ -10209,7 +15822,8 @@
     },
     "observer_cities": [],
     "sources": [
-      "wifaq_sa"
+      "wifaq_sa",
+      "hilalwatch_za"
     ]
   },
   {
@@ -10267,7 +15881,8 @@
     },
     "observer_cities": [],
     "sources": [
-      "wifaq_sa"
+      "wifaq_sa",
+      "hilalwatch_za"
     ]
   },
   {
@@ -10325,7 +15940,8 @@
     },
     "observer_cities": [],
     "sources": [
-      "wifaq_sa"
+      "wifaq_sa",
+      "hilalwatch_za"
     ]
   },
   {
@@ -10383,7 +15999,8 @@
     },
     "observer_cities": [],
     "sources": [
-      "wifaq_sa"
+      "wifaq_sa",
+      "hilalwatch_za"
     ]
   },
   {
@@ -10441,7 +16058,8 @@
     },
     "observer_cities": [],
     "sources": [
-      "wifaq_sa"
+      "wifaq_sa",
+      "hilalwatch_za"
     ]
   },
   {
@@ -10499,7 +16117,8 @@
     },
     "observer_cities": [],
     "sources": [
-      "wifaq_sa"
+      "wifaq_sa",
+      "hilalwatch_za"
     ]
   },
   {
@@ -10557,7 +16176,8 @@
     },
     "observer_cities": [],
     "sources": [
-      "wifaq_sa"
+      "wifaq_sa",
+      "hilalwatch_za"
     ]
   },
   {
@@ -10615,7 +16235,8 @@
     },
     "observer_cities": [],
     "sources": [
-      "wifaq_sa"
+      "wifaq_sa",
+      "hilalwatch_za"
     ]
   },
   {
@@ -10673,7 +16294,8 @@
     },
     "observer_cities": [],
     "sources": [
-      "wifaq_sa"
+      "wifaq_sa",
+      "hilalwatch_za"
     ]
   },
   {
@@ -10731,7 +16353,8 @@
     },
     "observer_cities": [],
     "sources": [
-      "wifaq_sa"
+      "wifaq_sa",
+      "hilalwatch_za"
     ]
   },
   {
@@ -10789,7 +16412,8 @@
     },
     "observer_cities": [],
     "sources": [
-      "wifaq_sa"
+      "wifaq_sa",
+      "hilalwatch_za"
     ]
   },
   {
@@ -10847,7 +16471,8 @@
     },
     "observer_cities": [],
     "sources": [
-      "wifaq_sa"
+      "wifaq_sa",
+      "hilalwatch_za"
     ]
   },
   {
@@ -10905,7 +16530,8 @@
     },
     "observer_cities": [],
     "sources": [
-      "wifaq_sa"
+      "wifaq_sa",
+      "hilalwatch_za"
     ]
   },
   {
@@ -11021,7 +16647,8 @@
     },
     "observer_cities": [],
     "sources": [
-      "wifaq_sa"
+      "wifaq_sa",
+      "hilalwatch_za"
     ]
   },
   {
@@ -11079,7 +16706,8 @@
     },
     "observer_cities": [],
     "sources": [
-      "wifaq_sa"
+      "wifaq_sa",
+      "hilalwatch_za"
     ]
   },
   {
@@ -11137,7 +16765,8 @@
     },
     "observer_cities": [],
     "sources": [
-      "wifaq_sa"
+      "wifaq_sa",
+      "hilalwatch_za"
     ]
   },
   {
@@ -11195,7 +16824,8 @@
     },
     "observer_cities": [],
     "sources": [
-      "wifaq_sa"
+      "wifaq_sa",
+      "hilalwatch_za"
     ]
   },
   {
@@ -11253,7 +16883,8 @@
     },
     "observer_cities": [],
     "sources": [
-      "wifaq_sa"
+      "wifaq_sa",
+      "hilalwatch_za"
     ]
   },
   {
@@ -11308,6 +16939,65 @@
       "moonAltBest": 2.053,
       "q": -0.6519,
       "v": -1.8468
+    },
+    "observer_cities": [],
+    "sources": [
+      "wifaq_sa",
+      "hilalwatch_za"
+    ]
+  },
+  {
+    "hijri_year": 1448,
+    "hijri_month_num": 7,
+    "hijri_month_name": "Rajab",
+    "decision_evening": "2026-12-09",
+    "recorded_decision_evening": "2026-12-09",
+    "first_of_month": "2026-12-11",
+    "eid_date": null,
+    "sighted": false,
+    "best_station": "cape_town",
+    "sa_best_q": -0.2951,
+    "sa_best_v": 1.7213,
+    "sa_best_arcv": 7.985,
+    "sa_best_w": 0.1449,
+    "sa_best_arcl": 8.041,
+    "sa_best_lag": 45.73,
+    "sa_best_age": 16.94,
+    "cape_town": {
+      "lagMin": 45.73,
+      "ageHours": 16.94,
+      "arcvDeg": 7.985,
+      "arclDeg": 8.041,
+      "dazDeg": 0.949,
+      "wArcmin": 0.1449,
+      "sdArcmin": 14.742,
+      "moonAltBest": 3.723,
+      "q": -0.2951,
+      "v": 1.7213
+    },
+    "pretoria": {
+      "lagMin": 39.09,
+      "ageHours": 15.97,
+      "arcvDeg": 7.609,
+      "arclDeg": 7.645,
+      "dazDeg": 0.749,
+      "wArcmin": 0.1311,
+      "sdArcmin": 14.743,
+      "moonAltBest": 3.571,
+      "q": -0.3412,
+      "v": 1.2599
+    },
+    "durban": {
+      "lagMin": 41.22,
+      "ageHours": 15.94,
+      "arcvDeg": 7.634,
+      "arclDeg": 7.635,
+      "dazDeg": 0.054,
+      "wArcmin": 0.1307,
+      "sdArcmin": 14.743,
+      "moonAltBest": 3.519,
+      "q": -0.3389,
+      "v": 1.2832
     },
     "observer_cities": [],
     "sources": [

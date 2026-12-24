@@ -95,7 +95,7 @@
               <span class="mono-pill" id="analog-summary-pill">—</span>
             </div>
             <p class="muted-small" id="analog-description">
-              Historical South African 29th evenings at similar crescent visibility size (COSSA naked-eye rules, 2009–2026).
+              Historical South African 29th evenings at similar crescent visibility size (COSSA naked-eye rules).
             </p>
             <div id="scatter-container" class="scatter-wrap"></div>
             <div id="analog-list" class="analog-chips"></div>
@@ -167,7 +167,7 @@
           <div class="history-kpis" id="history-kpis"></div>
           <div class="history-filters">
             <select id="hist-filter-month" aria-label="Filter by Hijri month">
-              <option value="all">All Hijri Months (187)</option>
+              <option value="all" id="hist-opt-all">All Hijri Months</option>
               <option value="eid_ram">Ramadan &amp; Eids Only</option>
               <option value="9">Ramadan (9)</option>
               <option value="10">Shawwal / Eid al-Fitr (10)</option>
@@ -190,7 +190,7 @@
             <input id="hist-filter-search" type="text" placeholder="Filter year, date, or city..." />
             <label class="check-row compact">
               <input type="checkbox" id="hist-chk-reports" />
-              <span>GPS Field Logs (21)</span>
+              <span id="hist-gps-label">GPS Field Logs</span>
             </label>
           </div>
         </div>
@@ -198,8 +198,8 @@
         <div class="history-grid">
           <div class="history-table-card card">
             <div class="card-header">
-              <h3>South African Historical Decisions Archive (1430–1448 AH)</h3>
-              <span class="mono-pill" id="hist-count-pill">187 records</span>
+              <h3 id="history-archive-title">South African Historical Decisions Archive</h3>
+              <span class="mono-pill" id="hist-count-pill">—</span>
             </div>
             <div class="history-table-scroll">
               <table class="history-table">
@@ -225,7 +225,7 @@
             <div class="card hero-card" id="history-detail-card"></div>
             <div class="card">
               <div class="card-header">
-                <h3>All 187 Historical Evenings (W vs ARCV)</h3>
+                <h3 id="hist-scatter-title">All Historical Evenings (W vs ARCV)</h3>
                 <span class="mono-pill" id="hist-selected-pill">—</span>
               </div>
               <div id="history-scatter-container" class="scatter-wrap"></div>

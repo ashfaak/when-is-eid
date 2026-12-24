@@ -106,6 +106,10 @@ const dom = {
   histFilterOutcome: document.getElementById('hist-filter-outcome'),
   histFilterSearch: document.getElementById('hist-filter-search'),
   histChkReports: document.getElementById('hist-chk-reports'),
+  histGpsLabel: document.getElementById('hist-gps-label'),
+  histOptAll: document.getElementById('hist-opt-all'),
+  historyArchiveTitle: document.getElementById('history-archive-title'),
+  histScatterTitle: document.getElementById('hist-scatter-title'),
   histCountPill: document.getElementById('hist-count-pill'),
   historyTableBody: document.getElementById('history-table-body'),
   historyDetailCard: document.getElementById('history-detail-card'),
@@ -382,8 +386,10 @@ function renderAll() {
   } else {
     dom.analogSummaryPill.textContent = '0 historical analogs';
   }
+  const oldestYr = sortedHistory[sortedHistory.length - 1]?.ev?.slice(0, 4) || '1999';
+  const newestYr = sortedHistory[0]?.start?.slice(0, 4) || '2026';
   dom.analogSummaryPill.dataset.tip =
-    'Count and percentage of historic South African 29th evenings (2009–2026) whose Yallop q fell within ±0.08 of this evening.';
+    `Count and percentage of historic South African 29th evenings (${oldestYr}–${newestYr}) whose Yallop q fell within ±0.08 of this evening.`;
   dom.analogDescription.textContent =
     `Evaluated for ${activeEvening} (${state.eveningIdx === 0 ? '29th' : '30th'} evening)${result.saAnchorBest && state.eveningIdx === 0 ? ` at SA best horizon (${result.saAnchorBest.name})` : ''}. Gold diamond = candidate evening; shaded band = similar visibility size (Δq ± ${analogsInfo.usedWindow?.toFixed(2) || '0.08'}).`;
 
@@ -551,11 +557,17 @@ function renderHistoryKpis() {
   const notSighted = total - sighted;
   const oldest = sortedHistory[sortedHistory.length - 1];
   const newest = sortedHistory[0];
+  const multiSrc = sortedHistory.filter((r) => (r.src || []).length >= 2).length;
+  if (dom.histOptAll) dom.histOptAll.textContent = `All Hijri Months (${total})`;
+  if (dom.historyArchiveTitle) dom.historyArchiveTitle.textContent = `South African Historical Decisions Archive (${oldest?.hy}–${newest?.hy} AH)`;
+  if (dom.histScatterTitle) dom.histScatterTitle.textContent = `All ${total} Historical Evenings (W vs ARCV)`;
+  if (dom.histGpsLabel) dom.histGpsLabel.textContent = `GPS Field Logs (${saReports.length})`;
   dom.historyKpis.innerHTML = `
-    <div class="kpi-chip" data-tip="Total verified monthly South African UUCSA / COSSA / MCW crescent decisions stored in the archive."><span class="kpi-label has-tip">Stored Decisions</span><strong>${total}</strong></div>
+    <div class="kpi-chip" data-tip="Total verified monthly South African UUCSA / COSSA / ICOP / MCW / Wifaq / HilalWatchZA crescent decisions stored in the archive."><span class="kpi-label has-tip">Stored Decisions</span><strong>${total}</strong></div>
     <div class="kpi-chip kpi-yes" data-tip="Months where a verified naked-eye crescent sighting was confirmed in South Africa on the 29th evening (29-day preceding month)."><span class="kpi-label has-tip">Sighted on 29th</span><strong>${sighted}</strong></div>
     <div class="kpi-chip kpi-no" data-tip="Months with no confirmed South African sighting on the 29th evening, completing 30 days (Istikmal)."><span class="kpi-label has-tip">Not Sighted (30d)</span><strong>${notSighted}</strong></div>
     <div class="kpi-chip" data-tip="Hijri year range covered by the stored South African observation records."><span class="kpi-label has-tip">Archive Span</span><strong>${oldest?.hy}–${newest?.hy} AH</strong></div>
+    <div class="kpi-chip" data-tip="Monthly decisions corroborated by two or more independent archives (reduces single-source dependency)."><span class="kpi-label has-tip">Multi-Source</span><strong>${multiSrc}</strong></div>
     <div class="kpi-chip" data-tip="Individual GPS-tagged South African field observer reports imported from HilalWatchZA."><span class="kpi-label has-tip">GPS Field Logs</span><strong>${saReports.length}</strong></div>
   `;
 }
@@ -662,6 +674,11 @@ function setViewMode(mode) {
 
 function renderMethodologyModal() {
   const cv = empiricalData.model.cv_metrics;
+  const oldest = sortedHistory[sortedHistory.length - 1];
+  const newest = sortedHistory[0];
+  const oldestYr = oldest?.ev?.slice(0, 4) || '1999';
+  const newestYr = newest?.start?.slice(0, 4) || '2026';
+  const multiSrc = sortedHistory.filter((r) => (r.src || []).length >= 2).length;
   const binsHtml = empiricalData.calibration_bins
     .map(
       (b) => `<tr>
@@ -674,12 +691,12 @@ function renderMethodologyModal() {
     .join('');
 
   dom.methodologyBody.innerHTML = `
-    <p><strong>Empirical Calibration:</strong> Calibrated on <strong>${cv.n_samples}</strong> historic South African 29th-evening decisions (1429–1448 AH / 2009–2026) compiled under COSSA/UUCSA naked-eye rules (${cv.n_sighted} sighted, ${cv.n_not_sighted} not sighted; 0 cross-source conflicts).</p>
+    <p><strong>Empirical Calibration:</strong> Calibrated on <strong>${cv.n_samples}</strong> historic South African 29th-evening decisions (${oldest?.hy}–${newest?.hy} AH / ${oldestYr}–${newestYr}) cross-checked across <strong>5 independent archives</strong> (${cv.n_sighted} sighted, ${cv.n_not_sighted} not sighted; <strong>${multiSrc}</strong> corroborated by ≥2 sources; 0 consecutive-month day-gap anomalies; 0 physical impossibility warnings).</p>
     <ul>
       <li><strong>5-Fold Cross-Validation:</strong> ROC-AUC = <code>${cv.roc_auc}</code> · Accuracy = <code>${(cv.accuracy * 100).toFixed(1)}%</code> · Brier Score = <code>${cv.brier_score}</code></li>
       <li><strong>50% National Sighting Threshold:</strong> <code>q = ${cv.q50_midpoint}</code> (with hard Danjon limit <code>ARCL ≥ 6.4°</code> and <code>lag &gt; 0 min</code>)</li>
     </ul>
-    <h3>Empirical Calibration Bins (South Africa 2009–2026)</h3>
+    <h3>Empirical Calibration Bins (South Africa ${oldestYr}–${newestYr})</h3>
     <table>
       <thead><tr><th>Visibility Regime</th><th>Sighted / Total</th><th>Observed Rate</th><th>Model Pred</th></tr></thead>
       <tbody>${binsHtml}</tbody>
@@ -691,18 +708,20 @@ function renderMethodologyModal() {
 
 function renderAcknowledgementsModal() {
   dom.ackBody.innerHTML = `
-    <p><strong>When is Eid</strong> builds upon decades of dedicated physical crescent observation, community broadcasting, and open astronomical science:</p>
+    <p><strong>When is Eid</strong> builds upon decades of dedicated physical crescent observation, community broadcasting, and open astronomical science across multiple independent archives (so no single archive is a single point of failure):</p>
     <h3>South African Sighting Bodies &amp; Archives</h3>
     <ul>
       <li><a href="https://www.cossa.co.za/" target="_blank" rel="noopener noreferrer">Crescent Observers Society of South Africa (COSSA)</a> — Cape Town <em>maankykers</em> since 1952/1953, naked-eye protocols, and Western Cape vantage points (Signal Hill, Three Anchor Bay, Bakoven, Stellenbosch, Gordon's Bay, Grabouw).</li>
-      <li><a href="https://wifaq.org.za/" target="_blank" rel="noopener noreferrer">Wifaqul Ulama South Africa</a> — Official monthly Hilāl announcements and South African Islamic calendars (2020–present).</li>
-      <li><a href="https://hilalwatch.org.za/" target="_blank" rel="noopener noreferrer">HilalWatchZA</a> — South African month-length overrides, horizon profiles, and GPS-tagged sighting reports.</li>
+      <li><a href="https://wifaq.org.za/" target="_blank" rel="noopener noreferrer">Wifaqul Ulama South Africa</a> — Official monthly Hilāl announcements and South African Islamic calendars (1442–1448+ AH / 2020–present).</li>
+      <li><a href="https://hilalwatch.org.za/" target="_blank" rel="noopener noreferrer">HilalWatchZA</a> — Confirmed South African date and month-length overrides (1443–1448+ AH), horizon profiles, and GPS-tagged sighting reports.</li>
       <li><a href="https://mjc.org.za/" target="_blank" rel="noopener noreferrer">Muslim Judicial Council (MJC)</a> &amp; United Ulama Council of South Africa (UUCSA) — National Hilaal adjudication and community consensus.</li>
       <li><a href="https://jamiat.org.za/" target="_blank" rel="noopener noreferrer">Jamiatul Ulama KwaZulu-Natal</a> &amp; <a href="https://vocfm.co.za/" target="_blank" rel="noopener noreferrer">Voice of the Cape (VOC)</a> — Regional coordination and live 29th-evening broadcasts.</li>
     </ul>
-    <h3>Global Sighting Reports &amp; Jurisdiction Data</h3>
+    <h3>Independent Global Sighting Archives &amp; Jurisdiction Data</h3>
     <ul>
+      <li><a href="https://www.astronomycenter.net/icop/" target="_blank" rel="noopener noreferrer">International Astronomical Center — ICOP</a> — Islamic Crescents' Observation Project archive of South African observer reports (including early COSSA reports from 1419 AH / 1999 CE) and official national start-date tables (1419–1445 AH).</li>
       <li><a href="https://www.moonsighting.com/" target="_blank" rel="noopener noreferrer">Moonsighting.com / Moonsighting Committee Worldwide (MCW)</a> — Founded by Syed Khalid Shaukat; South African observer archive reports (1429–1445 AH) by Rashid Motala, Dr. Abdurrazak Ebrahim, Abdullah Salie, Mohamed Iqbal Keeka, Shakil Vayani, and Tehseen Raza Hamdani, plus global country jurisdiction classifications.</li>
+      <li><a href="https://www.moonsighting.org.uk/" target="_blank" rel="noopener noreferrer">Moon Sighting UK (ICOUK)</a> — Supplementary South African observer sighting reports (1438–1439 AH).</li>
     </ul>
     <h3>Astronomical Models &amp; Open-Source Libraries</h3>
     <ul>
