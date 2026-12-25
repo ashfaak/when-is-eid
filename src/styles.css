@@ -63,13 +63,23 @@ body {
   gap: 0.28rem;
 }
 
+#event-select {
+  width: 296px;
+  flex: 0 0 296px;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
 .step-btn {
+  flex-shrink: 0;
   padding: 0.36rem 0.54rem !important;
   font-size: 1rem !important;
   line-height: 1 !important;
 }
 
 .compact-btn {
+  flex-shrink: 0;
   padding: 0.42rem 0.6rem !important;
   font-size: 0.78rem !important;
   white-space: nowrap;
@@ -1424,5 +1434,12 @@ input[type='text']:focus {
   .map-stage {
     height: 65vh;
     min-height: 420px;
+  }
+}
+
+@media (max-width: 640px) {
+  #event-select {
+    width: 210px;
+    flex-basis: 210px;
   }
 }

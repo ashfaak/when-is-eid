@@ -319,10 +319,10 @@ function buildHistoricSightingHtml(obs) {
   const whoLabel = obs.sighted ? 'Observed / reported by' : 'Reported by';
   const whoHtml = observers.length
     ? `<div class="historic-detail-row"><strong>${whoLabel}:</strong> ${observers.join(', ')}</div>`
-    : `<div class="historic-detail-row"><strong>Recorded by:</strong> ${sourcesText} (individual observer not listed)</div>`;
+    : `<div class="historic-detail-row"><strong>Recorded by:</strong> ${sourcesText}</div>`;
   const whereText = cities.length
     ? cities.join(', ')
-    : 'South Africa (national bulletin — specific station not listed)';
+    : 'South Africa (national bulletin)';
   const sourcesRow = observers.length
     ? `<div class="historic-detail-row"><strong>Sources:</strong> ${sourcesText}</div>`
     : '';
@@ -966,7 +966,7 @@ function renderHistoryInspector(obs) {
     : `<span class="badge badge-split_communities">Not Sighted (30d Istikmal) ✕</span>`;
 
   const { observers, cities, sourcesText } = getHistoricSightingMeta(obs);
-  const citiesStr = cities.length ? cities.join(', ') : 'National bulletin (no city listed)';
+  const citiesStr = cities.length ? cities.join(', ') : 'National bulletin';
   const obsLine = observers.length
     ? `<strong>${obs.sighted ? 'Observed / Reported by' : 'Reported by'}:</strong> ${observers.join(', ')} · `
     : '';
