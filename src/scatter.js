@@ -1,6 +1,6 @@
 /**
  * Interactive SVG scatter plot of South African historical 29th evenings
- * in (W_arcmin, ARCV_deg) space, overlaid with Yallop Zone A/B/C curves,
+ * in (W_arcmin, ARCV_deg) space, overlaid with Yallop Zone A/B/C/D curves,
  * the active candidate evening, and its empirical visibility-size band.
  */
 
@@ -21,7 +21,8 @@ export function renderEmpiricalScatter(container, historicalObs, currentMetrics,
   const arcvMax = 24;
 
   const xScale = (w) => pad.left + (Math.max(0, Math.min(wMax, w)) / wMax) * plotW;
-  const yScale = (a) => pad.top + (1 - (Math.max(arcvMin, Math.min(arcvMax, a)) - arcvMin) / (arcvMax - arcvMin)) * plotH;
+  const yRaw = (a) => pad.top + (1 - (a - arcvMin) / (arcvMax - arcvMin)) * plotH;
+  const yScale = (a) => yRaw(Math.max(arcvMin, Math.min(arcvMax, a)));
 
   const svgNS = 'http://www.w3.org/2000/svg';
   const svg = document.createElementNS(svgNS, 'svg');
@@ -68,16 +69,26 @@ export function renderEmpiricalScatter(container, historicalObs, currentMetrics,
   yTit.textContent = 'ARCV (°)';
   svg.appendChild(yTit);
 
+  const clipId = `scatter-clip-${Math.random().toString(36).slice(2, 8)}`;
+  const defs = mk('defs');
+  const clipPath = mk('clipPath', { id: clipId });
+  clipPath.appendChild(mk('rect', { x: pad.left, y: pad.top, width: plotW, height: plotH }));
+  defs.appendChild(clipPath);
+  svg.appendChild(defs);
+
+  const clippedGroup = mk('g', { 'clip-path': `url(#${clipId})` });
+  svg.appendChild(clippedGroup);
+
   // Shaded analog band around current candidate q
   if (currentMetrics?.valid && Number.isFinite(currentMetrics.q)) {
     const dq = analogsInfo?.usedWindow || 0.08;
     const ptsTop = [];
     const ptsBot = [];
     for (let w = 0.05; w <= wMax; w += 0.1) {
-      ptsTop.push(`${xScale(w).toFixed(1)},${yScale(yallopArcvCurve(w, currentMetrics.q + dq)).toFixed(1)}`);
-      ptsBot.unshift(`${xScale(w).toFixed(1)},${yScale(yallopArcvCurve(w, currentMetrics.q - dq)).toFixed(1)}`);
+      ptsTop.push(`${xScale(w).toFixed(1)},${yRaw(yallopArcvCurve(w, currentMetrics.q + dq)).toFixed(1)}`);
+      ptsBot.unshift(`${xScale(w).toFixed(1)},${yRaw(yallopArcvCurve(w, currentMetrics.q - dq)).toFixed(1)}`);
     }
-    svg.appendChild(
+    clippedGroup.appendChild(
       mk('polygon', {
         points: ptsTop.concat(ptsBot).join(' '),
         fill: 'rgba(217, 167, 66, 0.16)',
@@ -87,23 +98,32 @@ export function renderEmpiricalScatter(container, historicalObs, currentMetrics,
     );
   }
 
-  // Yallop Zone A (q=0.216) and Zone B/C (q=-0.014) reference curves
-  for (const [qVal, color, name] of [
-    [0.216, 'rgba(16, 185, 129, 0.45)', 'Yallop A'],
-    [-0.014, 'rgba(56, 189, 248, 0.45)', 'Yallop B'],
+  // Yallop Zone A/B/C/D reference curves
+  for (const [qVal, color, labelColor, name, labelW, dy] of [
+    [0.216, 'rgba(16, 185, 129, 0.58)', 'rgba(52, 211, 153, 0.92)', 'Yallop A', 2.48, -3],
+    [-0.014, 'rgba(132, 204, 22, 0.58)', 'rgba(163, 230, 53, 0.92)', 'Yallop B', 2.08, -3],
+    [-0.160, 'rgba(234, 179, 8, 0.58)', 'rgba(250, 204, 21, 0.92)', 'Yallop C', 1.62, -3],
+    [-0.232, 'rgba(249, 115, 22, 0.58)', 'rgba(251, 146, 60, 0.92)', 'Yallop D', 1.85, 8],
   ]) {
     const dParts = [];
     for (let w = 0.05; w <= wMax; w += 0.08) {
       const a = yallopArcvCurve(w, qVal);
-      if (a >= arcvMin - 2 && a <= arcvMax + 2) {
-        dParts.push(`${dParts.length === 0 ? 'M' : 'L'}${xScale(w).toFixed(1)},${yScale(a).toFixed(1)}`);
-      }
+      dParts.push(`${dParts.length === 0 ? 'M' : 'L'}${xScale(w).toFixed(1)},${yRaw(a).toFixed(1)}`);
     }
     if (dParts.length > 1) {
-      svg.appendChild(mk('path', { d: dParts.join(' '), fill: 'none', stroke: color, 'stroke-width': '1.2', 'stroke-dasharray': '3,3' }));
-      const endW = 2.45;
-      const endY = yScale(yallopArcvCurve(endW, qVal));
-      const t = mk('text', { x: xScale(endW) - 2, y: Math.max(pad.top + 10, endY - 4), fill: color, 'font-size': '8', 'text-anchor': 'end' });
+      clippedGroup.appendChild(mk('path', { d: dParts.join(' '), fill: 'none', stroke: color, 'stroke-width': '1.2', 'stroke-dasharray': '3,3' }));
+      const labelY = Math.min(height - pad.bottom - 3, Math.max(pad.top + 10, yScale(yallopArcvCurve(labelW, qVal)) + dy));
+      const t = mk('text', {
+        x: xScale(labelW),
+        y: labelY,
+        fill: labelColor,
+        'font-size': '8',
+        'text-anchor': 'end',
+        stroke: 'rgba(11, 18, 32, 0.9)',
+        'stroke-width': '2.4',
+        'stroke-linejoin': 'round',
+        'paint-order': 'stroke',
+      });
       t.textContent = name;
       svg.appendChild(t);
     }
