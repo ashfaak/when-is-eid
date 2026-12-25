@@ -215,6 +215,54 @@ body {
   line-height: 1.32;
 }
 
+.adha-timeline {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto minmax(0, 1.15fr) auto minmax(0, 1.15fr);
+  align-items: center;
+  gap: 0.28rem;
+  margin: 0.3rem 0 0.62rem;
+  padding: 0.46rem 0.54rem;
+  background: rgba(6, 12, 26, 0.76);
+  border: 1px solid rgba(217, 167, 66, 0.3);
+  border-radius: 9px;
+}
+
+.adha-step {
+  display: flex;
+  flex-direction: column;
+  gap: 0.12rem;
+  min-width: 0;
+}
+
+.adha-step-label {
+  font-size: 0.61rem;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  color: var(--muted);
+  font-weight: 600;
+  line-height: 1.15;
+}
+
+.adha-step-val {
+  font-family: var(--font-mono);
+  font-size: 0.69rem;
+  font-weight: 600;
+  color: var(--ivory);
+  line-height: 1.25;
+}
+
+.adha-step.is-eid .adha-step-label,
+.adha-step.is-eid .adha-step-val {
+  color: var(--gold-bright);
+}
+
+.adha-arrow {
+  color: rgba(217, 167, 66, 0.65);
+  font-size: 0.72rem;
+  font-weight: 700;
+  user-select: none;
+}
+
 .plain-reason {
   margin: 0.62rem 0 0;
   font-size: 0.79rem;

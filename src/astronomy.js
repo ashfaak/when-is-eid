@@ -200,6 +200,16 @@ export function formatDisplayDate(dateIso) {
   });
 }
 
+export function formatShortDate(dateIso) {
+  const [y, m, d] = dateIso.split('-').map(Number);
+  return new Date(Date.UTC(y, m - 1, d)).toLocaleDateString('en-US', {
+    weekday: 'short',
+    day: 'numeric',
+    month: 'short',
+    timeZone: 'UTC',
+  });
+}
+
 function wrap180(deg) {
   let x = ((deg + 180) % 360 + 360) % 360 - 180;
   return x;
@@ -654,24 +664,26 @@ export function computeEidDayProbabilities(event, selection, modelParams) {
     days: [
       {
         dateIso: event.day1Date,
+        monthStartIso: event.monthStart1,
         displayDate: formatDisplayDate(event.day1Date),
         weekday: getWeekdayName(event.day1Date),
         probability: pDay1,
         label:
           event.eidType === 'adha'
-            ? 'If 1st Dhul Hijjah sighted on 29th'
+            ? `1st Dhul Hijjah: ${formatShortDate(event.monthStart1)} (seen ${formatShortDate(event.evening1)}) · Eid is 10th`
             : event.eidType === 'month'
               ? '1st of month if crescent sighted on 29th'
               : '29-day preceding month (Sighted)',
       },
       {
         dateIso: event.day2Date,
+        monthStartIso: event.monthStart2,
         displayDate: formatDisplayDate(event.day2Date),
         weekday: getWeekdayName(event.day2Date),
         probability: pDay2,
         label:
           event.eidType === 'adha'
-            ? 'If 30 days completed for Dhul Qadah'
+            ? `1st Dhul Hijjah: ${formatShortDate(event.monthStart2)} (30 days of Dhul Qadah) · Eid is 10th`
             : event.eidType === 'month'
               ? '1st of month after completing 30 days'
               : '30-day preceding month (Not sighted)',

@@ -5,6 +5,7 @@ import citiesData from './data/cities.json';
 import saStations from './data/sa_stations.json';
 import saReports from './data/sa_reports.json';
 import {
+  addDaysIso,
   buildHijriYearMonths,
   buildIslamicEvents,
   buildSingleLunarEvent,
@@ -13,6 +14,7 @@ import {
   evaluateCrescent,
   findEmpiricalAnalogs,
   formatDisplayDate,
+  formatShortDate,
   formatUtcTime,
   HIJRI_MONTH_SHORT,
   predictNakedEyeProb,
@@ -112,7 +114,9 @@ const dom = {
   heroTitle: document.getElementById('hero-title'),
   btnBackToEid: document.getElementById('btn-back-to-eid'),
   heroVerdict: document.getElementById('hero-verdict'),
+  adhaTimeline: document.getElementById('adha-timeline'),
   heroPlainReason: document.getElementById('hero-plain-reason'),
+  simpleSkyTitle: document.getElementById('simple-sky-title'),
   simpleSkyDatePill: document.getElementById('simple-sky-date-pill'),
   simpleSkyGrid: document.getElementById('simple-sky-grid'),
   btnExpandExpert: document.getElementById('btn-expand-expert'),
@@ -448,22 +452,47 @@ function getPlainVisibilityText(yZone) {
 
 function getHeroVerdictText(ev, result, isOfficialSaCheck) {
   const [d1, d2] = result.days;
+  const prefix = ev.eidType === 'adha' ? 'Eid al-Adha: ' : '';
   if (isOfficialSaCheck && ev.historicSaDate) {
-    return `Observed on ${formatDisplayDate(ev.historicSaDate)}`;
+    return `${prefix}Observed on ${formatDisplayDate(ev.historicSaDate)}`;
   }
   const p1 = d1.probability * 100;
   const p2 = d2.probability * 100;
-  if (p1 >= 85) return `Most likely ${d1.displayDate}`;
-  if (p2 >= 85) return `Most likely ${d2.displayDate}`;
-  if (p1 >= 60) return `Likely ${d1.displayDate} (${p2.toFixed(0)}% chance of ${d2.weekday})`;
-  if (p2 >= 60) return `Likely ${d2.displayDate} (${p1.toFixed(0)}% chance of ${d1.weekday})`;
-  return `Too close to call — ${d1.weekday} or ${d2.weekday}`;
+  if (p1 >= 85) return `${prefix}Most likely ${d1.displayDate}`;
+  if (p2 >= 85) return `${prefix}Most likely ${d2.displayDate}`;
+  if (p1 >= 60) return `${prefix}Likely ${d1.displayDate} (${p2.toFixed(0)}% chance of ${d2.weekday})`;
+  if (p2 >= 60) return `${prefix}Likely ${d2.displayDate} (${p1.toFixed(0)}% chance of ${d1.weekday})`;
+  return `${prefix}Too close to call — ${d1.weekday} or ${d2.weekday}`;
 }
 
 function getPlainReasonText(ev, sel, result) {
   const p1 = result.days[0].probability;
   const isSa = sel.iso === '710' || sel.country === 'South Africa';
-  const subject = ev.eidType === 'adha' ? '1st Dhul Hijjah' : ev.shortLabel;
+  if (ev.eidType === 'adha') {
+    const ev1Short = formatShortDate(ev.evening1);
+    const ms1 = formatShortDate(ev.monthStart1);
+    const ms2 = formatShortDate(ev.monthStart2);
+    const eid1 = formatShortDate(ev.day1Date);
+    const eid2 = formatShortDate(ev.day2Date);
+    if (sel.zone === 'follow_turkey_diyanet') {
+      return p1 >= 0.5
+        ? `Follows Türkiye / ECFR global calculation: the moon meets the rule on ${ev1Short}, starting Dhul Hijjah on ${ms1} and placing Eid al-Adha 10 days later on ${eid1}.`
+        : `Follows Türkiye / ECFR global calculation: the moon does not meet the rule on ${ev1Short}, so Dhul Qadah completes 30 days, starting Dhul Hijjah on ${ms2} and Eid al-Adha on ${eid2}.`;
+    }
+    if (sel.zone === 'follow_saudi') {
+      return p1 >= 0.5
+        ? `Follows Saudi Arabia: the crescent sets after the sun in Makkah on ${ev1Short}, pointing to 1st Dhul Hijjah on ${ms1} and Eid al-Adha 10 days later.`
+        : `Follows Saudi Arabia: the crescent is unlikely to be visible in Makkah on ${ev1Short}, pointing to 1st Dhul Hijjah on ${ms2} and Eid al-Adha on ${eid2}.`;
+    }
+    if (p1 >= 0.7) {
+      return `The crescent looks bright enough for ${isSa ? 'South African observers' : 'local observers'} on ${ev1Short}, which starts Dhul Hijjah on ${ms1} and puts Eid al-Adha 10 days later on ${eid1}.`;
+    }
+    if (p1 >= 0.35) {
+      return `The ${ev1Short} sighting night sits on the borderline—if seen, 1st Dhul Hijjah is ${ms1} (Eid ${eid1}); otherwise 1st Dhul Hijjah is ${ms2} (Eid ${eid2}).`;
+    }
+    return `The crescent will likely be too faint on ${ev1Short}, so Dhul Qadah probably completes 30 days—making 1st Dhul Hijjah ${ms2} and Eid al-Adha 10 days later on ${eid2}.`;
+  }
+  const subject = ev.shortLabel;
   if (sel.zone === 'follow_turkey_diyanet') {
     return p1 >= 0.5
       ? `Follows Türkiye / ECFR global calculation: the moon meets the rule on the 29th evening, so ${subject} starts on the first date.`
@@ -537,7 +566,38 @@ function renderAll() {
   const zone = sel.zone || 'local_sighting';
   dom.jurisdictionBadge.className = `badge badge-${zone}`;
   dom.jurisdictionBadge.textContent = getZoneLabel(zone);
-  dom.selectedLocationLine.textContent = `${sel.name}${sel.country && sel.country !== sel.name ? ` · ${sel.country}` : ''} · 29th evening: ${ev.evening1}`;
+  const isAdha = ev.eidType === 'adha';
+  dom.selectedLocationLine.textContent = isAdha
+    ? `${sel.name}${sel.country && sel.country !== sel.name ? ` · ${sel.country}` : ''} · Sighting night (29th D.Qad): ${formatShortDate(ev.evening1)}`
+    : `${sel.name}${sel.country && sel.country !== sel.name ? ` · ${sel.country}` : ''} · 29th evening: ${ev.evening1}`;
+
+  if (isAdha) {
+    const arafah1 = formatShortDate(addDaysIso(ev.day1Date, -1));
+    const arafah2 = formatShortDate(addDaysIso(ev.day2Date, -1));
+    dom.adhaTimeline.classList.remove('hidden');
+    dom.adhaTimeline.innerHTML = `
+      <div class="adha-step" data-tip="29th Dhul Qadah evening — the moon sighting night shown on the map and sky card.">
+        <span class="adha-step-label has-tip">1. Sighting</span>
+        <span class="adha-step-val">${formatShortDate(ev.evening1)}</span>
+      </div>
+      <span class="adha-arrow" aria-hidden="true">→</span>
+      <div class="adha-step" data-tip="1st Dhul Hijjah starts the morning after sighting, or a day later if Dhul Qadah completes 30 days.">
+        <span class="adha-step-label has-tip">2. 1st D.Hij</span>
+        <span class="adha-step-val">${formatShortDate(ev.monthStart1)}<br/>or ${formatShortDate(ev.monthStart2)}</span>
+      </div>
+      <span class="adha-arrow" aria-hidden="true">→</span>
+      <div class="adha-step is-eid" data-tip="Eid al-Adha is on 10th Dhul Hijjah (10 days after sighting). Day of Arafah (9th) falls the day before: ${arafah1} or ${arafah2}.">
+        <span class="adha-step-label has-tip">3. Eid (10th)</span>
+        <span class="adha-step-val">${formatShortDate(ev.day1Date)}<br/>or ${formatShortDate(ev.day2Date)}</span>
+      </div>
+    `;
+  } else {
+    dom.adhaTimeline.classList.add('hidden');
+    dom.adhaTimeline.innerHTML = '';
+  }
+
+  dom.btnEv1.title = `Sighting night: ${formatDisplayDate(ev.evening1)}`;
+  dom.btnEv2.title = `Next evening: ${formatDisplayDate(ev.evening2)}`;
 
   dom.eidDaysContainer.innerHTML = '';
   for (const day of result.days) {
@@ -581,6 +641,7 @@ function renderAll() {
   const localMForSimple = state.eveningIdx === 0 ? result.localEv1 : result.localEv2;
   const simpleYZone = classifyYallopZone(localMForSimple);
   const simpleSunset = formatLocalTime(localMForSimple.sunsetTime, sel);
+  dom.simpleSkyTitle.textContent = isAdha ? 'Sighting Sky (1st Dhul Hijjah)' : 'Sky at a Glance';
   dom.simpleSkyDatePill.textContent = formatDisplayDate(activeEvening);
   dom.simpleSkyGrid.innerHTML = `
     <div class="simple-sky-item" data-tip="Local sunset time when observers start scanning the western horizon.">
@@ -601,10 +662,13 @@ function renderAll() {
     </div>
   `;
 
+  const skyPrefix = isAdha
+    ? `1st Dhul Hijjah sighting sky (${formatDisplayDate(activeEvening)})`
+    : `Sky on ${formatDisplayDate(activeEvening)}`;
   if (state.surfaceMode === 'continuous') {
-    dom.mapCaption.textContent = `Sky on ${formatDisplayDate(activeEvening)} · Green = likely seen · Gold = borderline · Red = unlikely`;
+    dom.mapCaption.textContent = `${skyPrefix} · Green = likely seen · Gold = borderline · Red = unlikely`;
   } else {
-    dom.mapCaption.textContent = `Sky on ${formatDisplayDate(activeEvening)} · Green = naked eye · Yellow/Orange = optical aid · Unshaded = not visible`;
+    dom.mapCaption.textContent = `${skyPrefix} · Green = naked eye · Yellow/Orange = optical aid · Unshaded = not visible`;
   }
   if (analogsInfo.count > 0) {
     const empPct = (analogsInfo.empiricalRate * 100).toFixed(0);
