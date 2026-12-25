@@ -5,7 +5,9 @@ import citiesData from './data/cities.json';
 import saStations from './data/sa_stations.json';
 import saReports from './data/sa_reports.json';
 import {
+  buildHijriYearMonths,
   buildIslamicEvents,
+  buildSingleLunarEvent,
   classifyYallopZone,
   computeEidDayProbabilities,
   evaluateCrescent,
@@ -14,6 +16,7 @@ import {
   formatUtcTime,
   HIJRI_MONTH_SHORT,
   predictNakedEyeProb,
+  stepHijriMonth,
   yallopZoneLabel,
 } from './astronomy.js';
 import { formatLocalTime } from './timezones.js';
@@ -23,6 +26,10 @@ import { renderEmpiricalScatter } from './scatter.js';
 const { events, historicEvents, upcomingEvents, nextEventId, nextEidId, defaultEventId } = buildIslamicEvents(
   new Date(),
   empiricalData.historical_observations
+);
+
+const obsByKeyMap = new Map(
+  empiricalData.historical_observations.map((o) => [`${o.hy}-${o.hm}`, o])
 );
 
 const sortedHistory = [...empiricalData.historical_observations].sort((a, b) =>
@@ -40,9 +47,21 @@ const DEFAULT_SA_SELECTION = {
   zoom: 5,
 };
 
+const initialEvent = events.find((e) => e.id === defaultEventId) || upcomingEvents[0] || events[0];
+const savedUiMode = (() => {
+  try {
+    return localStorage.getItem('when_is_eid_ui_mode') === 'expert' ? 'expert' : 'simple';
+  } catch {
+    return 'simple';
+  }
+})();
+
 const state = {
+  uiMode: savedUiMode, // 'simple' | 'expert'
   viewMode: 'forecast', // 'forecast' | 'history'
-  eventId: defaultEventId,
+  eventId: initialEvent.id,
+  activeEvent: initialEvent,
+  popoverYear: initialEvent.hijriYear,
   eveningIdx: 0, // 0 = Evening 1 (29th), 1 = Evening 2 (30th)
   surfaceMode: 'yallop',
   heatmapEnabled: true,
@@ -56,15 +75,28 @@ const state = {
 };
 
 const dom = {
+  app: document.getElementById('app'),
   forecastControls: document.getElementById('forecast-controls'),
   forecastView: document.getElementById('forecast-view'),
   historyView: document.getElementById('history-view'),
   eventSelect: document.getElementById('event-select'),
+  btnPrevMonth: document.getElementById('btn-prev-month'),
+  btnNextMonth: document.getElementById('btn-next-month'),
+  btnAllMonths: document.getElementById('btn-all-months'),
+  monthPopover: document.getElementById('month-popover'),
+  mpPrevYear: document.getElementById('mp-prev-year'),
+  mpNextYear: document.getElementById('mp-next-year'),
+  mpYearLabel: document.getElementById('mp-year-label'),
+  mpJumpEid: document.getElementById('mp-jump-eid'),
+  mpMonthGrid: document.getElementById('mp-month-grid'),
   searchInput: document.getElementById('location-search'),
   searchResults: document.getElementById('search-results'),
   clearSearch: document.getElementById('clear-search'),
+  lblEvening: document.getElementById('lbl-evening'),
   btnEv1: document.getElementById('btn-ev1'),
   btnEv2: document.getElementById('btn-ev2'),
+  btnUiSimple: document.getElementById('btn-ui-simple'),
+  btnUiExpert: document.getElementById('btn-ui-expert'),
   btnHistory: document.getElementById('btn-history'),
   btnMethodology: document.getElementById('btn-methodology'),
   btnAcknowledgements: document.getElementById('btn-acknowledgements'),
@@ -78,6 +110,12 @@ const dom = {
   ackBody: document.getElementById('acknowledgements-body'),
   heroEyebrow: document.getElementById('hero-eyebrow'),
   heroTitle: document.getElementById('hero-title'),
+  btnBackToEid: document.getElementById('btn-back-to-eid'),
+  heroVerdict: document.getElementById('hero-verdict'),
+  heroPlainReason: document.getElementById('hero-plain-reason'),
+  simpleSkyDatePill: document.getElementById('simple-sky-date-pill'),
+  simpleSkyGrid: document.getElementById('simple-sky-grid'),
+  btnExpandExpert: document.getElementById('btn-expand-expert'),
   jurisdictionBadge: document.getElementById('jurisdiction-badge'),
   selectedLocationLine: document.getElementById('selected-location-line'),
   eidDaysContainer: document.getElementById('eid-days-container'),
@@ -91,9 +129,13 @@ const dom = {
   stationsTitle: document.getElementById('stations-title'),
   stationsCountPill: document.getElementById('stations-count-pill'),
   stationsList: document.getElementById('stations-list'),
+  mapCaption: document.getElementById('map-caption'),
+  btnToggleLayers: document.getElementById('btn-toggle-layers'),
+  layerPanel: document.getElementById('layer-panel'),
   modeYallop: document.getElementById('mode-yallop'),
   modeContinuous: document.getElementById('mode-continuous'),
   modeQuantized: document.getElementById('mode-quantized'),
+  lblChkJurisdictions: document.getElementById('lbl-chk-jurisdictions'),
   chkHeatmap: document.getElementById('chk-heatmap'),
   chkStations: document.getElementById('chk-stations'),
   chkReports: document.getElementById('chk-reports'),
@@ -102,6 +144,8 @@ const dom = {
   mapLegend: document.getElementById('map-legend'),
   // History view DOM
   historyKpis: document.getElementById('history-kpis'),
+  histPillAll: document.getElementById('hist-pill-all'),
+  histPillEids: document.getElementById('hist-pill-eids'),
   histFilterMonth: document.getElementById('hist-filter-month'),
   histFilterOutcome: document.getElementById('hist-filter-outcome'),
   histFilterSearch: document.getElementById('hist-filter-search'),
@@ -193,7 +237,73 @@ function resetToSouthAfrica() {
 }
 
 function getCurrentEvent() {
-  return events.find((e) => e.id === state.eventId) || upcomingEvents[0] || events[0];
+  return state.activeEvent || events.find((e) => e.id === state.eventId) || upcomingEvents[0] || events[0];
+}
+
+function syncEventDropdownSelection(ev) {
+  const existingCustom = document.getElementById('custom-month-group');
+  if (existingCustom) existingCustom.remove();
+  const isStandard = events.some((e) => e.id === ev.id);
+  if (!isStandard) {
+    const grp = document.createElement('optgroup');
+    grp.id = 'custom-month-group';
+    grp.label = 'Selected Hijri Month';
+    const opt = document.createElement('option');
+    opt.value = ev.id;
+    opt.textContent = ev.label;
+    opt.selected = true;
+    grp.appendChild(opt);
+    dom.eventSelect.appendChild(grp);
+  } else {
+    dom.eventSelect.value = ev.id;
+  }
+}
+
+function closeMonthPopover() {
+  dom.monthPopover.classList.add('hidden');
+  dom.btnAllMonths.setAttribute('aria-expanded', 'false');
+}
+
+function renderMonthPopover(year) {
+  state.popoverYear = year;
+  dom.mpYearLabel.textContent = `${year} AH`;
+  const months = buildHijriYearMonths(year, new Date(), empiricalData.historical_observations);
+  const cur = getCurrentEvent();
+  dom.mpMonthGrid.innerHTML = '';
+  for (const ev of months) {
+    const btn = document.createElement('button');
+    btn.type = 'button';
+    const isActive = cur.hijriYear === ev.hijriYear && cur.monthNum === ev.monthNum;
+    btn.className = `month-tile ${ev.isMajorEvent ? 'major-month' : ''} ${isActive ? 'active' : ''}`;
+    const shortMonth = HIJRI_MONTH_SHORT[ev.monthNum] || ev.monthName;
+    const tagDate = new Date(ev.day1Date + 'T00:00:00Z').toLocaleDateString('en-US', {
+      month: 'short',
+      year: '2-digit',
+      timeZone: 'UTC',
+    });
+    btn.innerHTML = `
+      <strong>${shortMonth}</strong>
+      <span class="month-tile-sub">${tagDate}</span>
+      ${ev.hasHistory ? '<span class="month-hist-dot" title="Verified South African history stored"></span>' : ''}
+    `;
+    btn.title = `${ev.label}${ev.hasHistory ? ' · Historical SA outcome stored' : ''}`;
+    btn.addEventListener('click', () => selectEvent(ev));
+    dom.mpMonthGrid.appendChild(btn);
+  }
+}
+
+function selectEvent(ev) {
+  state.eventId = ev.id;
+  state.activeEvent = ev;
+  state.popoverYear = ev.hijriYear;
+  syncEventDropdownSelection(ev);
+  closeMonthPopover();
+  renderAll();
+}
+
+function jumpToNextEid() {
+  const target = events.find((e) => e.id === nextEidId) || events.find((e) => e.id === defaultEventId) || events[0];
+  if (target) selectEvent(target);
 }
 
 function getZoneLabel(zone) {
@@ -284,23 +394,28 @@ function handleSearchInput() {
 }
 
 function renderLegend() {
+  const isSimple = state.uiMode === 'simple';
   let modeHtml;
   if (state.surfaceMode === 'yallop') {
-    modeHtml = `<div><strong>Yallop Visibility Bands</strong></div>
+    const title = isSimple ? 'Visibility Zones' : 'Yallop Visibility Bands';
+    modeHtml = `<div><strong>${title}</strong></div>
        <div class="flat-legend-list">
-         ${YALLOP_BANDS.map(
-           (b) => `<div class="zone-dot-item" data-tip="${b.title}"><span class="zone-dot" style="background:${b.color};border-radius:2px"></span>${b.label}</div>`
-         ).join('')}
+         ${YALLOP_BANDS.map((b) => {
+           const txt = isSimple ? b.label.replace(/^[A-E]\s*—\s*/, '') : b.label;
+           return `<div class="zone-dot-item" data-tip="${b.title}"><span class="zone-dot" style="background:${b.color};border-radius:2px"></span>${txt}</div>`;
+         }).join('')}
        </div>`;
   } else if (state.surfaceMode === 'quantized') {
-    modeHtml = `<div><strong>Flat Visibility Bands</strong></div>
+    const title = isSimple ? 'Detailed Visibility Zones' : 'Flat Visibility Bands';
+    modeHtml = `<div><strong>${title}</strong></div>
        <div class="flat-legend-list">
          ${FLAT_BANDS.map(
            (b) => `<div class="zone-dot-item" data-tip="${b.pctRange} local single-site naked-eye sighting probability"><span class="zone-dot" style="background:${b.color};border-radius:2px"></span>${b.label}</div>`
          ).join('')}
        </div>`;
   } else {
-    modeHtml = `<div><strong>Continuous Empirical Naked-Eye Probability</strong></div>
+    const title = isSimple ? 'Sighting Chance %' : 'Continuous Empirical Naked-Eye Probability';
+    modeHtml = `<div><strong>${title}</strong></div>
        <div class="legend-gradient"></div>
        <div class="legend-ticks"><span>0% (Below limit)</span><span>50%</span><span>100%</span></div>`;
   }
@@ -318,12 +433,92 @@ function renderLegend() {
   dom.mapLegend.innerHTML = modeHtml + zoneHtml;
 }
 
+function getPlainVisibilityText(yZone) {
+  switch (yZone) {
+    case 'A': return 'Easy to spot with naked eye';
+    case 'B': return 'Visible if sky is very clear';
+    case 'C': return 'May need binoculars to find';
+    case 'D': return 'Needs binoculars or telescope';
+    case 'E':
+    case 'F':
+    default:
+      return 'Too faint to see tonight';
+  }
+}
+
+function getHeroVerdictText(ev, result, isOfficialSaCheck) {
+  const [d1, d2] = result.days;
+  if (isOfficialSaCheck && ev.historicSaDate) {
+    return `Observed on ${formatDisplayDate(ev.historicSaDate)}`;
+  }
+  const p1 = d1.probability * 100;
+  const p2 = d2.probability * 100;
+  if (p1 >= 85) return `Most likely ${d1.displayDate}`;
+  if (p2 >= 85) return `Most likely ${d2.displayDate}`;
+  if (p1 >= 60) return `Likely ${d1.displayDate} (${p2.toFixed(0)}% chance of ${d2.weekday})`;
+  if (p2 >= 60) return `Likely ${d2.displayDate} (${p1.toFixed(0)}% chance of ${d1.weekday})`;
+  return `Too close to call — ${d1.weekday} or ${d2.weekday}`;
+}
+
+function getPlainReasonText(ev, sel, result) {
+  const p1 = result.days[0].probability;
+  const isSa = sel.iso === '710' || sel.country === 'South Africa';
+  const subject = ev.eidType === 'adha' ? '1st Dhul Hijjah' : ev.shortLabel;
+  if (sel.zone === 'follow_turkey_diyanet') {
+    return p1 >= 0.5
+      ? `Follows Türkiye / ECFR global calculation: the moon meets the rule on the 29th evening, so ${subject} starts on the first date.`
+      : `Follows Türkiye / ECFR global calculation: the moon does not meet the rule anywhere on Earth on the 29th evening, so the previous month completes 30 days.`;
+  }
+  if (sel.zone === 'follow_saudi') {
+    return p1 >= 0.5
+      ? `Follows Saudi Arabia: the crescent sets after the sun following New Moon in Makkah on the 29th evening.`
+      : `Follows Saudi Arabia: the moon is unlikely to be visible in Makkah on the 29th evening, so the month likely completes 30 days.`;
+  }
+  if (p1 >= 0.7) {
+    return `The crescent looks bright enough for ${isSa ? 'South African observers' : 'local observers'} to spot on the 29th evening in clear skies.`;
+  }
+  if (p1 >= 0.35) {
+    return `This evening sits right on the borderline—clear weather and sharp eyes could go either way, so wait for official announcements.`;
+  }
+  return `The crescent will likely be too faint to spot on the 29th evening, so the previous month will probably complete 30 days.`;
+}
+
 function getHeroEyebrow(ev) {
+  if (ev.eidType === 'month') return ev.isHistoric ? 'PAST LUNAR MONTH' : 'LUNAR MONTH FORECAST';
   if (ev.isHistoric) return 'HISTORIC SIGHTING';
   if (ev.id === nextEidId) return 'NEXT RELEVANT EID';
   if (ev.id === nextEventId && ev.eidType === 'ramadan') return 'NEXT RELEVANT EVENT';
   if (ev.eidType === 'ramadan') return 'FUTURE RAMADAN';
   return 'FUTURE EID';
+}
+
+function applyUiModeLabels() {
+  const isSimple = state.uiMode === 'simple';
+  dom.app.dataset.uiMode = state.uiMode;
+  dom.btnUiSimple.classList.toggle('active', isSimple);
+  dom.btnUiExpert.classList.toggle('active', !isSimple);
+  dom.lblEvening.textContent = isSimple ? 'Check Sky On' : 'Observation Evening';
+  dom.btnEv1.textContent = isSimple ? '1st Night (29th)' : '29th Evening';
+  dom.btnEv2.textContent = isSimple ? 'Next Night (30th)' : '30th Evening';
+  dom.modeYallop.textContent = isSimple ? 'Visibility Zones' : 'Yallop Bands';
+  dom.modeQuantized.textContent = isSimple ? 'Detailed Zones' : 'Flat Bands';
+  dom.modeContinuous.textContent = isSimple ? 'Chance %' : 'Continuous %';
+  dom.lblChkJurisdictions.textContent = isSimple ? 'Country Sighting Rules' : 'Moonsighting Zones (Jurisdictions)';
+}
+
+function setUiMode(mode) {
+  state.uiMode = mode === 'expert' ? 'expert' : 'simple';
+  try {
+    localStorage.setItem('when_is_eid_ui_mode', state.uiMode);
+  } catch {
+    // Ignore storage errors in private browsing
+  }
+  applyUiModeLabels();
+  if (state.viewMode === 'history') {
+    renderHistoryView();
+  } else {
+    renderAll();
+  }
 }
 
 function renderAll() {
@@ -332,8 +527,12 @@ function renderAll() {
   const activeEvening = state.eveningIdx === 0 ? ev.evening1 : ev.evening2;
 
   const result = computeEidDayProbabilities(ev, sel, empiricalData.model);
+  const isSouthAfrica = sel.iso === '710' || sel.country === 'South Africa';
   dom.heroEyebrow.textContent = getHeroEyebrow(ev);
   dom.heroTitle.textContent = ev.shortLabel;
+  dom.btnBackToEid.classList.toggle('hidden', ev.eidType !== 'month');
+  dom.heroVerdict.textContent = getHeroVerdictText(ev, result, isSouthAfrica && ev.isHistoric);
+  dom.heroPlainReason.textContent = getPlainReasonText(ev, sel, result);
 
   const zone = sel.zone || 'local_sighting';
   dom.jurisdictionBadge.className = `badge badge-${zone}`;
@@ -345,7 +544,7 @@ function renderAll() {
     const pct = day.probability * 100;
     const isLikely = pct >= 50;
     const barColor = pct >= 70 ? '#14965a' : pct >= 30 ? '#d9a742' : '#64748b';
-    const isOfficialSa = (sel.iso === '710' || sel.country === 'South Africa') && ev.historicSaDate === day.dateIso;
+    const isOfficialSa = isSouthAfrica && ev.historicSaDate === day.dateIso;
     const row = document.createElement('div');
     row.className = `eid-day-row ${isLikely || isOfficialSa ? 'likely' : ''}`;
     row.innerHTML = `
@@ -361,13 +560,12 @@ function renderAll() {
     dom.eidDaysContainer.appendChild(row);
   }
 
-  const isSouthAfrica = sel.iso === '710' || sel.country === 'South Africa';
   const isSpecificSaSite =
     isSouthAfrica && sel.name !== 'South Africa (National COSSA Network)' && sel.name !== 'South Africa';
   if (isSpecificSaSite) {
     const note = document.createElement('div');
     note.className = 'site-vs-national-note';
-    note.innerHTML = `<strong>${sel.name} local horizon:</strong> ${(result.localStationProb1 * 100).toFixed(1)}% single-site sighting chance · <strong>Official Eid date:</strong> ${(result.days[0].probability * 100).toFixed(1)}% / ${(result.days[1].probability * 100).toFixed(1)}% (South Africa follows national UUCSA/COSSA consensus across all sites).`;
+    note.innerHTML = `<strong>${sel.name} local horizon:</strong> ${(result.localStationProb1 * 100).toFixed(1)}% single-site sighting chance · <strong>Official date:</strong> ${(result.days[0].probability * 100).toFixed(1)}% / ${(result.days[1].probability * 100).toFixed(1)}% (South Africa follows national UUCSA/COSSA consensus across all sites).`;
     dom.eidDaysContainer.appendChild(note);
   }
   dom.ruleExplanation.textContent = result.ruleExplanation;
@@ -380,6 +578,34 @@ function renderAll() {
       : result.localEv2;
 
   const analogsInfo = findEmpiricalAnalogs(activeMetrics?.q, empiricalData.historical_observations, 0.08);
+  const localMForSimple = state.eveningIdx === 0 ? result.localEv1 : result.localEv2;
+  const simpleYZone = classifyYallopZone(localMForSimple);
+  const simpleSunset = formatLocalTime(localMForSimple.sunsetTime, sel);
+  dom.simpleSkyDatePill.textContent = formatDisplayDate(activeEvening);
+  dom.simpleSkyGrid.innerHTML = `
+    <div class="simple-sky-item" data-tip="Local sunset time when observers start scanning the western horizon.">
+      <span class="simple-sky-label has-tip">Local Sunset</span>
+      <span class="simple-sky-val">${simpleSunset.text}</span>
+    </div>
+    <div class="simple-sky-item" data-tip="Plain-English summary of whether the crescent can be spotted from your selected spot.">
+      <span class="simple-sky-label has-tip">Moon Visibility</span>
+      <span class="simple-sky-val">${getPlainVisibilityText(simpleYZone)}</span>
+    </div>
+    <div class="simple-sky-item" data-tip="How often the crescent was actually spotted in South Africa on past nights with very similar sky conditions.">
+      <span class="simple-sky-label has-tip">Past Track Record</span>
+      <span class="simple-sky-val">${
+        analogsInfo.count > 0
+          ? `Seen ${analogsInfo.sightedCount} of ${analogsInfo.count} similar nights`
+          : 'No close past matches'
+      }</span>
+    </div>
+  `;
+
+  if (state.surfaceMode === 'continuous') {
+    dom.mapCaption.textContent = `Sky on ${formatDisplayDate(activeEvening)} · Green = likely seen · Gold = borderline · Red = unlikely`;
+  } else {
+    dom.mapCaption.textContent = `Sky on ${formatDisplayDate(activeEvening)} · Green = naked eye · Yellow/Orange = optical aid · Unshaded = not visible`;
+  }
   if (analogsInfo.count > 0) {
     const empPct = (analogsInfo.empiricalRate * 100).toFixed(0);
     dom.analogSummaryPill.textContent = `${analogsInfo.sightedCount}/${analogsInfo.count} sighted (${empPct}%)`;
@@ -597,10 +823,10 @@ function renderHistoryInspector(obs) {
     <div class="metrics-grid">
       <div class="metric-box" data-tip="Official 1st Gregorian date of this Hijri month as declared in South Africa."><div class="metric-label has-tip">1st of Month (SA)</div><div class="metric-val">${obs.start || '—'}</div></div>
       <div class="metric-box" data-tip="${obs.hm === 12 || obs.hm === 10 ? 'Official Eid date celebrated in South Africa for this lunar month.' : 'Best-horizon South African weather hub used to score this evening.'}"><div class="metric-label has-tip">${obs.hm === 12 ? 'Eid al-Adha (10th)' : obs.hm === 10 ? 'Eid al-Fitr (1st)' : 'Anchor Station'}</div><div class="metric-val">${obs.eid || obs.best_st || '—'}</div></div>
-      <div class="metric-box" data-tip="Topocentric Crescent Width (W′) in arcminutes at the best South African horizon."><div class="metric-label has-tip">Crescent Width W′</div><div class="metric-val">${obs.w.toFixed(3)}'</div></div>
-      <div class="metric-box" data-tip="Arc of Vision (vertical Sun–Moon separation at best time) and Elongation (ARCL, angular Sun–Moon separation) in degrees."><div class="metric-label has-tip">ARCV / ARCL</div><div class="metric-val">${obs.arcv.toFixed(2)}° / ${obs.arcl.toFixed(2)}°</div></div>
-      <div class="metric-box" data-tip="Minutes elapsed between local sunset and moonset at the anchor horizon."><div class="metric-label has-tip">Sunset–Moonset Lag</div><div class="metric-val">${obs.lag.toFixed(1)} min</div></div>
-      <div class="metric-box" data-tip="Yallop 1997 (q) and Odeh 2004 (V) empirical visibility indices at South Africa’s best horizon."><div class="metric-label has-tip">Yallop q / Odeh V</div><div class="metric-val">${obs.sa_best_q.toFixed(3)} / ${obs.sa_best_v.toFixed(2)}</div></div>
+      <div class="metric-box expert-only" data-tip="Topocentric Crescent Width (W′) in arcminutes at the best South African horizon."><div class="metric-label has-tip">Crescent Width W′</div><div class="metric-val">${obs.w.toFixed(3)}'</div></div>
+      <div class="metric-box expert-only" data-tip="Arc of Vision (vertical Sun–Moon separation at best time) and Elongation (ARCL, angular Sun–Moon separation) in degrees."><div class="metric-label has-tip">ARCV / ARCL</div><div class="metric-val">${obs.arcv.toFixed(2)}° / ${obs.arcl.toFixed(2)}°</div></div>
+      <div class="metric-box expert-only" data-tip="Minutes elapsed between local sunset and moonset at the anchor horizon."><div class="metric-label has-tip">Sunset–Moonset Lag</div><div class="metric-val">${obs.lag.toFixed(1)} min</div></div>
+      <div class="metric-box expert-only" data-tip="Yallop 1997 (q) and Odeh 2004 (V) empirical visibility indices at South Africa’s best horizon."><div class="metric-label has-tip">Yallop q / Odeh V</div><div class="metric-val">${obs.sa_best_q.toFixed(3)} / ${obs.sa_best_v.toFixed(2)}</div></div>
     </div>
     <p class="rule-note"><strong>Logged Cities:</strong> ${citiesStr} · <strong>Sources:</strong> <code>${srcStr}</code></p>
   `;
@@ -641,10 +867,10 @@ function renderHistoryView() {
       <td class="mono-cell">${r.ev}</td>
       <td><span class="outcome-pill ${r.sighted ? 'yes' : 'no'}">${r.sighted ? 'Sighted ✓' : 'Not Sighted ✕'}</span></td>
       <td class="mono-cell">${dateCell || '—'}</td>
-      <td class="mono-cell">${r.w.toFixed(2)}'</td>
-      <td class="mono-cell">${r.arcv.toFixed(1)}°</td>
-      <td class="mono-cell">${r.lag.toFixed(0)}m</td>
-      <td class="mono-cell">${r.sa_best_q.toFixed(2)}</td>
+      <td class="mono-cell col-astro">${r.w.toFixed(2)}'</td>
+      <td class="mono-cell col-astro">${r.arcv.toFixed(1)}°</td>
+      <td class="mono-cell col-astro">${r.lag.toFixed(0)}m</td>
+      <td class="mono-cell col-astro">${r.sa_best_q.toFixed(2)}</td>
       <td>${(r.cities || []).join(', ') || '—'}</td>
     `;
     tr.addEventListener('click', () => {
@@ -733,14 +959,69 @@ function renderAcknowledgementsModal() {
 
 // Event bindings
 dom.eventSelect.addEventListener('change', (e) => {
-  state.eventId = e.target.value;
-  renderAll();
+  const chosen = events.find((ev) => ev.id === e.target.value);
+  if (chosen) selectEvent(chosen);
+});
+
+dom.btnPrevMonth.addEventListener('click', () => {
+  const cur = getCurrentEvent();
+  const prev = stepHijriMonth(cur.hijriYear, cur.monthNum, -1);
+  selectEvent(buildSingleLunarEvent(prev.hijriYear, prev.monthNum, new Date(), obsByKeyMap));
+});
+
+dom.btnNextMonth.addEventListener('click', () => {
+  const cur = getCurrentEvent();
+  const next = stepHijriMonth(cur.hijriYear, cur.monthNum, 1);
+  selectEvent(buildSingleLunarEvent(next.hijriYear, next.monthNum, new Date(), obsByKeyMap));
+});
+
+dom.btnAllMonths.addEventListener('click', (e) => {
+  e.stopPropagation();
+  const opening = dom.monthPopover.classList.contains('hidden');
+  if (opening) {
+    renderMonthPopover(getCurrentEvent().hijriYear);
+    dom.monthPopover.classList.remove('hidden');
+    dom.btnAllMonths.setAttribute('aria-expanded', 'true');
+  } else {
+    closeMonthPopover();
+  }
+});
+
+dom.mpPrevYear.addEventListener('click', () => {
+  renderMonthPopover(Math.max(1419, state.popoverYear - 1));
+});
+dom.mpNextYear.addEventListener('click', () => {
+  renderMonthPopover(Math.min(1455, state.popoverYear + 1));
+});
+dom.mpJumpEid.addEventListener('click', jumpToNextEid);
+dom.btnBackToEid.addEventListener('click', jumpToNextEid);
+
+dom.btnUiSimple.addEventListener('click', () => setUiMode('simple'));
+dom.btnUiExpert.addEventListener('click', () => setUiMode('expert'));
+dom.btnExpandExpert.addEventListener('click', () => setUiMode('expert'));
+
+dom.btnToggleLayers.addEventListener('click', (e) => {
+  e.stopPropagation();
+  const opening = dom.layerPanel.classList.contains('hidden');
+  dom.layerPanel.classList.toggle('hidden', !opening);
+  dom.btnToggleLayers.setAttribute('aria-expanded', String(opening));
+});
+
+document.addEventListener('keydown', (e) => {
+  if (e.key === 'Escape') {
+    closeMonthPopover();
+    dom.layerPanel.classList.add('hidden');
+    dom.btnToggleLayers.setAttribute('aria-expanded', 'false');
+    dom.modal.classList.add('hidden');
+    dom.ackModal.classList.add('hidden');
+  }
 });
 
 dom.searchInput.addEventListener('input', handleSearchInput);
 dom.searchInput.addEventListener('focus', handleSearchInput);
 document.addEventListener('click', (e) => {
   if (!e.target.closest('.search-group')) dom.searchResults.classList.add('hidden');
+  if (!e.target.closest('.event-picker-wrap')) closeMonthPopover();
 });
 
 dom.clearSearch.addEventListener('click', () => resetToSouthAfrica());
@@ -796,7 +1077,26 @@ dom.btnHistory.addEventListener('click', () => {
   setViewMode(state.viewMode === 'forecast' ? 'history' : 'forecast');
 });
 
-dom.histFilterMonth.addEventListener('change', renderHistoryView);
+function syncHistoryPills() {
+  const val = dom.histFilterMonth.value;
+  dom.histPillAll.classList.toggle('active', val === 'all');
+  dom.histPillEids.classList.toggle('active', val === 'eid_ram');
+}
+
+dom.histPillAll.addEventListener('click', () => {
+  dom.histFilterMonth.value = 'all';
+  syncHistoryPills();
+  renderHistoryView();
+});
+dom.histPillEids.addEventListener('click', () => {
+  dom.histFilterMonth.value = 'eid_ram';
+  syncHistoryPills();
+  renderHistoryView();
+});
+dom.histFilterMonth.addEventListener('change', () => {
+  syncHistoryPills();
+  renderHistoryView();
+});
 dom.histFilterOutcome.addEventListener('change', renderHistoryView);
 dom.histFilterSearch.addEventListener('input', renderHistoryView);
 dom.histChkReports.addEventListener('change', (e) => {
@@ -852,6 +1152,7 @@ document.addEventListener('mouseout', (e) => {
 document.addEventListener('scroll', hideTooltip, true);
 
 // Initial boot
+applyUiModeLabels();
 dom.searchInput.value = 'South Africa';
 mapCtrl.setActiveCountry('710');
 mapCtrl.focusLocation(-29.0, 24.5, 5, 'South Africa (COSSA/UUCSA)');

@@ -16,7 +16,7 @@
     />
   </head>
   <body>
-    <div id="app">
+    <div id="app" data-ui-mode="simple">
       <div class="art-frieze" aria-hidden="true"></div>
       <header class="topbar">
         <div class="brand">
@@ -37,7 +37,21 @@
           <div class="forecast-controls" id="forecast-controls">
             <div class="control-group">
               <label for="event-select">Target Event</label>
-              <select id="event-select"></select>
+              <div class="event-picker-wrap">
+                <button id="btn-prev-month" class="icon-btn step-btn" type="button" title="Previous Hijri month" aria-label="Previous Hijri month">‹</button>
+                <select id="event-select"></select>
+                <button id="btn-next-month" class="icon-btn step-btn" type="button" title="Next Hijri month" aria-label="Next Hijri month">›</button>
+                <button id="btn-all-months" class="ghost-btn compact-btn" type="button" aria-expanded="false" aria-controls="month-popover">All Months ▾</button>
+                <div id="month-popover" class="month-popover hidden" role="dialog" aria-label="Browse any Hijri month">
+                  <div class="month-popover-header">
+                    <button id="mp-prev-year" class="icon-btn" type="button" aria-label="Previous Hijri year">‹</button>
+                    <strong id="mp-year-label">1448 AH</strong>
+                    <button id="mp-next-year" class="icon-btn" type="button" aria-label="Next Hijri year">›</button>
+                    <button id="mp-jump-eid" class="link-btn" type="button">Next Eid</button>
+                  </div>
+                  <div id="mp-month-grid" class="month-grid"></div>
+                </div>
+              </div>
             </div>
 
             <div class="control-group search-group">
@@ -49,21 +63,25 @@
                   placeholder="Type country or city (e.g. South Africa, Cape Town)..."
                   autocomplete="off"
                 />
-                <button id="clear-search" class="icon-btn" title="Reset to South Africa" type="button">ZA</button>
+                <button id="clear-search" class="icon-btn" title="Reset location to South Africa" type="button">↺ ZA</button>
                 <div id="search-results" class="search-dropdown hidden"></div>
               </div>
             </div>
 
             <div class="control-group">
-              <label>Observation Evening</label>
+              <label id="lbl-evening">Check Sky On</label>
               <div class="segmented" role="group" aria-label="Observation evening">
-                <button id="btn-ev1" class="seg-btn active" type="button">29th Evening</button>
-                <button id="btn-ev2" class="seg-btn" type="button">30th Evening</button>
+                <button id="btn-ev1" class="seg-btn active" type="button">1st Night (29th)</button>
+                <button id="btn-ev2" class="seg-btn" type="button">Next Night (30th)</button>
               </div>
             </div>
           </div>
 
           <div class="topbar-actions">
+            <div class="segmented ui-mode-toggle" role="group" aria-label="Interface detail level">
+              <button id="btn-ui-simple" class="seg-btn active" type="button" title="Plain-English view for everyday visitors">Simple</button>
+              <button id="btn-ui-expert" class="seg-btn" type="button" title="Full astronomical metrics, scatter plots, and station breakdown">Expert</button>
+            </div>
             <button id="btn-history" class="ghost-btn" type="button">History</button>
             <button id="btn-methodology" class="ghost-btn" type="button">How It Works</button>
             <button id="btn-acknowledgements" class="ghost-btn" type="button">Acknowledgements</button>
@@ -79,17 +97,31 @@
               <div>
                 <div class="eyebrow" id="hero-eyebrow">NEXT RELEVANT EVENT</div>
                 <h2 id="hero-title">Ramadan 1448 AH</h2>
+                <button id="btn-back-to-eid" class="back-eid-pill hidden" type="button">← Back to Next Eid</button>
               </div>
               <span id="jurisdiction-badge" class="badge badge-local_sighting">Local Sighting</span>
             </div>
             <div class="location-line" id="selected-location-line">
               South Africa · National COSSA/UUCSA Network
             </div>
+            <div id="hero-verdict" class="hero-verdict"></div>
             <div id="eid-days-container" class="eid-days"></div>
-            <p class="rule-note" id="rule-explanation"></p>
+            <p class="plain-reason simple-only" id="hero-plain-reason"></p>
+            <p class="rule-note expert-only" id="rule-explanation"></p>
           </section>
 
-          <section class="card">
+          <section class="card simple-only" id="simple-sky-card">
+            <div class="card-header">
+              <h3>Sky at a Glance</h3>
+              <span class="mono-pill" id="simple-sky-date-pill">—</span>
+            </div>
+            <div id="simple-sky-grid" class="simple-sky-grid"></div>
+            <button id="btn-expand-expert" class="expand-expert-btn" type="button">
+              Show Astronomy, Scatter Plot &amp; Station Details ▾
+            </button>
+          </section>
+
+          <section class="card expert-only">
             <div class="card-header">
               <h3>Empirical Sighting Evidence</h3>
               <span class="mono-pill" id="analog-summary-pill">—</span>
@@ -101,7 +133,7 @@
             <div id="analog-list" class="analog-chips"></div>
           </section>
 
-          <section class="card">
+          <section class="card expert-only">
             <div class="card-header">
               <h3>Local Sunset &amp; Crescent Metrics</h3>
               <span class="mono-pill" id="yallop-pill">—</span>
@@ -109,7 +141,7 @@
             <div class="metrics-grid" id="metrics-grid"></div>
           </section>
 
-          <section class="card">
+          <section class="card expert-only">
             <div class="card-header">
               <h3 id="stations-title">South Africa Observation Sites</h3>
               <span class="mono-pill" id="stations-count-pill">17 sites</span>
@@ -123,34 +155,36 @@
 
         <section class="map-stage">
           <div id="map"></div>
+          <div id="map-caption" class="map-caption"></div>
 
           <div class="map-overlay top-right">
-            <div class="layer-panel">
+            <button id="btn-toggle-layers" class="layers-toggle-btn" type="button" aria-expanded="false" aria-controls="layer-panel">⚙ Layers</button>
+            <div class="layer-panel hidden" id="layer-panel">
               <div class="panel-title">Map Layers</div>
               <div class="segmented small" role="group" aria-label="Surface mode">
-                <button id="mode-yallop" class="seg-btn active" type="button">Yallop Bands</button>
-                <button id="mode-quantized" class="seg-btn" type="button">Flat Bands</button>
-                <button id="mode-continuous" class="seg-btn" type="button">Continuous %</button>
+                <button id="mode-yallop" class="seg-btn active" type="button">Visibility Zones</button>
+                <button id="mode-quantized" class="seg-btn" type="button">Detailed Zones</button>
+                <button id="mode-continuous" class="seg-btn" type="button">Chance %</button>
               </div>
               <label class="check-row">
                 <input type="checkbox" id="chk-heatmap" checked />
-                <span>Visibility Surface</span>
+                <span id="lbl-chk-heatmap">Visibility Surface</span>
               </label>
               <label class="check-row">
                 <input type="checkbox" id="chk-stations" checked />
-                <span>SA Observation Sites (17)</span>
+                <span id="lbl-chk-stations">SA Observation Sites (17)</span>
               </label>
               <label class="check-row">
                 <input type="checkbox" id="chk-reports" />
-                <span>GPS Sighting Logs (HilalWatchZA)</span>
+                <span id="lbl-chk-reports">GPS Sighting Logs (HilalWatchZA)</span>
               </label>
               <label class="check-row">
                 <input type="checkbox" id="chk-jurisdictions" />
-                <span>Moonsighting Zones (Jurisdictions)</span>
+                <span id="lbl-chk-jurisdictions">Country Sighting Rules</span>
               </label>
               <label class="check-row">
                 <input type="checkbox" id="chk-arcs" />
-                <span>Follower Zone Arcs</span>
+                <span id="lbl-chk-arcs">Follower Zone Arcs</span>
               </label>
             </div>
           </div>
@@ -166,6 +200,10 @@
         <div class="history-toolbar">
           <div class="history-kpis" id="history-kpis"></div>
           <div class="history-filters">
+            <div class="segmented small-inline" role="group" aria-label="Quick event filter">
+              <button id="hist-pill-all" class="seg-btn active" type="button">All Months</button>
+              <button id="hist-pill-eids" class="seg-btn" type="button">Ramadan &amp; Eids</button>
+            </div>
             <select id="hist-filter-month" aria-label="Filter by Hijri month">
               <option value="all" id="hist-opt-all">All Hijri Months</option>
               <option value="eid_ram">Ramadan &amp; Eids Only</option>
@@ -209,10 +247,10 @@
                     <th data-tip="Gregorian evening of the 29th of the preceding Hijri month when physical observers look for the new crescent.">29th Evening</th>
                     <th data-tip="Official South African UUCSA / COSSA determination: Sighted on the 29th (29-day previous month) or Not Sighted (completing 30 days / Istikmal).">SA Outcome</th>
                     <th data-tip="Official 1st day of the new Hijri month in South Africa (and Eid al-Adha 10th Dhul Hijjah date when applicable).">1st / Eid</th>
-                    <th data-tip="Topocentric Crescent Width (W′) in arcminutes — apparent illuminated thickness of the lunar crescent.">W′</th>
-                    <th data-tip="Arc of Vision (ARCV) in degrees — vertical altitude separation between Moon and Sun at best observation time.">ARCV</th>
-                    <th data-tip="Moonset minus Sunset time in minutes — how long the crescent remains above the horizon after sunset.">Lag</th>
-                    <th data-tip="Yallop q visibility criterion evaluated at South Africa's best horizon site on the 29th evening.">q</th>
+                    <th class="col-astro" data-tip="Topocentric Crescent Width (W′) in arcminutes — apparent illuminated thickness of the lunar crescent.">W′</th>
+                    <th class="col-astro" data-tip="Arc of Vision (ARCV) in degrees — vertical altitude separation between Moon and Sun at best observation time.">ARCV</th>
+                    <th class="col-astro" data-tip="Moonset minus Sunset time in minutes — how long the crescent remains above the horizon after sunset.">Lag</th>
+                    <th class="col-astro" data-tip="Yallop q visibility criterion evaluated at South Africa's best horizon site on the 29th evening.">q</th>
                     <th data-tip="South African cities/towns where observers logged physical sightings (or weather outcomes) in historical archives.">Logged Cities</th>
                   </tr>
                 </thead>
@@ -223,7 +261,7 @@
 
           <div class="history-inspector">
             <div class="card hero-card" id="history-detail-card"></div>
-            <div class="card">
+            <div class="card expert-only">
               <div class="card-header">
                 <h3 id="hist-scatter-title">All Historical Evenings (W vs ARCV)</h3>
                 <span class="mono-pill" id="hist-selected-pill">—</span>

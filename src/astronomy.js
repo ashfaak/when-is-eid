@@ -399,91 +399,156 @@ export function findEmpiricalAnalogs(targetQ, historicalObs, windowQ = 0.08) {
   };
 }
 
+export const HIJRI_MONTH_NAMES = {
+  1: 'Muharram',
+  2: 'Safar',
+  3: 'Rabi al-Awwal',
+  4: 'Rabi al-Thani',
+  5: 'Jumada al-Ula',
+  6: 'Jumada al-Akhirah',
+  7: 'Rajab',
+  8: 'Shaban',
+  9: 'Ramadan',
+  10: 'Shawwal',
+  11: 'Dhul Qadah',
+  12: 'Dhul Hijjah',
+};
+
+const SYNODIC_MS = 29.530588853 * 86400 * 1000;
+const ANCHOR_LUNATION = 1447 * 12 + 10; // 1447 Shawwal
+const ANCHOR_CONJ_MS = Date.UTC(2026, 2, 19, 1, 24, 5);
+const singleEventCache = new Map();
+const yearMonthsCache = new Map();
+
+function buildObsMap(historicalObs = []) {
+  const obsByKey = new Map();
+  for (const o of historicalObs || []) {
+    obsByKey.set(`${o.hy}-${o.hm}`, o);
+  }
+  return obsByKey;
+}
+
+export function stepHijriMonth(hijriYear, monthNum, delta) {
+  let y = hijriYear;
+  let m = monthNum + delta;
+  while (m < 1) {
+    m += 12;
+    y -= 1;
+  }
+  while (m > 12) {
+    m -= 12;
+    y += 1;
+  }
+  if (y < 1419) return { hijriYear: 1419, monthNum: 1 };
+  if (y > 1455) return { hijriYear: 1455, monthNum: 12 };
+  return { hijriYear: y, monthNum: m };
+}
+
+export function buildSingleLunarEvent(hijriYear, monthNum, refDate = new Date(), obsByKey = null) {
+  const todayIso = refDate.toISOString().slice(0, 10);
+  const obs = obsByKey ? obsByKey.get(`${hijriYear}-${monthNum}`) : null;
+  const cacheKey = `${hijriYear}-${monthNum}-${todayIso}-${obs ? 'o' : 'n'}`;
+  if (singleEventCache.has(cacheKey)) return singleEventCache.get(cacheKey);
+
+  const monthName = HIJRI_MONTH_NAMES[monthNum] || `Month ${monthNum}`;
+  let id, baseLabel, shortLabel, eidType;
+  if (monthNum === 9) {
+    id = `${hijriYear}-rmd`;
+    baseLabel = `Ramadan ${hijriYear} AH`;
+    shortLabel = `Ramadan ${hijriYear}`;
+    eidType = 'ramadan';
+  } else if (monthNum === 10) {
+    id = `${hijriYear}-shw`;
+    baseLabel = `Eid al-Fitr ${hijriYear} AH`;
+    shortLabel = `Eid al-Fitr ${hijriYear}`;
+    eidType = 'fitr';
+  } else if (monthNum === 12) {
+    id = `${hijriYear}-zhj`;
+    baseLabel = `Eid al-Adha ${hijriYear} AH`;
+    shortLabel = `Eid al-Adha ${hijriYear}`;
+    eidType = 'adha';
+  } else {
+    id = `${hijriYear}-m${String(monthNum).padStart(2, '0')}`;
+    baseLabel = `${monthName} ${hijriYear} AH`;
+    shortLabel = `${monthName} ${hijriYear}`;
+    eidType = 'month';
+  }
+
+  const lunIdx = hijriYear * 12 + monthNum;
+  const approxMs = ANCHOR_CONJ_MS + (lunIdx - ANCHOR_LUNATION) * SYNODIC_MS;
+  const conj = Astronomy.SearchMoonPhase(0, new Date(approxMs - 5 * 86400 * 1000), 10);
+  const conjDateIso = conj.date.toISOString().slice(0, 10);
+  const conjHourUt = conj.date.getUTCHours() + conj.date.getUTCMinutes() / 60;
+  const evening1 = obs?.ev || (conjHourUt >= 6 ? addDaysIso(conjDateIso, 1) : conjDateIso);
+  const evening2 = addDaysIso(evening1, 1);
+  const offsetDays = eidType === 'adha' ? 9 : 0;
+  const day1Date = addDaysIso(evening1, 1 + offsetDays);
+  const day2Date = addDaysIso(evening1, 2 + offsetDays);
+  const isHistoric = day2Date < todayIso;
+  const monthTag = new Date(day1Date + 'T00:00:00Z').toLocaleDateString('en-US', {
+    month: 'short',
+    year: 'numeric',
+    timeZone: 'UTC',
+  });
+  const historicSaDate = obs ? (eidType === 'adha' ? obs.eid : obs.start) : null;
+
+  const ev = {
+    id,
+    hijriYear,
+    monthNum,
+    monthName,
+    baseLabel,
+    shortLabel,
+    eidType,
+    isMajorEvent: monthNum === 9 || monthNum === 10 || monthNum === 12,
+    label: `${baseLabel} (${monthTag})`,
+    conjunctionUtc: conj.date.toISOString(),
+    evening1,
+    evening2,
+    day1Date,
+    day2Date,
+    monthStart1: addDaysIso(evening1, 1),
+    monthStart2: addDaysIso(evening1, 2),
+    isHistoric,
+    hasHistory: Boolean(obs),
+    historicSaDate,
+    historicSighted: obs ? obs.sighted : null,
+  };
+  singleEventCache.set(cacheKey, ev);
+  return ev;
+}
+
+export function buildHijriYearMonths(hijriYear, refDate = new Date(), historicalObs = []) {
+  const todayIso = refDate.toISOString().slice(0, 10);
+  const key = `${hijriYear}-${todayIso}-${historicalObs?.length || 0}`;
+  if (yearMonthsCache.has(key)) return yearMonthsCache.get(key);
+  const obsByKey = buildObsMap(historicalObs);
+  const list = [];
+  for (let m = 1; m <= 12; m++) {
+    list.push(buildSingleLunarEvent(hijriYear, m, refDate, obsByKey));
+  }
+  yearMonthsCache.set(key, list);
+  return list;
+}
+
 /**
  * Dynamically generate Islamic events (Ramadan, Eid al-Fitr, Eid al-Adha)
  * centered around `refDate` using exact astronomical lunations anchored to
  * 1447 Shawwal (lunation 17374 = 2026-03-19T01:24Z), plus past-year historic sightings.
  */
 export function buildIslamicEvents(refDate = new Date(), historicalObs = []) {
-  const SYNODIC_MS = 29.530588853 * 86400 * 1000;
-  const ANCHOR_LUNATION = 1447 * 12 + 10; // 1447 Shawwal
-  const ANCHOR_CONJ_MS = Date.UTC(2026, 2, 19, 1, 24, 5);
-
-  const obsByKey = new Map();
-  for (const o of historicalObs || []) {
-    obsByKey.set(`${o.hy}-${o.hm}`, o);
-  }
-
+  const obsByKey = buildObsMap(historicalObs);
   const approxLunationsSinceAnchor = Math.round((refDate.getTime() - ANCHOR_CONJ_MS) / SYNODIC_MS);
   const currentHijriYear = Math.floor((ANCHOR_LUNATION + approxLunationsSinceAnchor) / 12);
   const startYear = Math.max(1429, currentHijriYear - 2);
   const endYear = currentHijriYear + 3;
 
-  const defs = [];
+  const allEvents = [];
   for (let hy = startYear; hy <= endYear; hy++) {
-    defs.push({
-      id: `${hy}-rmd`,
-      hijriYear: hy,
-      monthNum: 9,
-      baseLabel: `Ramadan ${hy} AH`,
-      shortLabel: `Ramadan ${hy}`,
-      eidType: 'ramadan',
-    });
-    defs.push({
-      id: `${hy}-shw`,
-      hijriYear: hy,
-      monthNum: 10,
-      baseLabel: `Eid al-Fitr ${hy} AH`,
-      shortLabel: `Eid al-Fitr ${hy}`,
-      eidType: 'fitr',
-    });
-    defs.push({
-      id: `${hy}-zhj`,
-      hijriYear: hy,
-      monthNum: 12,
-      baseLabel: `Eid al-Adha ${hy} AH`,
-      shortLabel: `Eid al-Adha ${hy}`,
-      eidType: 'adha',
-    });
+    allEvents.push(buildSingleLunarEvent(hy, 9, refDate, obsByKey));
+    allEvents.push(buildSingleLunarEvent(hy, 10, refDate, obsByKey));
+    allEvents.push(buildSingleLunarEvent(hy, 12, refDate, obsByKey));
   }
-
-  const todayIso = refDate.toISOString().slice(0, 10);
-  const allEvents = defs.map((ev) => {
-    const lunIdx = ev.hijriYear * 12 + ev.monthNum;
-    const approxMs = ANCHOR_CONJ_MS + (lunIdx - ANCHOR_LUNATION) * SYNODIC_MS;
-    const conj = Astronomy.SearchMoonPhase(0, new Date(approxMs - 5 * 86400 * 1000), 10);
-    const conjDateIso = conj.date.toISOString().slice(0, 10);
-    const obs = obsByKey.get(`${ev.hijriYear}-${ev.monthNum}`);
-
-    const conjHourUt = conj.date.getUTCHours() + conj.date.getUTCMinutes() / 60;
-    const evening1 = obs?.ev || (conjHourUt >= 6 ? addDaysIso(conjDateIso, 1) : conjDateIso);
-    const evening2 = addDaysIso(evening1, 1);
-    const offsetDays = ev.eidType === 'adha' ? 9 : 0;
-    const day1Date = addDaysIso(evening1, 1 + offsetDays);
-    const day2Date = addDaysIso(evening1, 2 + offsetDays);
-    const isHistoric = day2Date < todayIso;
-    const monthTag = new Date(day1Date + 'T00:00:00Z').toLocaleDateString('en-US', {
-      month: 'short',
-      year: 'numeric',
-      timeZone: 'UTC',
-    });
-    const historicSaDate = obs ? (ev.eidType === 'adha' ? obs.eid : obs.start) : null;
-
-    return {
-      ...ev,
-      label: isHistoric ? `${ev.baseLabel} (${monthTag})` : `${ev.baseLabel} (${monthTag})`,
-      conjunctionUtc: conj.date.toISOString(),
-      evening1,
-      evening2,
-      day1Date,
-      day2Date,
-      monthStart1: addDaysIso(evening1, 1),
-      monthStart2: addDaysIso(evening1, 2),
-      isHistoric,
-      historicSaDate,
-      historicSighted: obs ? obs.sighted : null,
-    };
-  });
 
   const upcoming = allEvents.filter((e) => !e.isHistoric);
   const pastAll = allEvents.filter((e) => e.isHistoric);
@@ -592,14 +657,24 @@ export function computeEidDayProbabilities(event, selection, modelParams) {
         displayDate: formatDisplayDate(event.day1Date),
         weekday: getWeekdayName(event.day1Date),
         probability: pDay1,
-        label: event.eidType === 'adha' ? 'If 1st Dhul Hijjah sighted on Ev. 29' : '29-day preceding month (Sighted)',
+        label:
+          event.eidType === 'adha'
+            ? 'If 1st Dhul Hijjah sighted on 29th'
+            : event.eidType === 'month'
+              ? '1st of month if crescent sighted on 29th'
+              : '29-day preceding month (Sighted)',
       },
       {
         dateIso: event.day2Date,
         displayDate: formatDisplayDate(event.day2Date),
         weekday: getWeekdayName(event.day2Date),
         probability: pDay2,
-        label: event.eidType === 'adha' ? 'If 30 days completed for Dhul Qadah' : '30-day preceding month (Not sighted)',
+        label:
+          event.eidType === 'adha'
+            ? 'If 30 days completed for Dhul Qadah'
+            : event.eidType === 'month'
+              ? '1st of month after completing 30 days'
+              : '30-day preceding month (Not sighted)',
       },
     ],
     localEv1,
