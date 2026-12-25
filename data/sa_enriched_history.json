@@ -56,9 +56,14 @@
       "Signal Hill",
       "Three Anchor Bay"
     ],
+    "observers": [
+      "Hashim Salie"
+    ],
     "sources": [
       "icop"
-    ]
+    ],
+    "cross_source_conflict": false,
+    "conflict_note": ""
   },
   {
     "hijri_year": 1420,
@@ -118,9 +123,15 @@
       "Stellenbosch",
       "Three Anchor Bay"
     ],
+    "observers": [
+      "Moh'd Yusuf Martin",
+      "Hashim Salie"
+    ],
     "sources": [
       "icop"
-    ]
+    ],
+    "cross_source_conflict": false,
+    "conflict_note": ""
   },
   {
     "hijri_year": 1420,
@@ -176,9 +187,15 @@
       "v": 1.6919
     },
     "observer_cities": [],
+    "observers": [
+      "Hashim Salie",
+      "Dr. John Caldwell"
+    ],
     "sources": [
       "icop"
-    ]
+    ],
+    "cross_source_conflict": false,
+    "conflict_note": ""
   },
   {
     "hijri_year": 1421,
@@ -234,9 +251,14 @@
       "v": 9.6321
     },
     "observer_cities": [],
+    "observers": [
+      "Hashim Salie"
+    ],
     "sources": [
       "icop"
-    ]
+    ],
+    "cross_source_conflict": false,
+    "conflict_note": ""
   },
   {
     "hijri_year": 1421,
@@ -294,9 +316,15 @@
     "observer_cities": [
       "Cape Town"
     ],
+    "observers": [
+      "Dr. John Caldwell",
+      "Hashim Salie"
+    ],
     "sources": [
       "icop"
-    ]
+    ],
+    "cross_source_conflict": false,
+    "conflict_note": ""
   },
   {
     "hijri_year": 1421,
@@ -354,9 +382,14 @@
     "observer_cities": [
       "Signal Hill"
     ],
+    "observers": [
+      "Hashim Salie"
+    ],
     "sources": [
       "icop"
-    ]
+    ],
+    "cross_source_conflict": false,
+    "conflict_note": ""
   },
   {
     "hijri_year": 1421,
@@ -412,9 +445,14 @@
       "v": 4.0046
     },
     "observer_cities": [],
+    "observers": [
+      "Dr. John Caldwell"
+    ],
     "sources": [
       "icop"
-    ]
+    ],
+    "cross_source_conflict": false,
+    "conflict_note": ""
   },
   {
     "hijri_year": 1421,
@@ -476,9 +514,14 @@
       "Port Elizabeth",
       "Signal Hill"
     ],
+    "observers": [
+      "Hashim Salie"
+    ],
     "sources": [
       "icop"
-    ]
+    ],
+    "cross_source_conflict": false,
+    "conflict_note": ""
   },
   {
     "hijri_year": 1421,
@@ -534,9 +577,14 @@
       "v": -5.438
     },
     "observer_cities": [],
+    "observers": [
+      "Hashim Salie"
+    ],
     "sources": [
       "icop"
-    ]
+    ],
+    "cross_source_conflict": false,
+    "conflict_note": ""
   },
   {
     "hijri_year": 1422,
@@ -595,9 +643,15 @@
       "Cape Town",
       "Signal Hill"
     ],
+    "observers": [
+      "Hashim Salie",
+      "Dr. Abdurrazak Ebrahim"
+    ],
     "sources": [
       "icop"
-    ]
+    ],
+    "cross_source_conflict": false,
+    "conflict_note": ""
   },
   {
     "hijri_year": 1422,
@@ -653,9 +707,14 @@
       "v": -4.3325
     },
     "observer_cities": [],
+    "observers": [
+      "Dr. Abdurrazak Ebrahim"
+    ],
     "sources": [
       "icop"
-    ]
+    ],
+    "cross_source_conflict": false,
+    "conflict_note": ""
   },
   {
     "hijri_year": 1422,
@@ -714,9 +773,15 @@
       "Cape Town",
       "Signal Hill"
     ],
+    "observers": [
+      "Muhammad Dockrat",
+      "Dr. Abdurrazak Ebrahim"
+    ],
     "sources": [
       "icop"
-    ]
+    ],
+    "cross_source_conflict": false,
+    "conflict_note": ""
   },
   {
     "hijri_year": 1422,
@@ -774,9 +839,15 @@
     "observer_cities": [
       "Cape Town"
     ],
+    "observers": [
+      "Hashim Salie",
+      "Dr. Abdurrazak Ebrahim"
+    ],
     "sources": [
       "icop"
-    ]
+    ],
+    "cross_source_conflict": false,
+    "conflict_note": ""
   },
   {
     "hijri_year": 1422,
@@ -836,9 +907,14 @@
       "Johannesburg",
       "Three Anchor Bay"
     ],
+    "observers": [
+      "Dr. Abdurrazak Ebrahim"
+    ],
     "sources": [
       "icop"
-    ]
+    ],
+    "cross_source_conflict": false,
+    "conflict_note": ""
   },
   {
     "hijri_year": 1422,
@@ -894,9 +970,12 @@
       "v": -5.0903
     },
     "observer_cities": [],
+    "observers": [],
     "sources": [
       "icop"
-    ]
+    ],
+    "cross_source_conflict": false,
+    "conflict_note": ""
   },
   {
     "hijri_year": 1422,
@@ -954,9 +1033,14 @@
     "observer_cities": [
       "Cape Town"
     ],
+    "observers": [
+      "Dr. Abdurrazak Ebrahim"
+    ],
     "sources": [
       "icop"
-    ]
+    ],
+    "cross_source_conflict": false,
+    "conflict_note": ""
   },
   {
     "hijri_year": 1423,
@@ -1017,9 +1101,14 @@
       "Stellenbosch",
       "Three Anchor Bay"
     ],
+    "observers": [
+      "Dr. Abdurrazak Ebrahim"
+    ],
     "sources": [
       "icop"
-    ]
+    ],
+    "cross_source_conflict": false,
+    "conflict_note": ""
   },
   {
     "hijri_year": 1423,
@@ -1083,9 +1172,14 @@
       "Signal Hill",
       "Three Anchor Bay"
     ],
+    "observers": [
+      "Dr. Abdurrazak Ebrahim"
+    ],
     "sources": [
       "icop"
-    ]
+    ],
+    "cross_source_conflict": false,
+    "conflict_note": ""
   },
   {
     "hijri_year": 1423,
@@ -1143,9 +1237,14 @@
     "observer_cities": [
       "Cape Town"
     ],
+    "observers": [
+      "Dr. Abdurrazak Ebrahim"
+    ],
     "sources": [
       "icop"
-    ]
+    ],
+    "cross_source_conflict": false,
+    "conflict_note": ""
   },
   {
     "hijri_year": 1423,
@@ -1204,9 +1303,14 @@
       "Cape Town",
       "Three Anchor Bay"
     ],
+    "observers": [
+      "Dr. Abdurrazak Ebrahim"
+    ],
     "sources": [
       "icop"
-    ]
+    ],
+    "cross_source_conflict": false,
+    "conflict_note": ""
   },
   {
     "hijri_year": 1423,
@@ -1264,9 +1368,14 @@
     "observer_cities": [
       "Cape Town"
     ],
+    "observers": [
+      "Dr. Abdurrazak Ebrahim"
+    ],
     "sources": [
       "icop"
-    ]
+    ],
+    "cross_source_conflict": false,
+    "conflict_note": ""
   },
   {
     "hijri_year": 1423,
@@ -1325,9 +1434,14 @@
       "Bakoven",
       "Cape Town"
     ],
+    "observers": [
+      "Dr. Abdurrazak Ebrahim"
+    ],
     "sources": [
       "icop"
-    ]
+    ],
+    "cross_source_conflict": false,
+    "conflict_note": ""
   },
   {
     "hijri_year": 1423,
@@ -1383,9 +1497,14 @@
       "v": -0.2272
     },
     "observer_cities": [],
+    "observers": [
+      "Dr. Abdurrazak Ebrahim"
+    ],
     "sources": [
       "icop"
-    ]
+    ],
+    "cross_source_conflict": false,
+    "conflict_note": ""
   },
   {
     "hijri_year": 1423,
@@ -1444,9 +1563,14 @@
       "Cape Town",
       "Three Anchor Bay"
     ],
+    "observers": [
+      "Dr. Abdurrazak Ebrahim"
+    ],
     "sources": [
       "icop"
-    ]
+    ],
+    "cross_source_conflict": false,
+    "conflict_note": ""
   },
   {
     "hijri_year": 1423,
@@ -1505,9 +1629,14 @@
       "Cape Town",
       "Three Anchor Bay"
     ],
+    "observers": [
+      "Dr. Abdurrazak Ebrahim"
+    ],
     "sources": [
       "icop"
-    ]
+    ],
+    "cross_source_conflict": false,
+    "conflict_note": ""
   },
   {
     "hijri_year": 1423,
@@ -1566,9 +1695,14 @@
       "Cape Town",
       "Three Anchor Bay"
     ],
+    "observers": [
+      "Dr. Abdurrazak Ebrahim"
+    ],
     "sources": [
       "icop"
-    ]
+    ],
+    "cross_source_conflict": false,
+    "conflict_note": ""
   },
   {
     "hijri_year": 1423,
@@ -1628,9 +1762,14 @@
       "Signal Hill",
       "Three Anchor Bay"
     ],
+    "observers": [
+      "Dr. Abdurrazak Ebrahim"
+    ],
     "sources": [
       "icop"
-    ]
+    ],
+    "cross_source_conflict": false,
+    "conflict_note": ""
   },
   {
     "hijri_year": 1423,
@@ -1688,9 +1827,15 @@
     "observer_cities": [
       "Cape Town"
     ],
+    "observers": [
+      "Dr. Abdurrazak Ebrahim",
+      "Hashim Salie"
+    ],
     "sources": [
       "icop"
-    ]
+    ],
+    "cross_source_conflict": false,
+    "conflict_note": ""
   },
   {
     "hijri_year": 1424,
@@ -1748,9 +1893,14 @@
     "observer_cities": [
       "Cape Town"
     ],
+    "observers": [
+      "Dr. Abdurrazak Ebrahim"
+    ],
     "sources": [
       "icop"
-    ]
+    ],
+    "cross_source_conflict": false,
+    "conflict_note": ""
   },
   {
     "hijri_year": 1424,
@@ -1806,9 +1956,14 @@
       "v": 1.4332
     },
     "observer_cities": [],
+    "observers": [
+      "Dr. Abdurrazak Ebrahim"
+    ],
     "sources": [
       "icop"
-    ]
+    ],
+    "cross_source_conflict": false,
+    "conflict_note": ""
   },
   {
     "hijri_year": 1424,
@@ -1864,9 +2019,14 @@
       "v": 6.5673
     },
     "observer_cities": [],
+    "observers": [
+      "Dr. Abdurrazak Ebrahim"
+    ],
     "sources": [
       "icop"
-    ]
+    ],
+    "cross_source_conflict": false,
+    "conflict_note": ""
   },
   {
     "hijri_year": 1424,
@@ -1922,9 +2082,14 @@
       "v": 11.0205
     },
     "observer_cities": [],
+    "observers": [
+      "Dr. Abdurrazak Ebrahim"
+    ],
     "sources": [
       "icop"
-    ]
+    ],
+    "cross_source_conflict": false,
+    "conflict_note": ""
   },
   {
     "hijri_year": 1424,
@@ -1984,9 +2149,14 @@
       "Johannesburg",
       "Port Elizabeth"
     ],
+    "observers": [
+      "Dr. Abdurrazak Ebrahim"
+    ],
     "sources": [
       "icop"
-    ]
+    ],
+    "cross_source_conflict": false,
+    "conflict_note": ""
   },
   {
     "hijri_year": 1424,
@@ -2042,9 +2212,14 @@
       "v": -0.4308
     },
     "observer_cities": [],
+    "observers": [
+      "Dr. Abdurrazak Ebrahim"
+    ],
     "sources": [
       "icop"
-    ]
+    ],
+    "cross_source_conflict": false,
+    "conflict_note": ""
   },
   {
     "hijri_year": 1424,
@@ -2100,9 +2275,15 @@
       "v": 11.3346
     },
     "observer_cities": [],
+    "observers": [
+      "Dr. Abdurrazak Ebrahim",
+      "Hashim Salie"
+    ],
     "sources": [
       "icop"
-    ]
+    ],
+    "cross_source_conflict": false,
+    "conflict_note": ""
   },
   {
     "hijri_year": 1424,
@@ -2162,9 +2343,15 @@
       "Cape Town",
       "Port Elizabeth"
     ],
+    "observers": [
+      "Dr. Abdurrazak Ebrahim",
+      "Hashim Salie"
+    ],
     "sources": [
       "icop"
-    ]
+    ],
+    "cross_source_conflict": false,
+    "conflict_note": ""
   },
   {
     "hijri_year": 1425,
@@ -2220,9 +2407,14 @@
       "v": -1.5589
     },
     "observer_cities": [],
+    "observers": [
+      "Dr. Abdurrazak Ebrahim"
+    ],
     "sources": [
       "icop"
-    ]
+    ],
+    "cross_source_conflict": false,
+    "conflict_note": ""
   },
   {
     "hijri_year": 1425,
@@ -2278,9 +2470,14 @@
       "v": 0.3406
     },
     "observer_cities": [],
+    "observers": [
+      "Dr. Abdurrazak Ebrahim"
+    ],
     "sources": [
       "icop"
-    ]
+    ],
+    "cross_source_conflict": false,
+    "conflict_note": ""
   },
   {
     "hijri_year": 1425,
@@ -2339,9 +2536,14 @@
       "Cape Town",
       "Three Anchor Bay"
     ],
+    "observers": [
+      "Dr. Abdurrazak Ebrahim"
+    ],
     "sources": [
       "icop"
-    ]
+    ],
+    "cross_source_conflict": false,
+    "conflict_note": ""
   },
   {
     "hijri_year": 1425,
@@ -2397,9 +2599,14 @@
       "v": -5.7526
     },
     "observer_cities": [],
+    "observers": [
+      "Dr. Abdurrazak Ebrahim"
+    ],
     "sources": [
       "icop"
-    ]
+    ],
+    "cross_source_conflict": false,
+    "conflict_note": ""
   },
   {
     "hijri_year": 1425,
@@ -2455,9 +2662,14 @@
       "v": -2.0296
     },
     "observer_cities": [],
+    "observers": [
+      "Dr. Abdurrazak Ebrahim"
+    ],
     "sources": [
       "icop"
-    ]
+    ],
+    "cross_source_conflict": false,
+    "conflict_note": ""
   },
   {
     "hijri_year": 1425,
@@ -2517,9 +2729,14 @@
       "Signal Hill",
       "Stellenbosch"
     ],
+    "observers": [
+      "Dr. Abdurrazak Ebrahim"
+    ],
     "sources": [
       "icop"
-    ]
+    ],
+    "cross_source_conflict": false,
+    "conflict_note": ""
   },
   {
     "hijri_year": 1425,
@@ -2575,9 +2792,14 @@
       "v": -1.3187
     },
     "observer_cities": [],
+    "observers": [
+      "Dr. Abdurrazak Ebrahim"
+    ],
     "sources": [
       "icop"
-    ]
+    ],
+    "cross_source_conflict": false,
+    "conflict_note": ""
   },
   {
     "hijri_year": 1425,
@@ -2635,9 +2857,14 @@
     "observer_cities": [
       "Cape Town"
     ],
+    "observers": [
+      "Dr. Abdurrazak Ebrahim"
+    ],
     "sources": [
       "icop"
-    ]
+    ],
+    "cross_source_conflict": false,
+    "conflict_note": ""
   },
   {
     "hijri_year": 1425,
@@ -2693,9 +2920,14 @@
       "v": -0.4121
     },
     "observer_cities": [],
+    "observers": [
+      "Dr. Abdurrazak Ebrahim"
+    ],
     "sources": [
       "icop"
-    ]
+    ],
+    "cross_source_conflict": false,
+    "conflict_note": ""
   },
   {
     "hijri_year": 1426,
@@ -2751,9 +2983,14 @@
       "v": -1.0124
     },
     "observer_cities": [],
+    "observers": [
+      "Dr. Abdurrazak Ebrahim"
+    ],
     "sources": [
       "icop"
-    ]
+    ],
+    "cross_source_conflict": false,
+    "conflict_note": ""
   },
   {
     "hijri_year": 1426,
@@ -2812,9 +3049,14 @@
       "Signal Hill",
       "Stellenbosch"
     ],
+    "observers": [
+      "Dr. Abdurrazak Ebrahim"
+    ],
     "sources": [
       "icop"
-    ]
+    ],
+    "cross_source_conflict": false,
+    "conflict_note": ""
   },
   {
     "hijri_year": 1426,
@@ -2873,9 +3115,14 @@
       "Cape Town",
       "Signal Hill"
     ],
+    "observers": [
+      "Dr. Abdurrazak Ebrahim"
+    ],
     "sources": [
       "icop"
-    ]
+    ],
+    "cross_source_conflict": false,
+    "conflict_note": ""
   },
   {
     "hijri_year": 1426,
@@ -2933,9 +3180,14 @@
     "observer_cities": [
       "Cape Town"
     ],
+    "observers": [
+      "Dr. Abdurrazak Ebrahim"
+    ],
     "sources": [
       "icop"
-    ]
+    ],
+    "cross_source_conflict": false,
+    "conflict_note": ""
   },
   {
     "hijri_year": 1426,
@@ -2993,9 +3245,14 @@
     "observer_cities": [
       "Cape Town"
     ],
+    "observers": [
+      "Dr. Abdurrazak Ebrahim"
+    ],
     "sources": [
       "icop"
-    ]
+    ],
+    "cross_source_conflict": false,
+    "conflict_note": ""
   },
   {
     "hijri_year": 1426,
@@ -3053,9 +3310,15 @@
     "observer_cities": [
       "Cape Town"
     ],
+    "observers": [
+      "Hashim Salie",
+      "Dr. Abdurrazak Ebrahim"
+    ],
     "sources": [
       "icop"
-    ]
+    ],
+    "cross_source_conflict": false,
+    "conflict_note": ""
   },
   {
     "hijri_year": 1426,
@@ -3114,9 +3377,14 @@
       "Cape Town",
       "Three Anchor Bay"
     ],
+    "observers": [
+      "Dr. Abdurrazak Ebrahim"
+    ],
     "sources": [
       "icop"
-    ]
+    ],
+    "cross_source_conflict": false,
+    "conflict_note": ""
   },
   {
     "hijri_year": 1426,
@@ -3174,9 +3442,14 @@
     "observer_cities": [
       "Cape Town"
     ],
+    "observers": [
+      "Dr. Abdurrazak Ebrahim"
+    ],
     "sources": [
       "icop"
-    ]
+    ],
+    "cross_source_conflict": false,
+    "conflict_note": ""
   },
   {
     "hijri_year": 1426,
@@ -3235,9 +3508,14 @@
       "Bakoven",
       "Cape Town"
     ],
+    "observers": [
+      "Dr. Abdurrazak Ebrahim"
+    ],
     "sources": [
       "icop"
-    ]
+    ],
+    "cross_source_conflict": false,
+    "conflict_note": ""
   },
   {
     "hijri_year": 1427,
@@ -3295,9 +3573,14 @@
     "observer_cities": [
       "Cape Town"
     ],
+    "observers": [
+      "Dr. Abdurrazak Ebrahim"
+    ],
     "sources": [
       "icop"
-    ]
+    ],
+    "cross_source_conflict": false,
+    "conflict_note": ""
   },
   {
     "hijri_year": 1427,
@@ -3355,9 +3638,14 @@
     "observer_cities": [
       "Cape Town"
     ],
+    "observers": [
+      "Dr. Abdurrazak Ebrahim"
+    ],
     "sources": [
       "icop"
-    ]
+    ],
+    "cross_source_conflict": false,
+    "conflict_note": ""
   },
   {
     "hijri_year": 1427,
@@ -3415,9 +3703,14 @@
     "observer_cities": [
       "Cape Town"
     ],
+    "observers": [
+      "Dr. Abdurrazak Ebrahim"
+    ],
     "sources": [
       "icop"
-    ]
+    ],
+    "cross_source_conflict": false,
+    "conflict_note": ""
   },
   {
     "hijri_year": 1427,
@@ -3473,9 +3766,14 @@
       "v": 1.7477
     },
     "observer_cities": [],
+    "observers": [
+      "Dr. Abdurrazak Ebrahim"
+    ],
     "sources": [
       "icop"
-    ]
+    ],
+    "cross_source_conflict": false,
+    "conflict_note": ""
   },
   {
     "hijri_year": 1427,
@@ -3534,9 +3832,14 @@
       "Cape Town",
       "Pietermaritzburg"
     ],
+    "observers": [
+      "Dr. Abdurrazak Ebrahim"
+    ],
     "sources": [
       "icop"
-    ]
+    ],
+    "cross_source_conflict": false,
+    "conflict_note": ""
   },
   {
     "hijri_year": 1427,
@@ -3594,9 +3897,14 @@
     "observer_cities": [
       "Cape Town"
     ],
+    "observers": [
+      "Dr. Abdurrazak Ebrahim"
+    ],
     "sources": [
       "icop"
-    ]
+    ],
+    "cross_source_conflict": false,
+    "conflict_note": ""
   },
   {
     "hijri_year": 1427,
@@ -3654,9 +3962,14 @@
     "observer_cities": [
       "Cape Town"
     ],
+    "observers": [
+      "Dr. Abdurrazak Ebrahim"
+    ],
     "sources": [
       "icop"
-    ]
+    ],
+    "cross_source_conflict": false,
+    "conflict_note": ""
   },
   {
     "hijri_year": 1427,
@@ -3712,9 +4025,14 @@
       "v": -2.0599
     },
     "observer_cities": [],
+    "observers": [
+      "Dr. Abdurrazak Ebrahim"
+    ],
     "sources": [
       "icop"
-    ]
+    ],
+    "cross_source_conflict": false,
+    "conflict_note": ""
   },
   {
     "hijri_year": 1427,
@@ -3773,9 +4091,14 @@
       "Signal Hill",
       "Stellenbosch"
     ],
+    "observers": [
+      "Dr. Abdurrazak Ebrahim"
+    ],
     "sources": [
       "icop"
-    ]
+    ],
+    "cross_source_conflict": false,
+    "conflict_note": ""
   },
   {
     "hijri_year": 1427,
@@ -3831,9 +4154,14 @@
       "v": -3.8086
     },
     "observer_cities": [],
+    "observers": [
+      "Dr. Abdurrazak Ebrahim"
+    ],
     "sources": [
       "icop"
-    ]
+    ],
+    "cross_source_conflict": false,
+    "conflict_note": ""
   },
   {
     "hijri_year": 1428,
@@ -3889,9 +4217,14 @@
       "v": 0.0366
     },
     "observer_cities": [],
+    "observers": [
+      "Dr. Abdurrazak Ebrahim"
+    ],
     "sources": [
       "icop"
-    ]
+    ],
+    "cross_source_conflict": false,
+    "conflict_note": ""
   },
   {
     "hijri_year": 1428,
@@ -3947,9 +4280,14 @@
       "v": 3.4824
     },
     "observer_cities": [],
+    "observers": [
+      "Dr. Abdurrazak Ebrahim"
+    ],
     "sources": [
       "icop"
-    ]
+    ],
+    "cross_source_conflict": false,
+    "conflict_note": ""
   },
   {
     "hijri_year": 1428,
@@ -4005,9 +4343,14 @@
       "v": 9.4262
     },
     "observer_cities": [],
+    "observers": [
+      "Dr. Abdurrazak Ebrahim"
+    ],
     "sources": [
       "icop"
-    ]
+    ],
+    "cross_source_conflict": false,
+    "conflict_note": ""
   },
   {
     "hijri_year": 1428,
@@ -4063,9 +4406,14 @@
       "v": 3.1873
     },
     "observer_cities": [],
+    "observers": [
+      "Dr. Abdurrazak Ebrahim"
+    ],
     "sources": [
       "icop"
-    ]
+    ],
+    "cross_source_conflict": false,
+    "conflict_note": ""
   },
   {
     "hijri_year": 1428,
@@ -4121,9 +4469,14 @@
       "v": 0.652
     },
     "observer_cities": [],
+    "observers": [
+      "Dr. Abdurrazak Ebrahim"
+    ],
     "sources": [
       "icop"
-    ]
+    ],
+    "cross_source_conflict": false,
+    "conflict_note": ""
   },
   {
     "hijri_year": 1428,
@@ -4183,9 +4536,14 @@
       "Johannesburg",
       "Rustenburg"
     ],
+    "observers": [
+      "Dr. Abdurrazak Ebrahim"
+    ],
     "sources": [
       "icop"
-    ]
+    ],
+    "cross_source_conflict": false,
+    "conflict_note": ""
   },
   {
     "hijri_year": 1428,
@@ -4241,9 +4599,14 @@
       "v": -2.0574
     },
     "observer_cities": [],
+    "observers": [
+      "Dr. Abdurrazak Ebrahim"
+    ],
     "sources": [
       "icop"
-    ]
+    ],
+    "cross_source_conflict": false,
+    "conflict_note": ""
   },
   {
     "hijri_year": 1428,
@@ -4299,9 +4662,14 @@
       "v": 2.0457
     },
     "observer_cities": [],
+    "observers": [
+      "Dr. Abdurrazak Ebrahim"
+    ],
     "sources": [
       "icop"
-    ]
+    ],
+    "cross_source_conflict": false,
+    "conflict_note": ""
   },
   {
     "hijri_year": 1428,
@@ -4359,9 +4727,14 @@
     "observer_cities": [
       "Cape Town"
     ],
+    "observers": [
+      "Dr. Abdurrazak Ebrahim"
+    ],
     "sources": [
       "icop"
-    ]
+    ],
+    "cross_source_conflict": false,
+    "conflict_note": ""
   },
   {
     "hijri_year": 1429,
@@ -4419,9 +4792,14 @@
     "observer_cities": [
       "Cape Town"
     ],
+    "observers": [
+      "Dr. Abdurrazak Ebrahim"
+    ],
     "sources": [
       "icop"
-    ]
+    ],
+    "cross_source_conflict": false,
+    "conflict_note": ""
   },
   {
     "hijri_year": 1429,
@@ -4477,9 +4855,14 @@
       "v": 0.9196
     },
     "observer_cities": [],
+    "observers": [
+      "Dr. Abdurrazak Ebrahim"
+    ],
     "sources": [
       "icop"
-    ]
+    ],
+    "cross_source_conflict": false,
+    "conflict_note": ""
   },
   {
     "hijri_year": 1429,
@@ -4537,9 +4920,14 @@
     "observer_cities": [
       "Cape Town"
     ],
+    "observers": [
+      "Dr. Abdurrazak Ebrahim"
+    ],
     "sources": [
       "icop"
-    ]
+    ],
+    "cross_source_conflict": false,
+    "conflict_note": ""
   },
   {
     "hijri_year": 1429,
@@ -4595,9 +4983,14 @@
       "v": 11.4248
     },
     "observer_cities": [],
+    "observers": [
+      "Dr. Abdurrazak Ebrahim"
+    ],
     "sources": [
       "icop"
-    ]
+    ],
+    "cross_source_conflict": false,
+    "conflict_note": ""
   },
   {
     "hijri_year": 1429,
@@ -4659,9 +5052,15 @@
       "Pretoria",
       "Signal Hill"
     ],
+    "observers": [
+      "Molvi Ashraf Dockrat",
+      "Dr. Abdurrazak Ebrahim"
+    ],
     "sources": [
       "icop"
-    ]
+    ],
+    "cross_source_conflict": false,
+    "conflict_note": ""
   },
   {
     "hijri_year": 1429,
@@ -4720,9 +5119,14 @@
       "Cape Town",
       "Signal Hill"
     ],
+    "observers": [
+      "Dr. Abdurrazak Ebrahim"
+    ],
     "sources": [
       "icop"
-    ]
+    ],
+    "cross_source_conflict": false,
+    "conflict_note": ""
   },
   {
     "hijri_year": 1429,
@@ -4780,9 +5184,14 @@
     "observer_cities": [
       "Cape Town"
     ],
+    "observers": [
+      "Dr. Abdurrazak Ebrahim"
+    ],
     "sources": [
       "icop"
-    ]
+    ],
+    "cross_source_conflict": false,
+    "conflict_note": ""
   },
   {
     "hijri_year": 1429,
@@ -4838,9 +5247,14 @@
       "v": 5.1925
     },
     "observer_cities": [],
+    "observers": [
+      "Dr. Abdurrazak Ebrahim"
+    ],
     "sources": [
       "icop"
-    ]
+    ],
+    "cross_source_conflict": false,
+    "conflict_note": ""
   },
   {
     "hijri_year": 1430,
@@ -4896,9 +5310,14 @@
       "v": -5.1404
     },
     "observer_cities": [],
+    "observers": [
+      "Dr. Abdurrazak Ebrahim"
+    ],
     "sources": [
       "icop"
-    ]
+    ],
+    "cross_source_conflict": false,
+    "conflict_note": ""
   },
   {
     "hijri_year": 1430,
@@ -4954,9 +5373,14 @@
       "v": -5.1696
     },
     "observer_cities": [],
+    "observers": [
+      "Dr. Abdurrazak Ebrahim"
+    ],
     "sources": [
       "icop"
-    ]
+    ],
+    "cross_source_conflict": false,
+    "conflict_note": ""
   },
   {
     "hijri_year": 1430,
@@ -5012,9 +5436,14 @@
       "v": 5.2163
     },
     "observer_cities": [],
+    "observers": [
+      "Dr. Abdurrazak Ebrahim"
+    ],
     "sources": [
       "icop"
-    ]
+    ],
+    "cross_source_conflict": false,
+    "conflict_note": ""
   },
   {
     "hijri_year": 1430,
@@ -5073,9 +5502,14 @@
       "Cape Town",
       "Johannesburg"
     ],
+    "observers": [
+      "Dr. Abdurrazak Ebrahim"
+    ],
     "sources": [
       "icop"
-    ]
+    ],
+    "cross_source_conflict": false,
+    "conflict_note": ""
   },
   {
     "hijri_year": 1430,
@@ -5131,9 +5565,14 @@
       "v": 0.0378
     },
     "observer_cities": [],
+    "observers": [
+      "Dr. Abdurrazak Ebrahim"
+    ],
     "sources": [
       "icop"
-    ]
+    ],
+    "cross_source_conflict": false,
+    "conflict_note": ""
   },
   {
     "hijri_year": 1430,
@@ -5192,10 +5631,16 @@
       "Cape Town",
       "Durban"
     ],
+    "observers": [
+      "Rashid Motala",
+      "Dr. Abdurrazak Ebrahim"
+    ],
     "sources": [
       "mcw",
       "icop"
-    ]
+    ],
+    "cross_source_conflict": false,
+    "conflict_note": ""
   },
   {
     "hijri_year": 1430,
@@ -5254,9 +5699,15 @@
       "Cape Town",
       "Durban"
     ],
+    "observers": [
+      "Rashid Motala",
+      "Dr. Abdurrazak Ebrahim"
+    ],
     "sources": [
       "mcw"
-    ]
+    ],
+    "cross_source_conflict": false,
+    "conflict_note": ""
   },
   {
     "hijri_year": 1430,
@@ -5317,10 +5768,15 @@
       "Durban",
       "Signal Hill"
     ],
+    "observers": [
+      "Dr. Abdurrazak Ebrahim"
+    ],
     "sources": [
       "mcw",
       "icop"
-    ]
+    ],
+    "cross_source_conflict": false,
+    "conflict_note": ""
   },
   {
     "hijri_year": 1431,
@@ -5378,9 +5834,14 @@
     "observer_cities": [
       "Cape Town"
     ],
+    "observers": [
+      "Dr. Abdurrazak Ebrahim"
+    ],
     "sources": [
       "icop"
-    ]
+    ],
+    "cross_source_conflict": false,
+    "conflict_note": ""
   },
   {
     "hijri_year": 1431,
@@ -5439,10 +5900,16 @@
       "Cape Town",
       "Durban"
     ],
+    "observers": [
+      "Rashid Motala",
+      "Dr. Abdurrazak Ebrahim"
+    ],
     "sources": [
       "mcw",
       "icop"
-    ]
+    ],
+    "cross_source_conflict": false,
+    "conflict_note": ""
   },
   {
     "hijri_year": 1431,
@@ -5501,10 +5968,16 @@
       "Cape Town",
       "Durban"
     ],
+    "observers": [
+      "Rashid Motala",
+      "Dr. Abdurrazak Ebrahim"
+    ],
     "sources": [
       "mcw",
       "icop"
-    ]
+    ],
+    "cross_source_conflict": false,
+    "conflict_note": ""
   },
   {
     "hijri_year": 1431,
@@ -5563,10 +6036,16 @@
       "Cape Town",
       "Durban"
     ],
+    "observers": [
+      "Rashid Motala",
+      "Dr. Abdurrazak Ebrahim"
+    ],
     "sources": [
       "mcw",
       "icop"
-    ]
+    ],
+    "cross_source_conflict": false,
+    "conflict_note": ""
   },
   {
     "hijri_year": 1431,
@@ -5626,10 +6105,16 @@
       "Durban",
       "Johannesburg"
     ],
+    "observers": [
+      "Rashid Motala",
+      "Dr. Abdurrazak Ebrahim"
+    ],
     "sources": [
       "mcw",
       "icop"
-    ]
+    ],
+    "cross_source_conflict": false,
+    "conflict_note": ""
   },
   {
     "hijri_year": 1431,
@@ -5688,10 +6173,16 @@
       "Cape Town",
       "Durban"
     ],
+    "observers": [
+      "Rashid Motala",
+      "Dr. Abdurrazak Ebrahim"
+    ],
     "sources": [
       "mcw",
       "icop"
-    ]
+    ],
+    "cross_source_conflict": false,
+    "conflict_note": ""
   },
   {
     "hijri_year": 1431,
@@ -5751,10 +6242,16 @@
       "Durban",
       "Johannesburg"
     ],
+    "observers": [
+      "Rashid Motala",
+      "Dr. Abdurrazak Ebrahim"
+    ],
     "sources": [
       "mcw",
       "icop"
-    ]
+    ],
+    "cross_source_conflict": false,
+    "conflict_note": ""
   },
   {
     "hijri_year": 1431,
@@ -5816,10 +6313,15 @@
       "Signal Hill",
       "Three Anchor Bay"
     ],
+    "observers": [
+      "Dr. Abdurrazak Ebrahim"
+    ],
     "sources": [
       "mcw",
       "icop"
-    ]
+    ],
+    "cross_source_conflict": false,
+    "conflict_note": ""
   },
   {
     "hijri_year": 1431,
@@ -5878,10 +6380,16 @@
       "Cape Town",
       "Durban"
     ],
+    "observers": [
+      "Rashid Motala",
+      "Dr. Abdurrazak Ebrahim"
+    ],
     "sources": [
       "mcw",
       "icop"
-    ]
+    ],
+    "cross_source_conflict": false,
+    "conflict_note": ""
   },
   {
     "hijri_year": 1431,
@@ -5941,10 +6449,16 @@
       "Durban",
       "Pietermaritzburg"
     ],
+    "observers": [
+      "Rashid Motala",
+      "Dr. Abdurrazak Ebrahim"
+    ],
     "sources": [
       "mcw",
       "icop"
-    ]
+    ],
+    "cross_source_conflict": false,
+    "conflict_note": ""
   },
   {
     "hijri_year": 1431,
@@ -6005,10 +6519,16 @@
       "Johannesburg",
       "Signal Hill"
     ],
+    "observers": [
+      "Rashid Motala",
+      "Dr. Abdurrazak Ebrahim"
+    ],
     "sources": [
       "mcw",
       "icop"
-    ]
+    ],
+    "cross_source_conflict": false,
+    "conflict_note": ""
   },
   {
     "hijri_year": 1431,
@@ -6067,10 +6587,16 @@
       "Cape Town",
       "Durban"
     ],
+    "observers": [
+      "Rashid Motala",
+      "Dr. Abdurrazak Ebrahim"
+    ],
     "sources": [
       "mcw",
       "icop"
-    ]
+    ],
+    "cross_source_conflict": false,
+    "conflict_note": ""
   },
   {
     "hijri_year": 1432,
@@ -6128,9 +6654,14 @@
     "observer_cities": [
       "Cape Town"
     ],
+    "observers": [
+      "Dr. Abdurrazak Ebrahim"
+    ],
     "sources": [
       "icop"
-    ]
+    ],
+    "cross_source_conflict": false,
+    "conflict_note": ""
   },
   {
     "hijri_year": 1432,
@@ -6189,10 +6720,15 @@
       "Cape Town",
       "Durban"
     ],
+    "observers": [
+      "Dr. Abdurrazak Ebrahim"
+    ],
     "sources": [
       "mcw",
       "icop"
-    ]
+    ],
+    "cross_source_conflict": false,
+    "conflict_note": ""
   },
   {
     "hijri_year": 1432,
@@ -6251,10 +6787,15 @@
       "Cape Town",
       "Durban"
     ],
+    "observers": [
+      "Dr. Abdurrazak Ebrahim"
+    ],
     "sources": [
       "mcw",
       "icop"
-    ]
+    ],
+    "cross_source_conflict": false,
+    "conflict_note": ""
   },
   {
     "hijri_year": 1432,
@@ -6313,10 +6854,15 @@
       "Cape Town",
       "Durban"
     ],
+    "observers": [
+      "Dr. Abdurrazak Ebrahim"
+    ],
     "sources": [
       "mcw",
       "icop"
-    ]
+    ],
+    "cross_source_conflict": false,
+    "conflict_note": ""
   },
   {
     "hijri_year": 1432,
@@ -6375,10 +6921,16 @@
       "Cape Town",
       "Durban"
     ],
+    "observers": [
+      "Rashid Motala",
+      "Dr. Abdurrazak Ebrahim"
+    ],
     "sources": [
       "mcw",
       "icop"
-    ]
+    ],
+    "cross_source_conflict": false,
+    "conflict_note": ""
   },
   {
     "hijri_year": 1432,
@@ -6436,10 +6988,16 @@
     "observer_cities": [
       "Cape Town"
     ],
+    "observers": [
+      "Rashid Motala",
+      "Dr. Abdurrazak Ebrahim"
+    ],
     "sources": [
       "mcw",
       "icop"
-    ]
+    ],
+    "cross_source_conflict": false,
+    "conflict_note": ""
   },
   {
     "hijri_year": 1432,
@@ -6498,10 +7056,16 @@
       "Cape Town",
       "Durban"
     ],
+    "observers": [
+      "Rashid Motala",
+      "Dr. Abdurrazak Ebrahim"
+    ],
     "sources": [
       "mcw",
       "icop"
-    ]
+    ],
+    "cross_source_conflict": false,
+    "conflict_note": ""
   },
   {
     "hijri_year": 1432,
@@ -6560,10 +7124,16 @@
       "Cape Town",
       "Durban"
     ],
+    "observers": [
+      "Rashid Motala",
+      "Dr. Abdurrazak Ebrahim"
+    ],
     "sources": [
       "mcw",
       "icop"
-    ]
+    ],
+    "cross_source_conflict": false,
+    "conflict_note": ""
   },
   {
     "hijri_year": 1432,
@@ -6622,10 +7192,16 @@
       "Cape Town",
       "Durban"
     ],
+    "observers": [
+      "Rashid Motala",
+      "Dr. Abdurrazak Ebrahim"
+    ],
     "sources": [
       "mcw",
       "icop"
-    ]
+    ],
+    "cross_source_conflict": false,
+    "conflict_note": ""
   },
   {
     "hijri_year": 1432,
@@ -6685,10 +7261,15 @@
       "Durban",
       "Three Anchor Bay"
     ],
+    "observers": [
+      "Dr. Abdurrazak Ebrahim"
+    ],
     "sources": [
       "mcw",
       "icop"
-    ]
+    ],
+    "cross_source_conflict": false,
+    "conflict_note": ""
   },
   {
     "hijri_year": 1432,
@@ -6746,9 +7327,14 @@
     "observer_cities": [
       "Cape Town"
     ],
+    "observers": [
+      "Dr. Abdurrazak Ebrahim"
+    ],
     "sources": [
       "icop"
-    ]
+    ],
+    "cross_source_conflict": false,
+    "conflict_note": ""
   },
   {
     "hijri_year": 1432,
@@ -6807,10 +7393,16 @@
       "Cape Town",
       "Johannesburg"
     ],
+    "observers": [
+      "Rashid Motala",
+      "Dr. Abdurrazak Ebrahim"
+    ],
     "sources": [
       "mcw",
       "icop"
-    ]
+    ],
+    "cross_source_conflict": false,
+    "conflict_note": ""
   },
   {
     "hijri_year": 1433,
@@ -6869,10 +7461,16 @@
       "Cape Town",
       "Durban"
     ],
+    "observers": [
+      "Rashid Motala",
+      "Dr. Abdurrazak Ebrahim"
+    ],
     "sources": [
       "mcw",
       "icop"
-    ]
+    ],
+    "cross_source_conflict": false,
+    "conflict_note": ""
   },
   {
     "hijri_year": 1433,
@@ -6932,10 +7530,16 @@
       "Durban",
       "Signal Hill"
     ],
+    "observers": [
+      "Rashid Motala",
+      "Dr. Abdurrazak Ebrahim"
+    ],
     "sources": [
       "mcw",
       "icop"
-    ]
+    ],
+    "cross_source_conflict": false,
+    "conflict_note": ""
   },
   {
     "hijri_year": 1433,
@@ -6994,10 +7598,16 @@
       "Cape Town",
       "Durban"
     ],
+    "observers": [
+      "Rashid Motala",
+      "Dr. Abdurrazak Ebrahim"
+    ],
     "sources": [
       "mcw",
       "icop"
-    ]
+    ],
+    "cross_source_conflict": true,
+    "conflict_note": "sighted mismatch: mcw=False, icop=True | date mismatch: mcw=2012-01-26, icop=2012-01-25"
   },
   {
     "hijri_year": 1433,
@@ -7057,10 +7667,16 @@
       "Durban",
       "Johannesburg"
     ],
+    "observers": [
+      "Rashid Motala",
+      "Dr. Abdurrazak Ebrahim"
+    ],
     "sources": [
       "mcw",
       "icop"
-    ]
+    ],
+    "cross_source_conflict": false,
+    "conflict_note": ""
   },
   {
     "hijri_year": 1433,
@@ -7118,9 +7734,14 @@
     "observer_cities": [
       "Durban"
     ],
+    "observers": [
+      "Rashid Motala"
+    ],
     "sources": [
       "mcw"
-    ]
+    ],
+    "cross_source_conflict": false,
+    "conflict_note": ""
   },
   {
     "hijri_year": 1433,
@@ -7181,10 +7802,15 @@
       "Johannesburg",
       "Rustenburg"
     ],
+    "observers": [
+      "Dr. Abdurrazak Ebrahim"
+    ],
     "sources": [
       "mcw",
       "icop"
-    ]
+    ],
+    "cross_source_conflict": false,
+    "conflict_note": ""
   },
   {
     "hijri_year": 1433,
@@ -7243,10 +7869,16 @@
       "Cape Town",
       "Durban"
     ],
+    "observers": [
+      "Rashid Motala",
+      "Dr. Abdurrazak Ebrahim"
+    ],
     "sources": [
       "mcw",
       "icop"
-    ]
+    ],
+    "cross_source_conflict": false,
+    "conflict_note": ""
   },
   {
     "hijri_year": 1433,
@@ -7306,10 +7938,15 @@
       "Durban",
       "Signal Hill"
     ],
+    "observers": [
+      "Dr. Abdurrazak Ebrahim"
+    ],
     "sources": [
       "mcw",
       "icop"
-    ]
+    ],
+    "cross_source_conflict": false,
+    "conflict_note": ""
   },
   {
     "hijri_year": 1433,
@@ -7367,10 +8004,16 @@
     "observer_cities": [
       "Cape Town"
     ],
+    "observers": [
+      "Ammar Tahir",
+      "Dr. Abdurrazak Ebrahim"
+    ],
     "sources": [
       "mcw",
       "icop"
-    ]
+    ],
+    "cross_source_conflict": false,
+    "conflict_note": ""
   },
   {
     "hijri_year": 1433,
@@ -7428,10 +8071,15 @@
     "observer_cities": [
       "Cape Town"
     ],
+    "observers": [
+      "Dr. Abdurrazak Ebrahim"
+    ],
     "sources": [
       "mcw",
       "icop"
-    ]
+    ],
+    "cross_source_conflict": false,
+    "conflict_note": ""
   },
   {
     "hijri_year": 1433,
@@ -7490,10 +8138,15 @@
       "Cape Town",
       "Durban"
     ],
+    "observers": [
+      "Dr. Abdurrazak Ebrahim"
+    ],
     "sources": [
       "mcw",
       "icop"
-    ]
+    ],
+    "cross_source_conflict": false,
+    "conflict_note": ""
   },
   {
     "hijri_year": 1433,
@@ -7552,10 +8205,16 @@
       "Cape Town",
       "Durban"
     ],
+    "observers": [
+      "Rashid Motala",
+      "Dr. Abdurrazak Ebrahim"
+    ],
     "sources": [
       "mcw",
       "icop"
-    ]
+    ],
+    "cross_source_conflict": false,
+    "conflict_note": ""
   },
   {
     "hijri_year": 1434,
@@ -7614,10 +8273,15 @@
       "Cape Town",
       "Durban"
     ],
+    "observers": [
+      "Dr. Abdurrazak Ebrahim"
+    ],
     "sources": [
       "mcw",
       "icop"
-    ]
+    ],
+    "cross_source_conflict": false,
+    "conflict_note": ""
   },
   {
     "hijri_year": 1434,
@@ -7676,10 +8340,16 @@
       "Cape Town",
       "Durban"
     ],
+    "observers": [
+      "Rashid Motala",
+      "Dr. Abdurrazak Ebrahim"
+    ],
     "sources": [
       "mcw",
       "icop"
-    ]
+    ],
+    "cross_source_conflict": false,
+    "conflict_note": ""
   },
   {
     "hijri_year": 1434,
@@ -7738,10 +8408,16 @@
       "Cape Town",
       "Durban"
     ],
+    "observers": [
+      "Rashid Motala",
+      "Dr. Abdurrazak Ebrahim"
+    ],
     "sources": [
       "mcw",
       "icop"
-    ]
+    ],
+    "cross_source_conflict": false,
+    "conflict_note": ""
   },
   {
     "hijri_year": 1434,
@@ -7800,10 +8476,16 @@
       "Cape Town",
       "Durban"
     ],
+    "observers": [
+      "Rashid Motala",
+      "Dr. Abdurrazak Ebrahim"
+    ],
     "sources": [
       "mcw",
       "icop"
-    ]
+    ],
+    "cross_source_conflict": false,
+    "conflict_note": ""
   },
   {
     "hijri_year": 1434,
@@ -7862,10 +8544,16 @@
       "Cape Town",
       "Durban"
     ],
+    "observers": [
+      "Rashid Motala",
+      "Dr. Abdurrazak Ebrahim"
+    ],
     "sources": [
       "mcw",
       "icop"
-    ]
+    ],
+    "cross_source_conflict": false,
+    "conflict_note": ""
   },
   {
     "hijri_year": 1434,
@@ -7924,10 +8612,16 @@
       "Cape Town",
       "Durban"
     ],
+    "observers": [
+      "Rashid Motala",
+      "Dr. Abdurrazak Ebrahim"
+    ],
     "sources": [
       "mcw",
       "icop"
-    ]
+    ],
+    "cross_source_conflict": false,
+    "conflict_note": ""
   },
   {
     "hijri_year": 1434,
@@ -7986,10 +8680,16 @@
       "Cape Town",
       "Durban"
     ],
+    "observers": [
+      "Rashid Motala",
+      "Dr. Abdurrazak Ebrahim"
+    ],
     "sources": [
       "mcw",
       "icop"
-    ]
+    ],
+    "cross_source_conflict": false,
+    "conflict_note": ""
   },
   {
     "hijri_year": 1434,
@@ -8049,10 +8749,16 @@
       "Durban",
       "Johannesburg"
     ],
+    "observers": [
+      "Rashid Motala",
+      "Dr. Abdurrazak Ebrahim"
+    ],
     "sources": [
       "mcw",
       "icop"
-    ]
+    ],
+    "cross_source_conflict": false,
+    "conflict_note": ""
   },
   {
     "hijri_year": 1434,
@@ -8111,10 +8817,15 @@
       "Cape Town",
       "Durban"
     ],
+    "observers": [
+      "Dr. Abdurrazak Ebrahim"
+    ],
     "sources": [
       "mcw",
       "icop"
-    ]
+    ],
+    "cross_source_conflict": false,
+    "conflict_note": ""
   },
   {
     "hijri_year": 1434,
@@ -8174,10 +8885,16 @@
       "Durban",
       "Witbank"
     ],
+    "observers": [
+      "Shakil Vayani",
+      "Dr. Abdurrazak Ebrahim"
+    ],
     "sources": [
       "mcw",
       "icop"
-    ]
+    ],
+    "cross_source_conflict": false,
+    "conflict_note": ""
   },
   {
     "hijri_year": 1434,
@@ -8236,10 +8953,15 @@
       "Cape Town",
       "Durban"
     ],
+    "observers": [
+      "Dr. Abdurrazak Ebrahim"
+    ],
     "sources": [
       "mcw",
       "icop"
-    ]
+    ],
+    "cross_source_conflict": false,
+    "conflict_note": ""
   },
   {
     "hijri_year": 1434,
@@ -8298,10 +9020,16 @@
       "Cape Town",
       "Durban"
     ],
+    "observers": [
+      "Rashid Motala",
+      "Hashim Salie"
+    ],
     "sources": [
       "mcw",
       "icop"
-    ]
+    ],
+    "cross_source_conflict": false,
+    "conflict_note": ""
   },
   {
     "hijri_year": 1435,
@@ -8359,9 +9087,14 @@
     "observer_cities": [
       "Durban"
     ],
+    "observers": [
+      "Rashid Motala"
+    ],
     "sources": [
       "mcw"
-    ]
+    ],
+    "cross_source_conflict": false,
+    "conflict_note": ""
   },
   {
     "hijri_year": 1435,
@@ -8419,10 +9152,16 @@
     "observer_cities": [
       "Durban"
     ],
+    "observers": [
+      "Rashid Motala",
+      "Dr. Abdurrazak Ebrahim"
+    ],
     "sources": [
       "mcw",
       "icop"
-    ]
+    ],
+    "cross_source_conflict": false,
+    "conflict_note": ""
   },
   {
     "hijri_year": 1435,
@@ -8482,10 +9221,16 @@
       "Durban",
       "Johannesburg"
     ],
+    "observers": [
+      "Rashid Motala",
+      "Dr. Abdurrazak Ebrahim"
+    ],
     "sources": [
       "mcw",
       "icop"
-    ]
+    ],
+    "cross_source_conflict": false,
+    "conflict_note": ""
   },
   {
     "hijri_year": 1435,
@@ -8544,10 +9289,16 @@
       "Cape Town",
       "Durban"
     ],
+    "observers": [
+      "Rashid Motala",
+      "Dr. Abdurrazak Ebrahim"
+    ],
     "sources": [
       "mcw",
       "icop"
-    ]
+    ],
+    "cross_source_conflict": false,
+    "conflict_note": ""
   },
   {
     "hijri_year": 1435,
@@ -8606,9 +9357,14 @@
       "Durban",
       "Port Elizabeth"
     ],
+    "observers": [
+      "Rashid Motala"
+    ],
     "sources": [
       "mcw"
-    ]
+    ],
+    "cross_source_conflict": false,
+    "conflict_note": ""
   },
   {
     "hijri_year": 1435,
@@ -8666,9 +9422,14 @@
     "observer_cities": [
       "Durban"
     ],
+    "observers": [
+      "Rashid Motala"
+    ],
     "sources": [
       "mcw"
-    ]
+    ],
+    "cross_source_conflict": false,
+    "conflict_note": ""
   },
   {
     "hijri_year": 1435,
@@ -8728,9 +9489,14 @@
       "Johannesburg",
       "Port Elizabeth"
     ],
+    "observers": [
+      "Rashid Motala"
+    ],
     "sources": [
       "mcw"
-    ]
+    ],
+    "cross_source_conflict": false,
+    "conflict_note": ""
   },
   {
     "hijri_year": 1435,
@@ -8790,10 +9556,16 @@
       "Durban",
       "Witbank"
     ],
+    "observers": [
+      "Rashid Motala",
+      "Dr. Abdurrazak Ebrahim"
+    ],
     "sources": [
       "mcw",
       "icop"
-    ]
+    ],
+    "cross_source_conflict": false,
+    "conflict_note": ""
   },
   {
     "hijri_year": 1435,
@@ -8854,10 +9626,16 @@
       "Johannesburg",
       "Lagoon Beach"
     ],
+    "observers": [
+      "Abdullah Salie",
+      "Dr. Abdurrazak Ebrahim"
+    ],
     "sources": [
       "mcw",
       "icop"
-    ]
+    ],
+    "cross_source_conflict": false,
+    "conflict_note": ""
   },
   {
     "hijri_year": 1435,
@@ -8918,9 +9696,14 @@
       "Johannesburg",
       "Lagoon Beach"
     ],
+    "observers": [
+      "Husain Sayanvala"
+    ],
     "sources": [
       "mcw"
-    ]
+    ],
+    "cross_source_conflict": false,
+    "conflict_note": ""
   },
   {
     "hijri_year": 1435,
@@ -8976,9 +9759,12 @@
       "v": -6.6385
     },
     "observer_cities": [],
+    "observers": [],
     "sources": [
       "mcw"
-    ]
+    ],
+    "cross_source_conflict": false,
+    "conflict_note": ""
   },
   {
     "hijri_year": 1435,
@@ -9040,10 +9826,16 @@
       "Port Elizabeth",
       "Witbank"
     ],
+    "observers": [
+      "Muhammad Choonara",
+      "Hashim Salie"
+    ],
     "sources": [
       "mcw",
       "icop"
-    ]
+    ],
+    "cross_source_conflict": false,
+    "conflict_note": ""
   },
   {
     "hijri_year": 1436,
@@ -9104,10 +9896,16 @@
       "Malabar",
       "Port Elizabeth"
     ],
+    "observers": [
+      "Muhammad Choonara",
+      "Dr. Abdurrazak Ebrahim"
+    ],
     "sources": [
       "mcw",
       "icop"
-    ]
+    ],
+    "cross_source_conflict": false,
+    "conflict_note": ""
   },
   {
     "hijri_year": 1436,
@@ -9165,10 +9963,15 @@
     "observer_cities": [
       "Cape Town"
     ],
+    "observers": [
+      "Dr. Abdurrazak Ebrahim"
+    ],
     "sources": [
       "mcw",
       "icop"
-    ]
+    ],
+    "cross_source_conflict": false,
+    "conflict_note": ""
   },
   {
     "hijri_year": 1436,
@@ -9229,10 +10032,16 @@
       "Malabar",
       "Port Elizabeth"
     ],
+    "observers": [
+      "Rashid Motala",
+      "Dr. Abdurrazak Ebrahim"
+    ],
     "sources": [
       "mcw",
       "icop"
-    ]
+    ],
+    "cross_source_conflict": false,
+    "conflict_note": ""
   },
   {
     "hijri_year": 1436,
@@ -9293,10 +10102,16 @@
       "Johannesburg",
       "Pretoria"
     ],
+    "observers": [
+      "Rashid Motala",
+      "Dr. Abdurrazak Ebrahim"
+    ],
     "sources": [
       "mcw",
       "icop"
-    ]
+    ],
+    "cross_source_conflict": false,
+    "conflict_note": ""
   },
   {
     "hijri_year": 1436,
@@ -9358,10 +10173,15 @@
       "Johannesburg",
       "Pretoria"
     ],
+    "observers": [
+      "Dr. Abdurrazak Ebrahim"
+    ],
     "sources": [
       "mcw",
       "icop"
-    ]
+    ],
+    "cross_source_conflict": false,
+    "conflict_note": ""
   },
   {
     "hijri_year": 1436,
@@ -9420,10 +10240,16 @@
       "Cape Town",
       "Durban"
     ],
+    "observers": [
+      "Rashid Motala",
+      "Dr. Abdurrazak Ebrahim"
+    ],
     "sources": [
       "mcw",
       "icop"
-    ]
+    ],
+    "cross_source_conflict": false,
+    "conflict_note": ""
   },
   {
     "hijri_year": 1436,
@@ -9483,9 +10309,14 @@
       "Laudium",
       "Pretoria"
     ],
+    "observers": [
+      "Molvi Ashraf Dockrat"
+    ],
     "sources": [
       "mcw"
-    ]
+    ],
+    "cross_source_conflict": false,
+    "conflict_note": ""
   },
   {
     "hijri_year": 1436,
@@ -9544,9 +10375,14 @@
       "Durban",
       "Pretoria"
     ],
+    "observers": [
+      "Molvi Ashraf Dockrat"
+    ],
     "sources": [
       "mcw"
-    ]
+    ],
+    "cross_source_conflict": false,
+    "conflict_note": ""
   },
   {
     "hijri_year": 1436,
@@ -9604,9 +10440,14 @@
     "observer_cities": [
       "Cape Town"
     ],
+    "observers": [
+      "Dr. Abdurrazak Ebrahim"
+    ],
     "sources": [
       "icop"
-    ]
+    ],
+    "cross_source_conflict": false,
+    "conflict_note": ""
   },
   {
     "hijri_year": 1436,
@@ -9664,9 +10505,14 @@
     "observer_cities": [
       "Cape Town"
     ],
+    "observers": [
+      "Dr. Abdurrazak Ebrahim"
+    ],
     "sources": [
       "icop"
-    ]
+    ],
+    "cross_source_conflict": false,
+    "conflict_note": ""
   },
   {
     "hijri_year": 1438,
@@ -9724,9 +10570,14 @@
     "observer_cities": [
       "Cape Town"
     ],
+    "observers": [
+      "Dr. Abdurrazak Ebrahim"
+    ],
     "sources": [
       "mcw"
-    ]
+    ],
+    "cross_source_conflict": false,
+    "conflict_note": ""
   },
   {
     "hijri_year": 1438,
@@ -9784,9 +10635,14 @@
     "observer_cities": [
       "Cape Town"
     ],
+    "observers": [
+      "Dr. Abdurrazak Ebrahim"
+    ],
     "sources": [
       "mcw"
-    ]
+    ],
+    "cross_source_conflict": false,
+    "conflict_note": ""
   },
   {
     "hijri_year": 1438,
@@ -9845,9 +10701,15 @@
       "Cape Town",
       "Durban"
     ],
+    "observers": [
+      "Dr. Abdurrazak Ebrahim",
+      "Rashid Motala"
+    ],
     "sources": [
       "mcw"
-    ]
+    ],
+    "cross_source_conflict": false,
+    "conflict_note": ""
   },
   {
     "hijri_year": 1438,
@@ -9906,9 +10768,14 @@
       "Cape Town",
       "Durban"
     ],
+    "observers": [
+      "Rashid Motala"
+    ],
     "sources": [
       "mcw"
-    ]
+    ],
+    "cross_source_conflict": false,
+    "conflict_note": ""
   },
   {
     "hijri_year": 1438,
@@ -9966,9 +10833,14 @@
     "observer_cities": [
       "Durban"
     ],
+    "observers": [
+      "Rashid Motala"
+    ],
     "sources": [
       "mcw"
-    ]
+    ],
+    "cross_source_conflict": false,
+    "conflict_note": ""
   },
   {
     "hijri_year": 1438,
@@ -10027,9 +10899,14 @@
       "Cape Town",
       "Durban"
     ],
+    "observers": [
+      "Rashid Motala"
+    ],
     "sources": [
       "mcw"
-    ]
+    ],
+    "cross_source_conflict": false,
+    "conflict_note": ""
   },
   {
     "hijri_year": 1438,
@@ -10090,11 +10967,18 @@
       "Durban",
       "Witbank"
     ],
+    "observers": [
+      "Shakil Vayani",
+      "Dr. Abdurrazak Ebrahim",
+      "Shaykh Suliman Gani"
+    ],
     "sources": [
       "mcw",
       "icop",
       "icouk"
-    ]
+    ],
+    "cross_source_conflict": false,
+    "conflict_note": ""
   },
   {
     "hijri_year": 1438,
@@ -10153,9 +11037,15 @@
       "Cape Town",
       "Durban"
     ],
+    "observers": [
+      "Dr. Abdurrazak Ebrahim",
+      "Rashid Motala"
+    ],
     "sources": [
       "mcw"
-    ]
+    ],
+    "cross_source_conflict": false,
+    "conflict_note": ""
   },
   {
     "hijri_year": 1438,
@@ -10215,9 +11105,14 @@
       "Durban",
       "Johannesburg"
     ],
+    "observers": [
+      "Rashid Motala"
+    ],
     "sources": [
       "mcw"
-    ]
+    ],
+    "cross_source_conflict": false,
+    "conflict_note": ""
   },
   {
     "hijri_year": 1439,
@@ -10276,9 +11171,14 @@
       "Cape Town",
       "Durban"
     ],
+    "observers": [
+      "Rashid Motala"
+    ],
     "sources": [
       "mcw"
-    ]
+    ],
+    "cross_source_conflict": false,
+    "conflict_note": ""
   },
   {
     "hijri_year": 1439,
@@ -10338,9 +11238,14 @@
       "Durban",
       "Johannesburg"
     ],
+    "observers": [
+      "Rashid Motala"
+    ],
     "sources": [
       "mcw"
-    ]
+    ],
+    "cross_source_conflict": false,
+    "conflict_note": ""
   },
   {
     "hijri_year": 1439,
@@ -10399,9 +11304,14 @@
       "Cape Town",
       "Durban"
     ],
+    "observers": [
+      "Rashid Motala"
+    ],
     "sources": [
       "mcw"
-    ]
+    ],
+    "cross_source_conflict": false,
+    "conflict_note": ""
   },
   {
     "hijri_year": 1439,
@@ -10460,10 +11370,16 @@
       "Cape Town",
       "Durban"
     ],
+    "observers": [
+      "Rashid Motala",
+      "Dr. Abdurrazak Ebrahim"
+    ],
     "sources": [
       "mcw",
       "icop"
-    ]
+    ],
+    "cross_source_conflict": false,
+    "conflict_note": ""
   },
   {
     "hijri_year": 1439,
@@ -10522,10 +11438,16 @@
       "Cape Town",
       "Durban"
     ],
+    "observers": [
+      "Rashid Motala",
+      "Dr. Abdurrazak Ebrahim"
+    ],
     "sources": [
       "mcw",
       "icop"
-    ]
+    ],
+    "cross_source_conflict": false,
+    "conflict_note": ""
   },
   {
     "hijri_year": 1439,
@@ -10585,9 +11507,14 @@
       "Cape Town",
       "Durban"
     ],
+    "observers": [
+      "Rashid Motala"
+    ],
     "sources": [
       "mcw"
-    ]
+    ],
+    "cross_source_conflict": false,
+    "conflict_note": ""
   },
   {
     "hijri_year": 1439,
@@ -10645,9 +11572,14 @@
     "observer_cities": [
       "Durban"
     ],
+    "observers": [
+      "Rashid Motala"
+    ],
     "sources": [
       "mcw"
-    ]
+    ],
+    "cross_source_conflict": false,
+    "conflict_note": ""
   },
   {
     "hijri_year": 1439,
@@ -10705,9 +11637,14 @@
     "observer_cities": [
       "Durban"
     ],
+    "observers": [
+      "Rashid Motala"
+    ],
     "sources": [
       "mcw"
-    ]
+    ],
+    "cross_source_conflict": false,
+    "conflict_note": ""
   },
   {
     "hijri_year": 1439,
@@ -10766,10 +11703,16 @@
       "Cape Town",
       "Durban"
     ],
+    "observers": [
+      "Rashid Motala",
+      "Dr. Abdurrazak Ebrahim"
+    ],
     "sources": [
       "mcw",
       "icop"
-    ]
+    ],
+    "cross_source_conflict": false,
+    "conflict_note": ""
   },
   {
     "hijri_year": 1439,
@@ -10828,10 +11771,16 @@
       "Cape Town",
       "Durban"
     ],
+    "observers": [
+      "Rashid Motala",
+      "Dr. Abdurrazak Ebrahim"
+    ],
     "sources": [
       "mcw",
       "icop"
-    ]
+    ],
+    "cross_source_conflict": false,
+    "conflict_note": ""
   },
   {
     "hijri_year": 1439,
@@ -10890,11 +11839,18 @@
       "Cape Town",
       "Durban"
     ],
+    "observers": [
+      "Rashid Motala",
+      "Dr. Abdurrazak Ebrahim",
+      "Hafiz Dr. Ayyub Patel"
+    ],
     "sources": [
       "mcw",
       "icop",
       "icouk"
-    ]
+    ],
+    "cross_source_conflict": true,
+    "conflict_note": "sighted mismatch: mcw=False, icouk=True"
   },
   {
     "hijri_year": 1439,
@@ -10954,10 +11910,17 @@
       "Durban",
       "Witbank"
     ],
+    "observers": [
+      "Shakil Vayani",
+      "Rashid Motala",
+      "Dr. Abdurrazak Ebrahim"
+    ],
     "sources": [
       "mcw",
       "icop"
-    ]
+    ],
+    "cross_source_conflict": false,
+    "conflict_note": ""
   },
   {
     "hijri_year": 1440,
@@ -11016,10 +11979,16 @@
       "Cape Town",
       "Durban"
     ],
+    "observers": [
+      "Rashid Motala",
+      "Dr. Abdurrazak Ebrahim"
+    ],
     "sources": [
       "mcw",
       "icop"
-    ]
+    ],
+    "cross_source_conflict": false,
+    "conflict_note": ""
   },
   {
     "hijri_year": 1440,
@@ -11078,10 +12047,16 @@
       "Cape Town",
       "Durban"
     ],
+    "observers": [
+      "Rashid Motala",
+      "Dr. Abdurrazak Ebrahim"
+    ],
     "sources": [
       "mcw",
       "icop"
-    ]
+    ],
+    "cross_source_conflict": false,
+    "conflict_note": ""
   },
   {
     "hijri_year": 1440,
@@ -11140,10 +12115,16 @@
       "Cape Town",
       "Durban"
     ],
+    "observers": [
+      "Rashid Motala",
+      "Dr. Abdurrazak Ebrahim"
+    ],
     "sources": [
       "mcw",
       "icop"
-    ]
+    ],
+    "cross_source_conflict": false,
+    "conflict_note": ""
   },
   {
     "hijri_year": 1440,
@@ -11202,10 +12183,16 @@
       "Cape Town",
       "Durban"
     ],
+    "observers": [
+      "Rashid Motala",
+      "Dr. Abdurrazak Ebrahim"
+    ],
     "sources": [
       "mcw",
       "icop"
-    ]
+    ],
+    "cross_source_conflict": false,
+    "conflict_note": ""
   },
   {
     "hijri_year": 1440,
@@ -11263,10 +12250,15 @@
     "observer_cities": [
       "Cape Town"
     ],
+    "observers": [
+      "Dr. Abdurrazak Ebrahim"
+    ],
     "sources": [
       "mcw",
       "icop"
-    ]
+    ],
+    "cross_source_conflict": false,
+    "conflict_note": ""
   },
   {
     "hijri_year": 1440,
@@ -11325,10 +12317,15 @@
       "Cape Town",
       "Durban"
     ],
+    "observers": [
+      "Dr. Abdurrazak Ebrahim"
+    ],
     "sources": [
       "mcw",
       "icop"
-    ]
+    ],
+    "cross_source_conflict": false,
+    "conflict_note": ""
   },
   {
     "hijri_year": 1440,
@@ -11386,9 +12383,14 @@
     "observer_cities": [
       "Durban"
     ],
+    "observers": [
+      "Rashid Motala"
+    ],
     "sources": [
       "mcw"
-    ]
+    ],
+    "cross_source_conflict": false,
+    "conflict_note": ""
   },
   {
     "hijri_year": 1440,
@@ -11446,9 +12448,14 @@
     "observer_cities": [
       "Durban"
     ],
+    "observers": [
+      "Rashid Motala"
+    ],
     "sources": [
       "mcw"
-    ]
+    ],
+    "cross_source_conflict": false,
+    "conflict_note": ""
   },
   {
     "hijri_year": 1440,
@@ -11508,10 +12515,16 @@
       "Durban",
       "Witbank"
     ],
+    "observers": [
+      "Shakil Vayani",
+      "Dr. Abdurrazak Ebrahim"
+    ],
     "sources": [
       "mcw",
       "icop"
-    ]
+    ],
+    "cross_source_conflict": false,
+    "conflict_note": ""
   },
   {
     "hijri_year": 1440,
@@ -11570,10 +12583,16 @@
       "Cape Town",
       "Durban"
     ],
+    "observers": [
+      "Rashid Motala",
+      "Dr. Abdurrazak Ebrahim"
+    ],
     "sources": [
       "mcw",
       "icop"
-    ]
+    ],
+    "cross_source_conflict": false,
+    "conflict_note": ""
   },
   {
     "hijri_year": 1440,
@@ -11632,10 +12651,16 @@
       "Durban",
       "Johannesburg"
     ],
+    "observers": [
+      "Rashid Motala",
+      "Dr. Abdurrazak Ebrahim"
+    ],
     "sources": [
       "mcw",
       "icop"
-    ]
+    ],
+    "cross_source_conflict": false,
+    "conflict_note": ""
   },
   {
     "hijri_year": 1440,
@@ -11694,10 +12719,16 @@
       "Cape Town",
       "Durban"
     ],
+    "observers": [
+      "Rashid Motala",
+      "Dr. Abdurrazak Ebrahim"
+    ],
     "sources": [
       "mcw",
       "icop"
-    ]
+    ],
+    "cross_source_conflict": false,
+    "conflict_note": ""
   },
   {
     "hijri_year": 1441,
@@ -11756,10 +12787,16 @@
       "Cape Town",
       "Durban"
     ],
+    "observers": [
+      "Rashid Motala",
+      "Dr. Abdurrazak Ebrahim"
+    ],
     "sources": [
       "mcw",
       "icop"
-    ]
+    ],
+    "cross_source_conflict": false,
+    "conflict_note": ""
   },
   {
     "hijri_year": 1441,
@@ -11817,9 +12854,14 @@
     "observer_cities": [
       "Durban"
     ],
+    "observers": [
+      "Rashid Motala"
+    ],
     "sources": [
       "mcw"
-    ]
+    ],
+    "cross_source_conflict": false,
+    "conflict_note": ""
   },
   {
     "hijri_year": 1441,
@@ -11877,9 +12919,14 @@
     "observer_cities": [
       "Durban"
     ],
+    "observers": [
+      "Rashid Motala"
+    ],
     "sources": [
       "mcw"
-    ]
+    ],
+    "cross_source_conflict": false,
+    "conflict_note": ""
   },
   {
     "hijri_year": 1441,
@@ -11938,10 +12985,16 @@
       "Cape Town",
       "Durban"
     ],
+    "observers": [
+      "Rashid Motala",
+      "Dr. Abdurrazak Ebrahim"
+    ],
     "sources": [
       "mcw",
       "icop"
-    ]
+    ],
+    "cross_source_conflict": false,
+    "conflict_note": ""
   },
   {
     "hijri_year": 1441,
@@ -12000,10 +13053,16 @@
       "Cape Town",
       "Durban"
     ],
+    "observers": [
+      "Rashid Motala",
+      "Dr. Abdurrazak Ebrahim"
+    ],
     "sources": [
       "mcw",
       "icop"
-    ]
+    ],
+    "cross_source_conflict": false,
+    "conflict_note": ""
   },
   {
     "hijri_year": 1441,
@@ -12062,10 +13121,16 @@
       "Cape Town",
       "Durban"
     ],
+    "observers": [
+      "Rashid Motala",
+      "Dr. Abdurrazak Ebrahim"
+    ],
     "sources": [
       "mcw",
       "icop"
-    ]
+    ],
+    "cross_source_conflict": false,
+    "conflict_note": ""
   },
   {
     "hijri_year": 1441,
@@ -12124,10 +13189,16 @@
       "Cape Town",
       "Durban"
     ],
+    "observers": [
+      "Rashid Motala",
+      "Dr. Abdurrazak Ebrahim"
+    ],
     "sources": [
       "mcw",
       "icop"
-    ]
+    ],
+    "cross_source_conflict": false,
+    "conflict_note": ""
   },
   {
     "hijri_year": 1441,
@@ -12185,10 +13256,15 @@
     "observer_cities": [
       "Cape Town"
     ],
+    "observers": [
+      "Dr. Abdurrazak Ebrahim"
+    ],
     "sources": [
       "mcw",
       "icop"
-    ]
+    ],
+    "cross_source_conflict": false,
+    "conflict_note": ""
   },
   {
     "hijri_year": 1441,
@@ -12247,10 +13323,16 @@
       "Cape Town",
       "Durban"
     ],
+    "observers": [
+      "Rashid Motala",
+      "Dr. Abdurrazak Ebrahim"
+    ],
     "sources": [
       "mcw",
       "icop"
-    ]
+    ],
+    "cross_source_conflict": false,
+    "conflict_note": ""
   },
   {
     "hijri_year": 1441,
@@ -12310,10 +13392,16 @@
       "Durban",
       "Rustenburg"
     ],
+    "observers": [
+      "Tehseen Raza Hamdani",
+      "Dr. Abdurrazak Ebrahim"
+    ],
     "sources": [
       "mcw",
       "icop"
-    ]
+    ],
+    "cross_source_conflict": false,
+    "conflict_note": ""
   },
   {
     "hijri_year": 1441,
@@ -12371,9 +13459,14 @@
     "observer_cities": [
       "Durban"
     ],
+    "observers": [
+      "Rashid Motala"
+    ],
     "sources": [
       "mcw"
-    ]
+    ],
+    "cross_source_conflict": false,
+    "conflict_note": ""
   },
   {
     "hijri_year": 1441,
@@ -12431,9 +13524,14 @@
     "observer_cities": [
       "Durban"
     ],
+    "observers": [
+      "Rashid Motala"
+    ],
     "sources": [
       "mcw"
-    ]
+    ],
+    "cross_source_conflict": false,
+    "conflict_note": ""
   },
   {
     "hijri_year": 1442,
@@ -12491,9 +13589,14 @@
     "observer_cities": [
       "Durban"
     ],
+    "observers": [
+      "Rashid Motala"
+    ],
     "sources": [
       "mcw"
-    ]
+    ],
+    "cross_source_conflict": false,
+    "conflict_note": ""
   },
   {
     "hijri_year": 1442,
@@ -12551,9 +13654,14 @@
     "observer_cities": [
       "Durban"
     ],
+    "observers": [
+      "Rashid Motala"
+    ],
     "sources": [
       "mcw"
-    ]
+    ],
+    "cross_source_conflict": false,
+    "conflict_note": ""
   },
   {
     "hijri_year": 1442,
@@ -12611,9 +13719,14 @@
     "observer_cities": [
       "Durban"
     ],
+    "observers": [
+      "Rashid Motala"
+    ],
     "sources": [
       "mcw"
-    ]
+    ],
+    "cross_source_conflict": false,
+    "conflict_note": ""
   },
   {
     "hijri_year": 1442,
@@ -12671,9 +13784,14 @@
     "observer_cities": [
       "Durban"
     ],
+    "observers": [
+      "Rashid Motala"
+    ],
     "sources": [
       "mcw"
-    ]
+    ],
+    "cross_source_conflict": false,
+    "conflict_note": ""
   },
   {
     "hijri_year": 1442,
@@ -12731,9 +13849,14 @@
     "observer_cities": [
       "Durban"
     ],
+    "observers": [
+      "Rashid Motala"
+    ],
     "sources": [
       "mcw"
-    ]
+    ],
+    "cross_source_conflict": false,
+    "conflict_note": ""
   },
   {
     "hijri_year": 1442,
@@ -12791,10 +13914,15 @@
     "observer_cities": [
       "Durban"
     ],
+    "observers": [
+      "Rashid Motala"
+    ],
     "sources": [
       "wifaq_sa",
       "mcw"
-    ]
+    ],
+    "cross_source_conflict": false,
+    "conflict_note": ""
   },
   {
     "hijri_year": 1442,
@@ -12852,9 +13980,14 @@
     "observer_cities": [
       "Durban"
     ],
+    "observers": [
+      "Rashid Motala"
+    ],
     "sources": [
       "mcw"
-    ]
+    ],
+    "cross_source_conflict": false,
+    "conflict_note": ""
   },
   {
     "hijri_year": 1442,
@@ -12912,9 +14045,14 @@
     "observer_cities": [
       "Durban"
     ],
+    "observers": [
+      "Rashid Motala"
+    ],
     "sources": [
       "mcw"
-    ]
+    ],
+    "cross_source_conflict": false,
+    "conflict_note": ""
   },
   {
     "hijri_year": 1442,
@@ -12973,10 +14111,15 @@
       "Durban",
       "Zeerust"
     ],
+    "observers": [
+      "Rashid Motala"
+    ],
     "sources": [
       "wifaq_sa",
       "mcw"
-    ]
+    ],
+    "cross_source_conflict": false,
+    "conflict_note": ""
   },
   {
     "hijri_year": 1442,
@@ -13034,9 +14177,14 @@
     "observer_cities": [
       "Durban"
     ],
+    "observers": [
+      "Rashid Motala"
+    ],
     "sources": [
       "mcw"
-    ]
+    ],
+    "cross_source_conflict": false,
+    "conflict_note": ""
   },
   {
     "hijri_year": 1443,
@@ -13094,9 +14242,14 @@
     "observer_cities": [
       "Durban"
     ],
+    "observers": [
+      "Rashid Motala"
+    ],
     "sources": [
       "mcw"
-    ]
+    ],
+    "cross_source_conflict": false,
+    "conflict_note": ""
   },
   {
     "hijri_year": 1443,
@@ -13154,9 +14307,12 @@
     "observer_cities": [
       "Durban"
     ],
+    "observers": [],
     "sources": [
       "mcw"
-    ]
+    ],
+    "cross_source_conflict": false,
+    "conflict_note": ""
   },
   {
     "hijri_year": 1443,
@@ -13214,9 +14370,14 @@
     "observer_cities": [
       "Durban"
     ],
+    "observers": [
+      "Rashid Motala"
+    ],
     "sources": [
       "mcw"
-    ]
+    ],
+    "cross_source_conflict": false,
+    "conflict_note": ""
   },
   {
     "hijri_year": 1443,
@@ -13274,9 +14435,14 @@
     "observer_cities": [
       "Durban"
     ],
+    "observers": [
+      "Rashid Motala"
+    ],
     "sources": [
       "mcw"
-    ]
+    ],
+    "cross_source_conflict": false,
+    "conflict_note": ""
   },
   {
     "hijri_year": 1443,
@@ -13335,9 +14501,14 @@
       "Durban",
       "Pretoria"
     ],
+    "observers": [
+      "Rashid Motala"
+    ],
     "sources": [
       "mcw"
-    ]
+    ],
+    "cross_source_conflict": false,
+    "conflict_note": ""
   },
   {
     "hijri_year": 1443,
@@ -13396,9 +14567,14 @@
       "Durban",
       "Pretoria"
     ],
+    "observers": [
+      "Rashid Motala"
+    ],
     "sources": [
       "mcw"
-    ]
+    ],
+    "cross_source_conflict": false,
+    "conflict_note": ""
   },
   {
     "hijri_year": 1443,
@@ -13457,9 +14633,14 @@
       "Durban",
       "Pretoria"
     ],
+    "observers": [
+      "Rashid Motala"
+    ],
     "sources": [
       "mcw"
-    ]
+    ],
+    "cross_source_conflict": false,
+    "conflict_note": ""
   },
   {
     "hijri_year": 1443,
@@ -13518,9 +14699,14 @@
       "Durban",
       "Pretoria"
     ],
+    "observers": [
+      "Rashid Motala"
+    ],
     "sources": [
       "mcw"
-    ]
+    ],
+    "cross_source_conflict": false,
+    "conflict_note": ""
   },
   {
     "hijri_year": 1443,
@@ -13579,10 +14765,15 @@
       "Durban",
       "Pretoria"
     ],
+    "observers": [
+      "Rashid Motala"
+    ],
     "sources": [
       "wifaq_sa",
       "mcw"
-    ]
+    ],
+    "cross_source_conflict": false,
+    "conflict_note": ""
   },
   {
     "hijri_year": 1443,
@@ -13641,10 +14832,13 @@
       "Durban",
       "Pretoria"
     ],
+    "observers": [],
     "sources": [
       "wifaq_sa",
       "mcw"
-    ]
+    ],
+    "cross_source_conflict": false,
+    "conflict_note": ""
   },
   {
     "hijri_year": 1443,
@@ -13703,10 +14897,13 @@
       "Durban",
       "Pretoria"
     ],
+    "observers": [],
     "sources": [
       "wifaq_sa",
       "mcw"
-    ]
+    ],
+    "cross_source_conflict": false,
+    "conflict_note": ""
   },
   {
     "hijri_year": 1443,
@@ -13765,11 +14962,16 @@
       "Durban",
       "Pretoria"
     ],
+    "observers": [
+      "Rashid Motala"
+    ],
     "sources": [
       "wifaq_sa",
       "mcw",
       "hilalwatch_za"
-    ]
+    ],
+    "cross_source_conflict": false,
+    "conflict_note": ""
   },
   {
     "hijri_year": 1444,
@@ -13828,10 +15030,13 @@
       "Durban",
       "Pretoria"
     ],
+    "observers": [],
     "sources": [
       "wifaq_sa",
       "mcw"
-    ]
+    ],
+    "cross_source_conflict": false,
+    "conflict_note": ""
   },
   {
     "hijri_year": 1444,
@@ -13890,11 +15095,16 @@
       "Durban",
       "Pretoria"
     ],
+    "observers": [
+      "Rashid Motala"
+    ],
     "sources": [
       "wifaq_sa",
       "mcw",
       "hilalwatch_za"
-    ]
+    ],
+    "cross_source_conflict": false,
+    "conflict_note": ""
   },
   {
     "hijri_year": 1444,
@@ -13953,10 +15163,13 @@
       "Durban",
       "Pretoria"
     ],
+    "observers": [],
     "sources": [
       "wifaq_sa",
       "mcw"
-    ]
+    ],
+    "cross_source_conflict": false,
+    "conflict_note": ""
   },
   {
     "hijri_year": 1444,
@@ -14015,11 +15228,16 @@
       "Durban",
       "Pretoria"
     ],
+    "observers": [
+      "Rashid Motala"
+    ],
     "sources": [
       "wifaq_sa",
       "mcw",
       "hilalwatch_za"
-    ]
+    ],
+    "cross_source_conflict": false,
+    "conflict_note": ""
   },
   {
     "hijri_year": 1444,
@@ -14078,10 +15296,15 @@
       "Durban",
       "Pretoria"
     ],
+    "observers": [
+      "Rashid Motala"
+    ],
     "sources": [
       "wifaq_sa",
       "mcw"
-    ]
+    ],
+    "cross_source_conflict": false,
+    "conflict_note": ""
   },
   {
     "hijri_year": 1444,
@@ -14140,11 +15363,14 @@
       "Durban",
       "Pretoria"
     ],
+    "observers": [],
     "sources": [
       "wifaq_sa",
       "mcw",
       "hilalwatch_za"
-    ]
+    ],
+    "cross_source_conflict": false,
+    "conflict_note": ""
   },
   {
     "hijri_year": 1444,
@@ -14203,10 +15429,13 @@
       "Durban",
       "Pretoria"
     ],
+    "observers": [],
     "sources": [
       "wifaq_sa",
       "mcw"
-    ]
+    ],
+    "cross_source_conflict": false,
+    "conflict_note": ""
   },
   {
     "hijri_year": 1444,
@@ -14265,10 +15494,15 @@
       "Durban",
       "Pretoria"
     ],
+    "observers": [
+      "Rashid Motala"
+    ],
     "sources": [
       "wifaq_sa",
       "mcw"
-    ]
+    ],
+    "cross_source_conflict": false,
+    "conflict_note": ""
   },
   {
     "hijri_year": 1444,
@@ -14327,10 +15561,15 @@
       "Durban",
       "Pretoria"
     ],
+    "observers": [
+      "Rashid Motala"
+    ],
     "sources": [
       "wifaq_sa",
       "mcw"
-    ]
+    ],
+    "cross_source_conflict": false,
+    "conflict_note": ""
   },
   {
     "hijri_year": 1444,
@@ -14390,11 +15629,16 @@
       "Pretoria",
       "Rustenburg"
     ],
+    "observers": [
+      "Rashid Motala"
+    ],
     "sources": [
       "wifaq_sa",
       "mcw",
       "hilalwatch_za"
-    ]
+    ],
+    "cross_source_conflict": false,
+    "conflict_note": ""
   },
   {
     "hijri_year": 1444,
@@ -14453,10 +15697,15 @@
       "Durban",
       "Pretoria"
     ],
+    "observers": [
+      "Rashid Motala"
+    ],
     "sources": [
       "wifaq_sa",
       "mcw"
-    ]
+    ],
+    "cross_source_conflict": false,
+    "conflict_note": ""
   },
   {
     "hijri_year": 1444,
@@ -14514,10 +15763,15 @@
     "observer_cities": [
       "Durban"
     ],
+    "observers": [
+      "Rashid Motala"
+    ],
     "sources": [
       "wifaq_sa",
       "mcw"
-    ]
+    ],
+    "cross_source_conflict": false,
+    "conflict_note": ""
   },
   {
     "hijri_year": 1445,
@@ -14573,9 +15827,12 @@
       "v": 0.7374
     },
     "observer_cities": [],
+    "observers": [],
     "sources": [
       "wifaq_sa"
-    ]
+    ],
+    "cross_source_conflict": false,
+    "conflict_note": ""
   },
   {
     "hijri_year": 1445,
@@ -14631,11 +15888,16 @@
       "v": 7.2836
     },
     "observer_cities": [],
+    "observers": [
+      "Rashid Motala"
+    ],
     "sources": [
       "wifaq_sa",
       "mcw",
       "hilalwatch_za"
-    ]
+    ],
+    "cross_source_conflict": false,
+    "conflict_note": ""
   },
   {
     "hijri_year": 1445,
@@ -14693,10 +15955,15 @@
     "observer_cities": [
       "Durban"
     ],
+    "observers": [
+      "Rashid Motala"
+    ],
     "sources": [
       "wifaq_sa",
       "mcw"
-    ]
+    ],
+    "cross_source_conflict": false,
+    "conflict_note": ""
   },
   {
     "hijri_year": 1445,
@@ -14755,10 +16022,15 @@
       "Durban",
       "Pretoria"
     ],
+    "observers": [
+      "Rashid Motala"
+    ],
     "sources": [
       "wifaq_sa",
       "mcw"
-    ]
+    ],
+    "cross_source_conflict": false,
+    "conflict_note": ""
   },
   {
     "hijri_year": 1445,
@@ -14816,10 +16088,15 @@
     "observer_cities": [
       "Durban"
     ],
+    "observers": [
+      "Rashid Motala"
+    ],
     "sources": [
       "wifaq_sa",
       "mcw"
-    ]
+    ],
+    "cross_source_conflict": false,
+    "conflict_note": ""
   },
   {
     "hijri_year": 1445,
@@ -14877,10 +16154,15 @@
     "observer_cities": [
       "Durban"
     ],
+    "observers": [
+      "Rashid Motala"
+    ],
     "sources": [
       "wifaq_sa",
       "mcw"
-    ]
+    ],
+    "cross_source_conflict": false,
+    "conflict_note": ""
   },
   {
     "hijri_year": 1445,
@@ -14936,9 +16218,12 @@
       "v": 11.3053
     },
     "observer_cities": [],
+    "observers": [],
     "sources": [
       "wifaq_sa"
-    ]
+    ],
+    "cross_source_conflict": false,
+    "conflict_note": ""
   },
   {
     "hijri_year": 1445,
@@ -14996,11 +16281,14 @@
     "observer_cities": [
       "Pretoria"
     ],
+    "observers": [],
     "sources": [
       "wifaq_sa",
       "mcw",
       "hilalwatch_za"
-    ]
+    ],
+    "cross_source_conflict": false,
+    "conflict_note": ""
   },
   {
     "hijri_year": 1445,
@@ -15056,9 +16344,12 @@
       "v": 0.5725
     },
     "observer_cities": [],
+    "observers": [],
     "sources": [
       "wifaq_sa"
-    ]
+    ],
+    "cross_source_conflict": false,
+    "conflict_note": ""
   },
   {
     "hijri_year": 1445,
@@ -15114,10 +16405,13 @@
       "v": 8.5522
     },
     "observer_cities": [],
+    "observers": [],
     "sources": [
       "wifaq_sa",
       "hilalwatch_za"
-    ]
+    ],
+    "cross_source_conflict": false,
+    "conflict_note": ""
   },
   {
     "hijri_year": 1445,
@@ -15173,11 +16467,14 @@
       "v": 3.361
     },
     "observer_cities": [],
+    "observers": [],
     "sources": [
       "wifaq_sa",
       "icop",
       "hilalwatch_za"
-    ]
+    ],
+    "cross_source_conflict": false,
+    "conflict_note": ""
   },
   {
     "hijri_year": 1446,
@@ -15233,9 +16530,12 @@
       "v": -1.5146
     },
     "observer_cities": [],
+    "observers": [],
     "sources": [
       "wifaq_sa"
-    ]
+    ],
+    "cross_source_conflict": false,
+    "conflict_note": ""
   },
   {
     "hijri_year": 1446,
@@ -15291,10 +16591,13 @@
       "v": 6.7677
     },
     "observer_cities": [],
+    "observers": [],
     "sources": [
       "wifaq_sa",
       "hilalwatch_za"
-    ]
+    ],
+    "cross_source_conflict": false,
+    "conflict_note": ""
   },
   {
     "hijri_year": 1446,
@@ -15350,10 +16653,13 @@
       "v": -1.4938
     },
     "observer_cities": [],
+    "observers": [],
     "sources": [
       "wifaq_sa",
       "hilalwatch_za"
-    ]
+    ],
+    "cross_source_conflict": false,
+    "conflict_note": ""
   },
   {
     "hijri_year": 1446,
@@ -15409,10 +16715,13 @@
       "v": 2.7723
     },
     "observer_cities": [],
+    "observers": [],
     "sources": [
       "wifaq_sa",
       "hilalwatch_za"
-    ]
+    ],
+    "cross_source_conflict": false,
+    "conflict_note": ""
   },
   {
     "hijri_year": 1446,
@@ -15468,10 +16777,13 @@
       "v": 7.518
     },
     "observer_cities": [],
+    "observers": [],
     "sources": [
       "wifaq_sa",
       "hilalwatch_za"
-    ]
+    ],
+    "cross_source_conflict": true,
+    "conflict_note": "sighted mismatch: wifaq_sa=True, hilalwatch_za=False | date mismatch: wifaq_sa=2024-11-03, hilalwatch_za=2024-11-04"
   },
   {
     "hijri_year": 1446,
@@ -15527,10 +16839,13 @@
       "v": -0.9162
     },
     "observer_cities": [],
+    "observers": [],
     "sources": [
       "wifaq_sa",
       "hilalwatch_za"
-    ]
+    ],
+    "cross_source_conflict": false,
+    "conflict_note": ""
   },
   {
     "hijri_year": 1446,
@@ -15586,9 +16901,12 @@
       "v": 3.7525
     },
     "observer_cities": [],
+    "observers": [],
     "sources": [
       "wifaq_sa"
-    ]
+    ],
+    "cross_source_conflict": false,
+    "conflict_note": ""
   },
   {
     "hijri_year": 1446,
@@ -15644,10 +16962,13 @@
       "v": -3.6137
     },
     "observer_cities": [],
+    "observers": [],
     "sources": [
       "wifaq_sa",
       "hilalwatch_za"
-    ]
+    ],
+    "cross_source_conflict": false,
+    "conflict_note": ""
   },
   {
     "hijri_year": 1446,
@@ -15703,10 +17024,13 @@
       "v": -0.9847
     },
     "observer_cities": [],
+    "observers": [],
     "sources": [
       "wifaq_sa",
       "hilalwatch_za"
-    ]
+    ],
+    "cross_source_conflict": false,
+    "conflict_note": ""
   },
   {
     "hijri_year": 1446,
@@ -15762,10 +17086,13 @@
       "v": 4.3731
     },
     "observer_cities": [],
+    "observers": [],
     "sources": [
       "wifaq_sa",
       "hilalwatch_za"
-    ]
+    ],
+    "cross_source_conflict": false,
+    "conflict_note": ""
   },
   {
     "hijri_year": 1446,
@@ -15821,10 +17148,13 @@
       "v": -1.2082
     },
     "observer_cities": [],
+    "observers": [],
     "sources": [
       "wifaq_sa",
       "hilalwatch_za"
-    ]
+    ],
+    "cross_source_conflict": false,
+    "conflict_note": ""
   },
   {
     "hijri_year": 1446,
@@ -15880,10 +17210,13 @@
       "v": 11.4989
     },
     "observer_cities": [],
+    "observers": [],
     "sources": [
       "wifaq_sa",
       "hilalwatch_za"
-    ]
+    ],
+    "cross_source_conflict": false,
+    "conflict_note": ""
   },
   {
     "hijri_year": 1447,
@@ -15939,10 +17272,13 @@
       "v": 7.9181
     },
     "observer_cities": [],
+    "observers": [],
     "sources": [
       "wifaq_sa",
       "hilalwatch_za"
-    ]
+    ],
+    "cross_source_conflict": false,
+    "conflict_note": ""
   },
   {
     "hijri_year": 1447,
@@ -15998,10 +17334,13 @@
       "v": 2.9825
     },
     "observer_cities": [],
+    "observers": [],
     "sources": [
       "wifaq_sa",
       "hilalwatch_za"
-    ]
+    ],
+    "cross_source_conflict": false,
+    "conflict_note": ""
   },
   {
     "hijri_year": 1447,
@@ -16057,10 +17396,13 @@
       "v": 12.0182
     },
     "observer_cities": [],
+    "observers": [],
     "sources": [
       "wifaq_sa",
       "hilalwatch_za"
-    ]
+    ],
+    "cross_source_conflict": false,
+    "conflict_note": ""
   },
   {
     "hijri_year": 1447,
@@ -16116,10 +17458,13 @@
       "v": 2.7173
     },
     "observer_cities": [],
+    "observers": [],
     "sources": [
       "wifaq_sa",
       "hilalwatch_za"
-    ]
+    ],
+    "cross_source_conflict": false,
+    "conflict_note": ""
   },
   {
     "hijri_year": 1447,
@@ -16175,10 +17520,13 @@
       "v": 7.5106
     },
     "observer_cities": [],
+    "observers": [],
     "sources": [
       "wifaq_sa",
       "hilalwatch_za"
-    ]
+    ],
+    "cross_source_conflict": false,
+    "conflict_note": ""
   },
   {
     "hijri_year": 1447,
@@ -16234,10 +17582,13 @@
       "v": -1.6403
     },
     "observer_cities": [],
+    "observers": [],
     "sources": [
       "wifaq_sa",
       "hilalwatch_za"
-    ]
+    ],
+    "cross_source_conflict": false,
+    "conflict_note": ""
   },
   {
     "hijri_year": 1447,
@@ -16293,10 +17644,13 @@
       "v": 1.2084
     },
     "observer_cities": [],
+    "observers": [],
     "sources": [
       "wifaq_sa",
       "hilalwatch_za"
-    ]
+    ],
+    "cross_source_conflict": false,
+    "conflict_note": ""
   },
   {
     "hijri_year": 1447,
@@ -16352,10 +17706,13 @@
       "v": 2.2904
     },
     "observer_cities": [],
+    "observers": [],
     "sources": [
       "wifaq_sa",
       "hilalwatch_za"
-    ]
+    ],
+    "cross_source_conflict": false,
+    "conflict_note": ""
   },
   {
     "hijri_year": 1447,
@@ -16411,10 +17768,13 @@
       "v": 3.4836
     },
     "observer_cities": [],
+    "observers": [],
     "sources": [
       "wifaq_sa",
       "hilalwatch_za"
-    ]
+    ],
+    "cross_source_conflict": false,
+    "conflict_note": ""
   },
   {
     "hijri_year": 1447,
@@ -16470,10 +17830,13 @@
       "v": -4.3163
     },
     "observer_cities": [],
+    "observers": [],
     "sources": [
       "wifaq_sa",
       "hilalwatch_za"
-    ]
+    ],
+    "cross_source_conflict": false,
+    "conflict_note": ""
   },
   {
     "hijri_year": 1447,
@@ -16529,10 +17892,13 @@
       "v": 2.3472
     },
     "observer_cities": [],
+    "observers": [],
     "sources": [
       "wifaq_sa",
       "hilalwatch_za"
-    ]
+    ],
+    "cross_source_conflict": false,
+    "conflict_note": ""
   },
   {
     "hijri_year": 1447,
@@ -16588,9 +17954,12 @@
       "v": -1.1952
     },
     "observer_cities": [],
+    "observers": [],
     "sources": [
       "wifaq_sa"
-    ]
+    ],
+    "cross_source_conflict": false,
+    "conflict_note": ""
   },
   {
     "hijri_year": 1448,
@@ -16646,10 +18015,13 @@
       "v": 15.1937
     },
     "observer_cities": [],
+    "observers": [],
     "sources": [
       "wifaq_sa",
       "hilalwatch_za"
-    ]
+    ],
+    "cross_source_conflict": false,
+    "conflict_note": ""
   },
   {
     "hijri_year": 1448,
@@ -16705,10 +18077,13 @@
       "v": 11.7284
     },
     "observer_cities": [],
+    "observers": [],
     "sources": [
       "wifaq_sa",
       "hilalwatch_za"
-    ]
+    ],
+    "cross_source_conflict": false,
+    "conflict_note": ""
   },
   {
     "hijri_year": 1448,
@@ -16764,10 +18139,13 @@
       "v": 6.0495
     },
     "observer_cities": [],
+    "observers": [],
     "sources": [
       "wifaq_sa",
       "hilalwatch_za"
-    ]
+    ],
+    "cross_source_conflict": false,
+    "conflict_note": ""
   },
   {
     "hijri_year": 1448,
@@ -16823,10 +18201,13 @@
       "v": -0.7377
     },
     "observer_cities": [],
+    "observers": [],
     "sources": [
       "wifaq_sa",
       "hilalwatch_za"
-    ]
+    ],
+    "cross_source_conflict": false,
+    "conflict_note": ""
   },
   {
     "hijri_year": 1448,
@@ -16882,10 +18263,13 @@
       "v": 6.7321
     },
     "observer_cities": [],
+    "observers": [],
     "sources": [
       "wifaq_sa",
       "hilalwatch_za"
-    ]
+    ],
+    "cross_source_conflict": false,
+    "conflict_note": ""
   },
   {
     "hijri_year": 1448,
@@ -16941,10 +18325,13 @@
       "v": -1.8468
     },
     "observer_cities": [],
+    "observers": [],
     "sources": [
       "wifaq_sa",
       "hilalwatch_za"
-    ]
+    ],
+    "cross_source_conflict": false,
+    "conflict_note": ""
   },
   {
     "hijri_year": 1448,
@@ -17000,8 +18387,11 @@
       "v": 1.2832
     },
     "observer_cities": [],
+    "observers": [],
     "sources": [
       "wifaq_sa"
-    ]
+    ],
+    "cross_source_conflict": false,
+    "conflict_note": ""
   }
 ]

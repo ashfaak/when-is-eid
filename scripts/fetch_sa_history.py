@@ -205,6 +205,71 @@ def parse_hijri_month(text: str) -> int | None:
     return None
 
 
+NON_SA_BOUNDARY_RE = re.compile(
+    r"\b(?:Nigeria|Zimbabwe|Zambia|Namibia|Libya|Malaysia|United Kingdom|UK|USA|Saudi Arabia|Oman|"
+    r"Kenya|Tanzania|Mozambique|Botswana|Indonesia|Australia|New Zealand|India|Pakistan|Bangladesh|"
+    r"Egypt|Morocco|Algeria|Tunisia|Mauritius|Madagascar|Trinidad|Canada|France|Germany|Spain|"
+    r"Turkey|Türkiye|UAE|Qatar|Kuwait|Bahrain|Jordan|Syria|Iraq|Iran|Yemen|Sudan|Ghana|Senegal|"
+    r"Cameroon|Uganda|Ethiopia|Malawi|Sweden|Bosnia|Croatia|Serbia|Slovenia|Norway|Denmark|"
+    r"Switzerland|Netherlands|Belgium|Italy|Portugal|Greece|Russia|China|Japan|Singapore|Thailand|"
+    r"Sri Lanka|Fiji|Guyana|Suriname|Barbados|Jamaica|Mexico|Brazil|Argentina|Chile|Reunion|"
+    r"Swaziland|Eswatini|Lesotho)\b",
+    re.I,
+)
+OBSERVER_EXTRACT_RE = re.compile(
+    r"(?:(?:ICOP|MCW|ICOUK)\s+member[,\s]+(?:(?:Mr|Dr|Prof|Ms|Mrs|Sheikh|Shaykh|Ml|Molvi|Hafiz)\.?\s+)*([A-Z][A-Za-z'’.\-]+(?:\s+[A-Z][A-Za-z'’.\-]+){1,3})"
+    r"|(?:Seen|Not Seen)\s*:\s*(?:(?:Mr|Dr|Prof|Ms|Mrs|Sheikh|Shaykh|Ml|Molvi|Hafiz)\.?\s+)*([A-Z][A-Za-z'’.\-]+(?:\s+[A-Z][A-Za-z'’.\-]+){1,3})\s*(?:\((?:MCW|ICOP|ICOUK)|\bfrom\b|\bsaid\b|\breported\b))"
+)
+OBSERVER_BAD_TOKENS = (
+    "south africa", "time of", "crescent", "hilaal", "hilal", "moon", "western cape",
+    "gauteng", "cape town", "durban", "sighting", "report", "committee", "council",
+    "nigeria", "zambia", "zimbabwe", "libya", "malaysia", "majari", "duhhu", "dukku", "leuschen", "zainol",
+)
+
+
+def extract_sa_observers(text: str) -> list[str]:
+    if not text:
+        return []
+    # Truncate at earliest foreign-country section header so neighbor reports never bleed into SA
+    m_bound = NON_SA_BOUNDARY_RE.search(text, pos=15)
+    scoped = text[: m_bound.start()] if m_bound else text
+    scoped = re.sub(r"\b(Dr|Mr|Ms|Mrs|Prof|Ml)\.([A-Z])", r"\1. \2", scoped)
+
+    found: list[str] = []
+    seen_norm: set[str] = set()
+    for m in OBSERVER_EXTRACT_RE.finditer(scoped):
+        name = (m.group(1) or m.group(2) or "").strip(" ,.:;")
+        name = re.sub(r"\s+(?:from|of|said|reported|mentioned|in|at|on|the|and|snr|jr)\.?$", "", name, flags=re.I).strip(" ,.:;")
+        name = re.sub(r"^(?:Mr|Dr|Prof|Ms|Mrs|Sheikh|Shaykh|Ml|Molvi|Hafiz)\.?\s+", "", name, flags=re.I).strip()
+        if len(name) < 6:
+            continue
+        low = name.lower()
+        if any(tok in low for tok in OBSERVER_BAD_TOKENS):
+            continue
+        if re.search(r"\b(?:muh|she)$", low):
+            continue
+        # Canonical display forms for recurring SA observers (including snippet-truncated tails)
+        if "abdurrazak eb" in low:
+            name = "Dr. Abdurrazak Ebrahim"
+        elif low.startswith("rashid mo"):
+            name = "Rashid Motala"
+        elif "john caldwell" in low:
+            name = "Dr. John Caldwell"
+        elif "ayyub patel" in low:
+            name = "Hafiz Dr. Ayyub Patel"
+        elif "ashraf dockrat" in low:
+            name = "Molvi Ashraf Dockrat"
+        elif "suliman gani" in low or "sulayman gani" in low:
+            name = "Shaykh Suliman Gani"
+        elif "muhammad choonara" in low or low == "m. choonara":
+            name = "Muhammad Choonara"
+        key = name.lower()
+        if key not in seen_norm:
+            seen_norm.add(key)
+            found.append(name)
+    return found
+
+
 def extract_sa_cities(text: str) -> list[str]:
     found = []
     for city in SA_CITIES:
@@ -913,11 +978,19 @@ def build_master_history(
         conj_utc = next((r.get("conjunction_utc") for _, r in present if r.get("conjunction_utc")), None)
 
         cities: list[str] = []
+        observers: list[str] = []
+        seen_obs: set[str] = set()
         note_parts: list[str] = []
         for s, r in present:
             cities.extend(r.get("observer_cities", []))
-            if r.get("raw_note"):
-                note_parts.append(f"{s}: {r['raw_note'][:160]}")
+            raw_note = r.get("raw_note") or ""
+            if raw_note:
+                note_parts.append(f"{s}: {raw_note[:160]}")
+                for obs_name in extract_sa_observers(raw_note):
+                    norm_o = obs_name.lower()
+                    if norm_o not in seen_obs:
+                        seen_obs.add(norm_o)
+                        observers.append(obs_name)
         cities = sorted(set(cities))
 
         # Cross-source conflict detection
@@ -948,6 +1021,7 @@ def build_master_history(
             "first_of_month_gregorian": first_day,
             "eid_date_gregorian": eid_date,
             "observer_cities": cities,
+            "observers": observers,
             "sources": sources,
             "cross_source_conflict": bool(conflict_reasons),
             "conflict_note": " | ".join(conflict_reasons),

@@ -10,8 +10,19 @@ const AU_KM = 149597870.7;
 const MOON_RADIUS_KM = 1737.4;
 const EARTH_RAD_AU = 6378.137 / AU_KM;
 
+export const MIN_HIJRI_YEAR = 1;
+export const MAX_HIJRI_YEAR = 2400;
+
 const conjCache = new Map();
 const eveningTableCache = new Map();
+
+function setBounded(map, key, val, limit) {
+  if (map.size >= limit) {
+    const first = map.keys().next().value;
+    if (first !== undefined) map.delete(first);
+  }
+  map.set(key, val);
+}
 
 function getConjunctionsForDate(dateIso) {
   if (conjCache.has(dateIso)) return conjCache.get(dateIso);
@@ -20,7 +31,7 @@ function getConjunctionsForDate(dateIso) {
   const c1 = Astronomy.SearchMoonPhase(0, new Date(dayMs - 4 * 86400 * 1000), 6);
   const c2 = c1 ? Astronomy.SearchMoonPhase(0, new Date(c1.date.getTime() + 20 * 86400 * 1000), 15) : null;
   const res = { c1, c2 };
-  conjCache.set(dateIso, res);
+  setBounded(conjCache, dateIso, res, 300);
   return res;
 }
 
@@ -45,7 +56,7 @@ function buildEveningTable(dateIso) {
   }
   const { c1, c2 } = getConjunctionsForDate(dateIso);
   const tab = { y, m, d, t0Ms, stepMs, n, moonV, sunV, c1, c2 };
-  eveningTableCache.set(dateIso, tab);
+  setBounded(eveningTableCache, dateIso, tab, 40);
   return tab;
 }
 
@@ -449,8 +460,8 @@ export function stepHijriMonth(hijriYear, monthNum, delta) {
     m -= 12;
     y += 1;
   }
-  if (y < 1419) return { hijriYear: 1419, monthNum: 1 };
-  if (y > 1455) return { hijriYear: 1455, monthNum: 12 };
+  if (y < MIN_HIJRI_YEAR) return { hijriYear: MIN_HIJRI_YEAR, monthNum: 1 };
+  if (y > MAX_HIJRI_YEAR) return { hijriYear: MAX_HIJRI_YEAR, monthNum: 12 };
   return { hijriYear: y, monthNum: m };
 }
 
@@ -524,7 +535,7 @@ export function buildSingleLunarEvent(hijriYear, monthNum, refDate = new Date(),
     historicSaDate,
     historicSighted: obs ? obs.sighted : null,
   };
-  singleEventCache.set(cacheKey, ev);
+  setBounded(singleEventCache, cacheKey, ev, 300);
   return ev;
 }
 
@@ -537,7 +548,7 @@ export function buildHijriYearMonths(hijriYear, refDate = new Date(), historical
   for (let m = 1; m <= 12; m++) {
     list.push(buildSingleLunarEvent(hijriYear, m, refDate, obsByKey));
   }
-  yearMonthsCache.set(key, list);
+  setBounded(yearMonthsCache, key, list, 40);
   return list;
 }
 

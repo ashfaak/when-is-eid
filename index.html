@@ -45,7 +45,10 @@
                 <div id="month-popover" class="month-popover hidden" role="dialog" aria-label="Browse any Hijri month">
                   <div class="month-popover-header">
                     <button id="mp-prev-year" class="icon-btn" type="button" aria-label="Previous Hijri year">‹</button>
-                    <strong id="mp-year-label">1448 AH</strong>
+                    <div class="mp-year-wrap">
+                      <input id="mp-year-input" class="mp-year-input" type="number" min="1" max="2400" value="1448" aria-label="Hijri year" />
+                      <span class="mp-year-suffix">AH</span>
+                    </div>
                     <button id="mp-next-year" class="icon-btn" type="button" aria-label="Next Hijri year">›</button>
                     <button id="mp-jump-eid" class="link-btn" type="button">Next Eid</button>
                   </div>
@@ -105,6 +108,7 @@
               South Africa · National COSSA/UUCSA Network
             </div>
             <div id="hero-verdict" class="hero-verdict"></div>
+            <div id="hero-historic-detail" class="historic-detail hidden"></div>
             <div id="adha-timeline" class="adha-timeline hidden" aria-label="Dhul Hijjah to Eid al-Adha date progression"></div>
             <div id="eid-days-container" class="eid-days"></div>
             <p class="plain-reason simple-only" id="hero-plain-reason"></p>

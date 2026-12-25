@@ -165,7 +165,7 @@ def main() -> None:
 
     compact_obs = []
     for r in rows:
-        compact_obs.append({
+        item = {
             "hy": r["hijri_year"],
             "hm": r["hijri_month_num"],
             "hname": r["hijri_month_name"],
@@ -182,8 +182,12 @@ def main() -> None:
             "lag": r["sa_best_lag"],
             "age": r["sa_best_age"],
             "cities": r["observer_cities"],
+            "obs": r.get("observers", []),
             "src": r["sources"],
-        })
+        }
+        if r.get("cross_source_conflict") and r.get("conflict_note"):
+            item["conflict"] = r["conflict_note"]
+        compact_obs.append(item)
 
     payload = {
         "model": {

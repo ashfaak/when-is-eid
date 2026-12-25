@@ -13,6 +13,9 @@
       "Signal Hill",
       "Three Anchor Bay"
     ],
+    "observers": [
+      "Hashim Salie"
+    ],
     "sources": [
       "icop"
     ],
@@ -31,6 +34,9 @@
     "first_of_month_gregorian": "2000-11-28",
     "eid_date_gregorian": null,
     "observer_cities": [],
+    "observers": [
+      "Hashim Salie"
+    ],
     "sources": [
       "icop"
     ],
@@ -56,6 +62,9 @@
       "Port Elizabeth",
       "Signal Hill"
     ],
+    "observers": [
+      "Hashim Salie"
+    ],
     "sources": [
       "icop"
     ],
@@ -76,6 +85,10 @@
     "eid_date_gregorian": null,
     "observer_cities": [
       "Cape Town"
+    ],
+    "observers": [
+      "Hashim Salie",
+      "Dr. Abdurrazak Ebrahim"
     ],
     "sources": [
       "icop"
@@ -100,6 +113,9 @@
       "Johannesburg",
       "Three Anchor Bay"
     ],
+    "observers": [
+      "Dr. Abdurrazak Ebrahim"
+    ],
     "sources": [
       "icop"
     ],
@@ -120,6 +136,9 @@
     "eid_date_gregorian": "2002-02-23",
     "observer_cities": [
       "Cape Town"
+    ],
+    "observers": [
+      "Dr. Abdurrazak Ebrahim"
     ],
     "sources": [
       "icop"
@@ -143,6 +162,9 @@
       "Cape Town",
       "Three Anchor Bay"
     ],
+    "observers": [
+      "Dr. Abdurrazak Ebrahim"
+    ],
     "sources": [
       "icop"
     ],
@@ -165,6 +187,9 @@
       "Cape Town",
       "Three Anchor Bay"
     ],
+    "observers": [
+      "Dr. Abdurrazak Ebrahim"
+    ],
     "sources": [
       "icop"
     ],
@@ -186,6 +211,10 @@
     "observer_cities": [
       "Cape Town"
     ],
+    "observers": [
+      "Dr. Abdurrazak Ebrahim",
+      "Hashim Salie"
+    ],
     "sources": [
       "icop"
     ],
@@ -205,6 +234,10 @@
     "first_of_month_gregorian": "2003-10-27",
     "eid_date_gregorian": null,
     "observer_cities": [],
+    "observers": [
+      "Dr. Abdurrazak Ebrahim",
+      "Hashim Salie"
+    ],
     "sources": [
       "icop"
     ],
@@ -228,6 +261,10 @@
       "Cape Town",
       "Port Elizabeth"
     ],
+    "observers": [
+      "Dr. Abdurrazak Ebrahim",
+      "Hashim Salie"
+    ],
     "sources": [
       "icop"
     ],
@@ -248,6 +285,10 @@
     "observer_cities": [
       "Cape Town"
     ],
+    "observers": [
+      "Dr. Abdurrazak Ebrahim",
+      "Hashim Salie"
+    ],
     "sources": [
       "icop"
     ],
@@ -267,6 +308,9 @@
     "first_of_month_gregorian": "2004-10-16",
     "eid_date_gregorian": null,
     "observer_cities": [],
+    "observers": [
+      "Dr. Abdurrazak Ebrahim"
+    ],
     "sources": [
       "icop"
     ],
@@ -286,6 +330,10 @@
     "eid_date_gregorian": null,
     "observer_cities": [
       "Cape Town"
+    ],
+    "observers": [
+      "Hashim Salie",
+      "Dr. Abdurrazak Ebrahim"
     ],
     "sources": [
       "icop"
@@ -309,6 +357,9 @@
       "Cape Town",
       "Three Anchor Bay"
     ],
+    "observers": [
+      "Dr. Abdurrazak Ebrahim"
+    ],
     "sources": [
       "icop"
     ],
@@ -331,6 +382,9 @@
       "Bakoven",
       "Cape Town"
     ],
+    "observers": [
+      "Dr. Abdurrazak Ebrahim"
+    ],
     "sources": [
       "icop"
     ],
@@ -352,6 +406,9 @@
     "observer_cities": [
       "Cape Town"
     ],
+    "observers": [
+      "Dr. Abdurrazak Ebrahim"
+    ],
     "sources": [
       "icop"
     ],
@@ -371,6 +428,9 @@
     "first_of_month_gregorian": "2006-10-24",
     "eid_date_gregorian": "2006-10-24",
     "observer_cities": [],
+    "observers": [
+      "Dr. Abdurrazak Ebrahim"
+    ],
     "sources": [
       "icop"
     ],
@@ -390,6 +450,9 @@
     "first_of_month_gregorian": "2006-12-22",
     "eid_date_gregorian": "2006-12-31",
     "observer_cities": [],
+    "observers": [
+      "Dr. Abdurrazak Ebrahim"
+    ],
     "sources": [
       "icop"
     ],
@@ -413,6 +476,9 @@
       "Johannesburg",
       "Rustenburg"
     ],
+    "observers": [
+      "Dr. Abdurrazak Ebrahim"
+    ],
     "sources": [
       "icop"
     ],
@@ -432,6 +498,9 @@
     "first_of_month_gregorian": "2007-10-13",
     "eid_date_gregorian": "2007-10-13",
     "observer_cities": [],
+    "observers": [
+      "Dr. Abdurrazak Ebrahim"
+    ],
     "sources": [
       "icop"
     ],
@@ -452,6 +521,9 @@
     "eid_date_gregorian": "2007-12-20",
     "observer_cities": [
       "Cape Town"
+    ],
+    "observers": [
+      "Dr. Abdurrazak Ebrahim"
     ],
     "sources": [
       "icop"
@@ -477,6 +549,10 @@
       "Pretoria",
       "Signal Hill"
     ],
+    "observers": [
+      "Molvi Ashraf Dockrat",
+      "Dr. Abdurrazak Ebrahim"
+    ],
     "sources": [
       "icop"
     ],
@@ -499,6 +575,9 @@
       "Cape Town",
       "Signal Hill"
     ],
+    "observers": [
+      "Dr. Abdurrazak Ebrahim"
+    ],
     "sources": [
       "icop"
     ],
@@ -518,6 +597,9 @@
     "first_of_month_gregorian": "2008-11-29",
     "eid_date_gregorian": "2008-12-08",
     "observer_cities": [],
+    "observers": [
+      "Dr. Abdurrazak Ebrahim"
+    ],
     "sources": [
       "icop"
     ],
@@ -538,6 +620,10 @@
     "observer_cities": [
       "Cape Town",
       "Durban"
+    ],
+    "observers": [
+      "Rashid Motala",
+      "Dr. Abdurrazak Ebrahim"
     ],
     "sources": [
       "mcw",
@@ -564,6 +650,9 @@
       "Durban",
       "Signal Hill"
     ],
+    "observers": [
+      "Dr. Abdurrazak Ebrahim"
+    ],
     "sources": [
       "mcw",
       "icop"
@@ -586,6 +675,10 @@
     "observer_cities": [
       "Cape Town",
       "Durban"
+    ],
+    "observers": [
+      "Rashid Motala",
+      "Dr. Abdurrazak Ebrahim"
     ],
     "sources": [
       "mcw",
@@ -611,6 +704,10 @@
       "Durban",
       "Pietermaritzburg"
     ],
+    "observers": [
+      "Rashid Motala",
+      "Dr. Abdurrazak Ebrahim"
+    ],
     "sources": [
       "mcw",
       "icop"
@@ -634,6 +731,10 @@
       "Cape Town",
       "Durban"
     ],
+    "observers": [
+      "Rashid Motala",
+      "Dr. Abdurrazak Ebrahim"
+    ],
     "sources": [
       "mcw",
       "icop"
@@ -656,6 +757,10 @@
     "observer_cities": [
       "Cape Town",
       "Durban"
+    ],
+    "observers": [
+      "Rashid Motala",
+      "Dr. Abdurrazak Ebrahim"
     ],
     "sources": [
       "mcw",
@@ -681,6 +786,9 @@
       "Durban",
       "Three Anchor Bay"
     ],
+    "observers": [
+      "Dr. Abdurrazak Ebrahim"
+    ],
     "sources": [
       "mcw",
       "icop"
@@ -704,6 +812,10 @@
       "Cape Town",
       "Johannesburg"
     ],
+    "observers": [
+      "Rashid Motala",
+      "Dr. Abdurrazak Ebrahim"
+    ],
     "sources": [
       "mcw",
       "icop"
@@ -726,6 +838,10 @@
     "observer_cities": [
       "Cape Town"
     ],
+    "observers": [
+      "Ammar Tahir",
+      "Dr. Abdurrazak Ebrahim"
+    ],
     "sources": [
       "mcw",
       "icop"
@@ -747,6 +863,9 @@
     "eid_date_gregorian": "2012-08-19",
     "observer_cities": [
       "Cape Town"
+    ],
+    "observers": [
+      "Dr. Abdurrazak Ebrahim"
     ],
     "sources": [
       "mcw",
@@ -771,6 +890,10 @@
       "Cape Town",
       "Durban"
     ],
+    "observers": [
+      "Rashid Motala",
+      "Dr. Abdurrazak Ebrahim"
+    ],
     "sources": [
       "mcw",
       "icop"
@@ -793,6 +916,9 @@
     "observer_cities": [
       "Cape Town",
       "Durban"
+    ],
+    "observers": [
+      "Dr. Abdurrazak Ebrahim"
     ],
     "sources": [
       "mcw",
@@ -818,6 +944,10 @@
       "Durban",
       "Witbank"
     ],
+    "observers": [
+      "Shakil Vayani",
+      "Dr. Abdurrazak Ebrahim"
+    ],
     "sources": [
       "mcw",
       "icop"
@@ -840,6 +970,10 @@
     "observer_cities": [
       "Cape Town",
       "Durban"
+    ],
+    "observers": [
+      "Rashid Motala",
+      "Hashim Salie"
     ],
     "sources": [
       "mcw",
@@ -866,6 +1000,10 @@
       "Johannesburg",
       "Lagoon Beach"
     ],
+    "observers": [
+      "Abdullah Salie",
+      "Dr. Abdurrazak Ebrahim"
+    ],
     "sources": [
       "mcw",
       "icop"
@@ -890,6 +1028,9 @@
       "Durban",
       "Johannesburg",
       "Lagoon Beach"
+    ],
+    "observers": [
+      "Husain Sayanvala"
     ],
     "sources": [
       "mcw"
@@ -916,6 +1057,10 @@
       "Port Elizabeth",
       "Witbank"
     ],
+    "observers": [
+      "Muhammad Choonara",
+      "Hashim Salie"
+    ],
     "sources": [
       "mcw",
       "icop"
@@ -938,6 +1083,9 @@
     "observer_cities": [
       "Cape Town"
     ],
+    "observers": [
+      "Dr. Abdurrazak Ebrahim"
+    ],
     "sources": [
       "icop"
     ],
@@ -959,6 +1107,9 @@
     "observer_cities": [
       "Cape Town"
     ],
+    "observers": [
+      "Dr. Abdurrazak Ebrahim"
+    ],
     "sources": [
       "icop"
     ],
@@ -978,6 +1129,9 @@
     "eid_date_gregorian": "2015-09-24",
     "observer_cities": [
       "Cape Town"
+    ],
+    "observers": [
+      "Dr. Abdurrazak Ebrahim"
     ],
     "sources": [
       "icop"
@@ -999,6 +1153,9 @@
     "observer_cities": [
       "Cape Town",
       "Durban"
+    ],
+    "observers": [
+      "Rashid Motala"
     ],
     "sources": [
       "mcw"
@@ -1023,6 +1180,11 @@
       "Carolina",
       "Durban",
       "Witbank"
+    ],
+    "observers": [
+      "Shakil Vayani",
+      "Dr. Abdurrazak Ebrahim",
+      "Shaykh Suliman Gani"
     ],
     "sources": [
       "mcw",
@@ -1049,6 +1211,9 @@
       "Durban",
       "Johannesburg"
     ],
+    "observers": [
+      "Rashid Motala"
+    ],
     "sources": [
       "mcw"
     ],
@@ -1070,6 +1235,10 @@
     "observer_cities": [
       "Cape Town",
       "Durban"
+    ],
+    "observers": [
+      "Rashid Motala",
+      "Dr. Abdurrazak Ebrahim"
     ],
     "sources": [
       "mcw",
@@ -1093,6 +1262,10 @@
     "observer_cities": [
       "Cape Town",
       "Durban"
+    ],
+    "observers": [
+      "Rashid Motala",
+      "Dr. Abdurrazak Ebrahim"
     ],
     "sources": [
       "mcw",
@@ -1118,6 +1291,11 @@
       "Durban",
       "Witbank"
     ],
+    "observers": [
+      "Shakil Vayani",
+      "Rashid Motala",
+      "Dr. Abdurrazak Ebrahim"
+    ],
     "sources": [
       "mcw",
       "icop"
@@ -1142,6 +1320,10 @@
       "Durban",
       "Witbank"
     ],
+    "observers": [
+      "Shakil Vayani",
+      "Dr. Abdurrazak Ebrahim"
+    ],
     "sources": [
       "mcw",
       "icop"
@@ -1164,6 +1346,10 @@
     "observer_cities": [
       "Cape Town",
       "Durban"
+    ],
+    "observers": [
+      "Rashid Motala",
+      "Dr. Abdurrazak Ebrahim"
     ],
     "sources": [
       "mcw",
@@ -1188,6 +1374,10 @@
       "Cape Town",
       "Durban"
     ],
+    "observers": [
+      "Rashid Motala",
+      "Dr. Abdurrazak Ebrahim"
+    ],
     "sources": [
       "mcw",
       "icop"
@@ -1210,6 +1400,10 @@
     "observer_cities": [
       "Cape Town",
       "Durban"
+    ],
+    "observers": [
+      "Rashid Motala",
+      "Dr. Abdurrazak Ebrahim"
     ],
     "sources": [
       "mcw",
@@ -1235,6 +1429,10 @@
       "Durban",
       "Rustenburg"
     ],
+    "observers": [
+      "Tehseen Raza Hamdani",
+      "Dr. Abdurrazak Ebrahim"
+    ],
     "sources": [
       "mcw",
       "icop"
@@ -1257,6 +1455,9 @@
     "observer_cities": [
       "Durban"
     ],
+    "observers": [
+      "Rashid Motala"
+    ],
     "sources": [
       "mcw"
     ],
@@ -1277,6 +1478,9 @@
     "eid_date_gregorian": "2021-05-14",
     "observer_cities": [
       "Durban"
+    ],
+    "observers": [
+      "Rashid Motala"
     ],
     "sources": [
       "mcw"
@@ -1299,6 +1503,9 @@
     "observer_cities": [
       "Durban"
     ],
+    "observers": [
+      "Rashid Motala"
+    ],
     "sources": [
       "mcw"
     ],
@@ -1320,6 +1527,9 @@
     "observer_cities": [
       "Durban",
       "Pretoria"
+    ],
+    "observers": [
+      "Rashid Motala"
     ],
     "sources": [
       "wifaq_sa",
@@ -1344,6 +1554,7 @@
       "Durban",
       "Pretoria"
     ],
+    "observers": [],
     "sources": [
       "wifaq_sa",
       "mcw"
@@ -1366,6 +1577,9 @@
     "observer_cities": [
       "Durban",
       "Pretoria"
+    ],
+    "observers": [
+      "Rashid Motala"
     ],
     "sources": [
       "wifaq_sa",
@@ -1391,6 +1605,9 @@
       "Durban",
       "Pretoria"
     ],
+    "observers": [
+      "Rashid Motala"
+    ],
     "sources": [
       "wifaq_sa",
       "mcw"
@@ -1415,6 +1632,9 @@
       "Pretoria",
       "Rustenburg"
     ],
+    "observers": [
+      "Rashid Motala"
+    ],
     "sources": [
       "wifaq_sa",
       "mcw",
@@ -1438,6 +1658,9 @@
     "observer_cities": [
       "Durban"
     ],
+    "observers": [
+      "Rashid Motala"
+    ],
     "sources": [
       "wifaq_sa",
       "mcw"
@@ -1460,6 +1683,7 @@
     "observer_cities": [
       "Pretoria"
     ],
+    "observers": [],
     "sources": [
       "wifaq_sa",
       "mcw",
@@ -1481,6 +1705,7 @@
     "first_of_month_gregorian": "2024-04-11",
     "eid_date_gregorian": "2024-04-11",
     "observer_cities": [],
+    "observers": [],
     "sources": [
       "wifaq_sa"
     ],
@@ -1500,6 +1725,7 @@
     "first_of_month_gregorian": "2024-06-08",
     "eid_date_gregorian": "2024-06-17",
     "observer_cities": [],
+    "observers": [],
     "sources": [
       "wifaq_sa",
       "icop",
@@ -1521,6 +1747,7 @@
     "first_of_month_gregorian": "2025-03-02",
     "eid_date_gregorian": null,
     "observer_cities": [],
+    "observers": [],
     "sources": [
       "wifaq_sa",
       "hilalwatch_za"
@@ -1541,6 +1768,7 @@
     "first_of_month_gregorian": "2025-03-31",
     "eid_date_gregorian": "2025-03-31",
     "observer_cities": [],
+    "observers": [],
     "sources": [
       "wifaq_sa",
       "hilalwatch_za"
@@ -1561,6 +1789,7 @@
     "first_of_month_gregorian": "2025-05-29",
     "eid_date_gregorian": "2025-06-07",
     "observer_cities": [],
+    "observers": [],
     "sources": [
       "wifaq_sa",
       "hilalwatch_za"
@@ -1581,6 +1810,7 @@
     "first_of_month_gregorian": "2026-02-19",
     "eid_date_gregorian": null,
     "observer_cities": [],
+    "observers": [],
     "sources": [
       "wifaq_sa",
       "hilalwatch_za"
@@ -1601,6 +1831,7 @@
     "first_of_month_gregorian": "2026-03-21",
     "eid_date_gregorian": "2026-03-21",
     "observer_cities": [],
+    "observers": [],
     "sources": [
       "wifaq_sa",
       "hilalwatch_za"
@@ -1621,6 +1852,7 @@
     "first_of_month_gregorian": "2026-05-19",
     "eid_date_gregorian": "2026-05-28",
     "observer_cities": [],
+    "observers": [],
     "sources": [
       "wifaq_sa"
     ],

@@ -99,6 +99,9 @@
         "Signal Hill",
         "Three Anchor Bay"
       ],
+      "obs": [
+        "Hashim Salie"
+      ],
       "src": [
         "icop"
       ]
@@ -124,6 +127,10 @@
         "Stellenbosch",
         "Three Anchor Bay"
       ],
+      "obs": [
+        "Moh'd Yusuf Martin",
+        "Hashim Salie"
+      ],
       "src": [
         "icop"
       ]
@@ -145,6 +152,10 @@
       "lag": 36.9,
       "age": 17.93,
       "cities": [],
+      "obs": [
+        "Hashim Salie",
+        "Dr. John Caldwell"
+      ],
       "src": [
         "icop"
       ]
@@ -166,6 +177,9 @@
       "lag": 70.01,
       "age": 27.15,
       "cities": [],
+      "obs": [
+        "Hashim Salie"
+      ],
       "src": [
         "icop"
       ]
@@ -188,6 +202,10 @@
       "age": 20.13,
       "cities": [
         "Cape Town"
+      ],
+      "obs": [
+        "Dr. John Caldwell",
+        "Hashim Salie"
       ],
       "src": [
         "icop"
@@ -212,6 +230,9 @@
       "cities": [
         "Signal Hill"
       ],
+      "obs": [
+        "Hashim Salie"
+      ],
       "src": [
         "icop"
       ]
@@ -233,6 +254,9 @@
       "lag": 44.67,
       "age": 20.21,
       "cities": [],
+      "obs": [
+        "Dr. John Caldwell"
+      ],
       "src": [
         "icop"
       ]
@@ -260,6 +284,9 @@
         "Port Elizabeth",
         "Signal Hill"
       ],
+      "obs": [
+        "Hashim Salie"
+      ],
       "src": [
         "icop"
       ]
@@ -281,6 +308,9 @@
       "lag": 10.57,
       "age": 4.82,
       "cities": [],
+      "obs": [
+        "Hashim Salie"
+      ],
       "src": [
         "icop"
       ]
@@ -305,6 +335,10 @@
         "Cape Town",
         "Signal Hill"
       ],
+      "obs": [
+        "Hashim Salie",
+        "Dr. Abdurrazak Ebrahim"
+      ],
       "src": [
         "icop"
       ]
@@ -326,6 +360,9 @@
       "lag": 15.07,
       "age": 0.79,
       "cities": [],
+      "obs": [
+        "Dr. Abdurrazak Ebrahim"
+      ],
       "src": [
         "icop"
       ]
@@ -350,6 +387,10 @@
         "Cape Town",
         "Signal Hill"
       ],
+      "obs": [
+        "Muhammad Dockrat",
+        "Dr. Abdurrazak Ebrahim"
+      ],
       "src": [
         "icop"
       ]
@@ -372,6 +413,10 @@
       "age": 9.88,
       "cities": [
         "Cape Town"
+      ],
+      "obs": [
+        "Hashim Salie",
+        "Dr. Abdurrazak Ebrahim"
       ],
       "src": [
         "icop"
@@ -398,6 +443,9 @@
         "Johannesburg",
         "Three Anchor Bay"
       ],
+      "obs": [
+        "Dr. Abdurrazak Ebrahim"
+      ],
       "src": [
         "icop"
       ]
@@ -419,6 +467,7 @@
       "lag": 13.23,
       "age": 4.52,
       "cities": [],
+      "obs": [],
       "src": [
         "icop"
       ]
@@ -441,6 +490,9 @@
       "age": 10.01,
       "cities": [
         "Cape Town"
+      ],
+      "obs": [
+        "Dr. Abdurrazak Ebrahim"
       ],
       "src": [
         "icop"
@@ -467,6 +519,9 @@
         "Signal Hill",
         "Stellenbosch",
         "Three Anchor Bay"
+      ],
+      "obs": [
+        "Dr. Abdurrazak Ebrahim"
       ],
       "src": [
         "icop"
@@ -497,6 +552,9 @@
         "Signal Hill",
         "Three Anchor Bay"
       ],
+      "obs": [
+        "Dr. Abdurrazak Ebrahim"
+      ],
       "src": [
         "icop"
       ]
@@ -519,6 +577,9 @@
       "age": 28.74,
       "cities": [
         "Cape Town"
+      ],
+      "obs": [
+        "Dr. Abdurrazak Ebrahim"
       ],
       "src": [
         "icop"
@@ -544,6 +605,9 @@
         "Cape Town",
         "Three Anchor Bay"
       ],
+      "obs": [
+        "Dr. Abdurrazak Ebrahim"
+      ],
       "src": [
         "icop"
       ]
@@ -566,6 +630,9 @@
       "age": 29.08,
       "cities": [
         "Cape Town"
+      ],
+      "obs": [
+        "Dr. Abdurrazak Ebrahim"
       ],
       "src": [
         "icop"
@@ -591,6 +658,9 @@
         "Bakoven",
         "Cape Town"
       ],
+      "obs": [
+        "Dr. Abdurrazak Ebrahim"
+      ],
       "src": [
         "icop"
       ]
@@ -612,6 +682,9 @@
       "lag": 29.5,
       "age": 12.78,
       "cities": [],
+      "obs": [
+        "Dr. Abdurrazak Ebrahim"
+      ],
       "src": [
         "icop"
       ]
@@ -635,6 +708,9 @@
       "cities": [
         "Cape Town",
         "Three Anchor Bay"
+      ],
+      "obs": [
+        "Dr. Abdurrazak Ebrahim"
       ],
       "src": [
         "icop"
@@ -660,6 +736,9 @@
         "Cape Town",
         "Three Anchor Bay"
       ],
+      "obs": [
+        "Dr. Abdurrazak Ebrahim"
+      ],
       "src": [
         "icop"
       ]
@@ -683,6 +762,9 @@
       "cities": [
         "Cape Town",
         "Three Anchor Bay"
+      ],
+      "obs": [
+        "Dr. Abdurrazak Ebrahim"
       ],
       "src": [
         "icop"
@@ -709,6 +791,9 @@
         "Signal Hill",
         "Three Anchor Bay"
       ],
+      "obs": [
+        "Dr. Abdurrazak Ebrahim"
+      ],
       "src": [
         "icop"
       ]
@@ -731,6 +816,10 @@
       "age": 7.05,
       "cities": [
         "Cape Town"
+      ],
+      "obs": [
+        "Dr. Abdurrazak Ebrahim",
+        "Hashim Salie"
       ],
       "src": [
         "icop"
@@ -755,6 +844,9 @@
       "cities": [
         "Cape Town"
       ],
+      "obs": [
+        "Dr. Abdurrazak Ebrahim"
+      ],
       "src": [
         "icop"
       ]
@@ -776,6 +868,9 @@
       "lag": 35.34,
       "age": 20.76,
       "cities": [],
+      "obs": [
+        "Dr. Abdurrazak Ebrahim"
+      ],
       "src": [
         "icop"
       ]
@@ -797,6 +892,9 @@
       "lag": 58.17,
       "age": 35.05,
       "cities": [],
+      "obs": [
+        "Dr. Abdurrazak Ebrahim"
+      ],
       "src": [
         "icop"
       ]
@@ -818,6 +916,9 @@
       "lag": 73.05,
       "age": 32.78,
       "cities": [],
+      "obs": [
+        "Dr. Abdurrazak Ebrahim"
+      ],
       "src": [
         "icop"
       ]
@@ -843,6 +944,9 @@
         "Johannesburg",
         "Port Elizabeth"
       ],
+      "obs": [
+        "Dr. Abdurrazak Ebrahim"
+      ],
       "src": [
         "icop"
       ]
@@ -864,6 +968,9 @@
       "lag": 28.72,
       "age": 12.92,
       "cities": [],
+      "obs": [
+        "Dr. Abdurrazak Ebrahim"
+      ],
       "src": [
         "icop"
       ]
@@ -885,6 +992,10 @@
       "lag": 79.28,
       "age": 28.3,
       "cities": [],
+      "obs": [
+        "Dr. Abdurrazak Ebrahim",
+        "Hashim Salie"
+      ],
       "src": [
         "icop"
       ]
@@ -910,6 +1021,10 @@
         "Cape Town",
         "Port Elizabeth"
       ],
+      "obs": [
+        "Dr. Abdurrazak Ebrahim",
+        "Hashim Salie"
+      ],
       "src": [
         "icop"
       ]
@@ -931,6 +1046,9 @@
       "lag": 27.35,
       "age": 8.26,
       "cities": [],
+      "obs": [
+        "Dr. Abdurrazak Ebrahim"
+      ],
       "src": [
         "icop"
       ]
@@ -952,6 +1070,9 @@
       "lag": 30.97,
       "age": 17.58,
       "cities": [],
+      "obs": [
+        "Dr. Abdurrazak Ebrahim"
+      ],
       "src": [
         "icop"
       ]
@@ -976,6 +1097,9 @@
         "Cape Town",
         "Three Anchor Bay"
       ],
+      "obs": [
+        "Dr. Abdurrazak Ebrahim"
+      ],
       "src": [
         "icop"
       ]
@@ -997,6 +1121,9 @@
       "lag": 7.57,
       "age": 10.58,
       "cities": [],
+      "obs": [
+        "Dr. Abdurrazak Ebrahim"
+      ],
       "src": [
         "icop"
       ]
@@ -1018,6 +1145,9 @@
       "lag": 24.65,
       "age": 18.94,
       "cities": [],
+      "obs": [
+        "Dr. Abdurrazak Ebrahim"
+      ],
       "src": [
         "icop"
       ]
@@ -1043,6 +1173,9 @@
         "Signal Hill",
         "Stellenbosch"
       ],
+      "obs": [
+        "Dr. Abdurrazak Ebrahim"
+      ],
       "src": [
         "icop"
       ]
@@ -1064,6 +1197,9 @@
       "lag": 26.22,
       "age": 14.4,
       "cities": [],
+      "obs": [
+        "Dr. Abdurrazak Ebrahim"
+      ],
       "src": [
         "icop"
       ]
@@ -1087,6 +1223,9 @@
       "cities": [
         "Cape Town"
       ],
+      "obs": [
+        "Dr. Abdurrazak Ebrahim"
+      ],
       "src": [
         "icop"
       ]
@@ -1108,6 +1247,9 @@
       "lag": 32.95,
       "age": 14.17,
       "cities": [],
+      "obs": [
+        "Dr. Abdurrazak Ebrahim"
+      ],
       "src": [
         "icop"
       ]
@@ -1129,6 +1271,9 @@
       "lag": 25.03,
       "age": 19.41,
       "cities": [],
+      "obs": [
+        "Dr. Abdurrazak Ebrahim"
+      ],
       "src": [
         "icop"
       ]
@@ -1152,6 +1297,9 @@
       "cities": [
         "Signal Hill",
         "Stellenbosch"
+      ],
+      "obs": [
+        "Dr. Abdurrazak Ebrahim"
       ],
       "src": [
         "icop"
@@ -1177,6 +1325,9 @@
         "Cape Town",
         "Signal Hill"
       ],
+      "obs": [
+        "Dr. Abdurrazak Ebrahim"
+      ],
       "src": [
         "icop"
       ]
@@ -1199,6 +1350,9 @@
       "age": 12.63,
       "cities": [
         "Cape Town"
+      ],
+      "obs": [
+        "Dr. Abdurrazak Ebrahim"
       ],
       "src": [
         "icop"
@@ -1223,6 +1377,9 @@
       "cities": [
         "Cape Town"
       ],
+      "obs": [
+        "Dr. Abdurrazak Ebrahim"
+      ],
       "src": [
         "icop"
       ]
@@ -1245,6 +1402,10 @@
       "age": 30.38,
       "cities": [
         "Cape Town"
+      ],
+      "obs": [
+        "Hashim Salie",
+        "Dr. Abdurrazak Ebrahim"
       ],
       "src": [
         "icop"
@@ -1270,6 +1431,9 @@
         "Cape Town",
         "Three Anchor Bay"
       ],
+      "obs": [
+        "Dr. Abdurrazak Ebrahim"
+      ],
       "src": [
         "icop"
       ]
@@ -1292,6 +1456,9 @@
       "age": 26.7,
       "cities": [
         "Cape Town"
+      ],
+      "obs": [
+        "Dr. Abdurrazak Ebrahim"
       ],
       "src": [
         "icop"
@@ -1317,6 +1484,9 @@
         "Bakoven",
         "Cape Town"
       ],
+      "obs": [
+        "Dr. Abdurrazak Ebrahim"
+      ],
       "src": [
         "icop"
       ]
@@ -1339,6 +1509,9 @@
       "age": 26.74,
       "cities": [
         "Cape Town"
+      ],
+      "obs": [
+        "Dr. Abdurrazak Ebrahim"
       ],
       "src": [
         "icop"
@@ -1363,6 +1536,9 @@
       "cities": [
         "Cape Town"
       ],
+      "obs": [
+        "Dr. Abdurrazak Ebrahim"
+      ],
       "src": [
         "icop"
       ]
@@ -1386,6 +1562,9 @@
       "cities": [
         "Cape Town"
       ],
+      "obs": [
+        "Dr. Abdurrazak Ebrahim"
+      ],
       "src": [
         "icop"
       ]
@@ -1407,6 +1586,9 @@
       "lag": 40.53,
       "age": 23.33,
       "cities": [],
+      "obs": [
+        "Dr. Abdurrazak Ebrahim"
+      ],
       "src": [
         "icop"
       ]
@@ -1431,6 +1613,9 @@
         "Cape Town",
         "Pietermaritzburg"
       ],
+      "obs": [
+        "Dr. Abdurrazak Ebrahim"
+      ],
       "src": [
         "icop"
       ]
@@ -1453,6 +1638,9 @@
       "age": 20.69,
       "cities": [
         "Cape Town"
+      ],
+      "obs": [
+        "Dr. Abdurrazak Ebrahim"
       ],
       "src": [
         "icop"
@@ -1477,6 +1665,9 @@
       "cities": [
         "Cape Town"
       ],
+      "obs": [
+        "Dr. Abdurrazak Ebrahim"
+      ],
       "src": [
         "icop"
       ]
@@ -1498,6 +1689,9 @@
       "lag": 27.23,
       "age": 11.84,
       "cities": [],
+      "obs": [
+        "Dr. Abdurrazak Ebrahim"
+      ],
       "src": [
         "icop"
       ]
@@ -1522,6 +1716,9 @@
         "Signal Hill",
         "Stellenbosch"
       ],
+      "obs": [
+        "Dr. Abdurrazak Ebrahim"
+      ],
       "src": [
         "icop"
       ]
@@ -1543,6 +1740,9 @@
       "lag": 21.68,
       "age": 3.91,
       "cities": [],
+      "obs": [
+        "Dr. Abdurrazak Ebrahim"
+      ],
       "src": [
         "icop"
       ]
@@ -1564,6 +1764,9 @@
       "lag": 32.84,
       "age": 13.03,
       "cities": [],
+      "obs": [
+        "Dr. Abdurrazak Ebrahim"
+      ],
       "src": [
         "icop"
       ]
@@ -1585,6 +1788,9 @@
       "lag": 39.86,
       "age": 24.55,
       "cities": [],
+      "obs": [
+        "Dr. Abdurrazak Ebrahim"
+      ],
       "src": [
         "icop"
       ]
@@ -1606,6 +1812,9 @@
       "lag": 51.64,
       "age": 37.59,
       "cities": [],
+      "obs": [
+        "Dr. Abdurrazak Ebrahim"
+      ],
       "src": [
         "icop"
       ]
@@ -1627,6 +1836,9 @@
       "lag": 35.53,
       "age": 28.21,
       "cities": [],
+      "obs": [
+        "Dr. Abdurrazak Ebrahim"
+      ],
       "src": [
         "icop"
       ]
@@ -1648,6 +1860,9 @@
       "lag": 34.32,
       "age": 16.73,
       "cities": [],
+      "obs": [
+        "Dr. Abdurrazak Ebrahim"
+      ],
       "src": [
         "icop"
       ]
@@ -1673,6 +1888,9 @@
         "Johannesburg",
         "Rustenburg"
       ],
+      "obs": [
+        "Dr. Abdurrazak Ebrahim"
+      ],
       "src": [
         "icop"
       ]
@@ -1694,6 +1912,9 @@
       "lag": 26.58,
       "age": 11.91,
       "cities": [],
+      "obs": [
+        "Dr. Abdurrazak Ebrahim"
+      ],
       "src": [
         "icop"
       ]
@@ -1715,6 +1936,9 @@
       "lag": 47.91,
       "age": 18.31,
       "cities": [],
+      "obs": [
+        "Dr. Abdurrazak Ebrahim"
+      ],
       "src": [
         "icop"
       ]
@@ -1737,6 +1961,9 @@
       "age": 24.14,
       "cities": [
         "Cape Town"
+      ],
+      "obs": [
+        "Dr. Abdurrazak Ebrahim"
       ],
       "src": [
         "icop"
@@ -1761,6 +1988,9 @@
       "cities": [
         "Cape Town"
       ],
+      "obs": [
+        "Dr. Abdurrazak Ebrahim"
+      ],
       "src": [
         "icop"
       ]
@@ -1782,6 +2012,9 @@
       "lag": 35.77,
       "age": 20,
       "cities": [],
+      "obs": [
+        "Dr. Abdurrazak Ebrahim"
+      ],
       "src": [
         "icop"
       ]
@@ -1805,6 +2038,9 @@
       "cities": [
         "Cape Town"
       ],
+      "obs": [
+        "Dr. Abdurrazak Ebrahim"
+      ],
       "src": [
         "icop"
       ]
@@ -1826,6 +2062,9 @@
       "lag": 73.37,
       "age": 29.48,
       "cities": [],
+      "obs": [
+        "Dr. Abdurrazak Ebrahim"
+      ],
       "src": [
         "icop"
       ]
@@ -1853,6 +2092,10 @@
         "Pretoria",
         "Signal Hill"
       ],
+      "obs": [
+        "Molvi Ashraf Dockrat",
+        "Dr. Abdurrazak Ebrahim"
+      ],
       "src": [
         "icop"
       ]
@@ -1877,6 +2120,9 @@
         "Cape Town",
         "Signal Hill"
       ],
+      "obs": [
+        "Dr. Abdurrazak Ebrahim"
+      ],
       "src": [
         "icop"
       ]
@@ -1900,6 +2146,9 @@
       "cities": [
         "Cape Town"
       ],
+      "obs": [
+        "Dr. Abdurrazak Ebrahim"
+      ],
       "src": [
         "icop"
       ]
@@ -1921,6 +2170,9 @@
       "lag": 62.34,
       "age": 24.75,
       "cities": [],
+      "obs": [
+        "Dr. Abdurrazak Ebrahim"
+      ],
       "src": [
         "icop"
       ]
@@ -1942,6 +2194,9 @@
       "lag": 9.9,
       "age": 9.08,
       "cities": [],
+      "obs": [
+        "Dr. Abdurrazak Ebrahim"
+      ],
       "src": [
         "icop"
       ]
@@ -1963,6 +2218,9 @@
       "lag": 7.74,
       "age": 15.09,
       "cities": [],
+      "obs": [
+        "Dr. Abdurrazak Ebrahim"
+      ],
       "src": [
         "icop"
       ]
@@ -1984,6 +2242,9 @@
       "lag": 51.11,
       "age": 27.23,
       "cities": [],
+      "obs": [
+        "Dr. Abdurrazak Ebrahim"
+      ],
       "src": [
         "icop"
       ]
@@ -2008,6 +2269,9 @@
         "Cape Town",
         "Johannesburg"
       ],
+      "obs": [
+        "Dr. Abdurrazak Ebrahim"
+      ],
       "src": [
         "icop"
       ]
@@ -2029,6 +2293,9 @@
       "lag": 36.38,
       "age": 13.41,
       "cities": [],
+      "obs": [
+        "Dr. Abdurrazak Ebrahim"
+      ],
       "src": [
         "icop"
       ]
@@ -2052,6 +2319,10 @@
       "cities": [
         "Cape Town",
         "Durban"
+      ],
+      "obs": [
+        "Rashid Motala",
+        "Dr. Abdurrazak Ebrahim"
       ],
       "src": [
         "mcw",
@@ -2077,6 +2348,10 @@
       "cities": [
         "Cape Town",
         "Durban"
+      ],
+      "obs": [
+        "Rashid Motala",
+        "Dr. Abdurrazak Ebrahim"
       ],
       "src": [
         "mcw"
@@ -2104,6 +2379,9 @@
         "Durban",
         "Signal Hill"
       ],
+      "obs": [
+        "Dr. Abdurrazak Ebrahim"
+      ],
       "src": [
         "mcw",
         "icop"
@@ -2128,6 +2406,9 @@
       "cities": [
         "Cape Town"
       ],
+      "obs": [
+        "Dr. Abdurrazak Ebrahim"
+      ],
       "src": [
         "icop"
       ]
@@ -2151,6 +2432,10 @@
       "cities": [
         "Cape Town",
         "Durban"
+      ],
+      "obs": [
+        "Rashid Motala",
+        "Dr. Abdurrazak Ebrahim"
       ],
       "src": [
         "mcw",
@@ -2177,6 +2462,10 @@
         "Cape Town",
         "Durban"
       ],
+      "obs": [
+        "Rashid Motala",
+        "Dr. Abdurrazak Ebrahim"
+      ],
       "src": [
         "mcw",
         "icop"
@@ -2201,6 +2490,10 @@
       "cities": [
         "Cape Town",
         "Durban"
+      ],
+      "obs": [
+        "Rashid Motala",
+        "Dr. Abdurrazak Ebrahim"
       ],
       "src": [
         "mcw",
@@ -2228,6 +2521,10 @@
         "Durban",
         "Johannesburg"
       ],
+      "obs": [
+        "Rashid Motala",
+        "Dr. Abdurrazak Ebrahim"
+      ],
       "src": [
         "mcw",
         "icop"
@@ -2252,6 +2549,10 @@
       "cities": [
         "Cape Town",
         "Durban"
+      ],
+      "obs": [
+        "Rashid Motala",
+        "Dr. Abdurrazak Ebrahim"
       ],
       "src": [
         "mcw",
@@ -2278,6 +2579,10 @@
         "Cape Town",
         "Durban",
         "Johannesburg"
+      ],
+      "obs": [
+        "Rashid Motala",
+        "Dr. Abdurrazak Ebrahim"
       ],
       "src": [
         "mcw",
@@ -2307,6 +2612,9 @@
         "Signal Hill",
         "Three Anchor Bay"
       ],
+      "obs": [
+        "Dr. Abdurrazak Ebrahim"
+      ],
       "src": [
         "mcw",
         "icop"
@@ -2331,6 +2639,10 @@
       "cities": [
         "Cape Town",
         "Durban"
+      ],
+      "obs": [
+        "Rashid Motala",
+        "Dr. Abdurrazak Ebrahim"
       ],
       "src": [
         "mcw",
@@ -2357,6 +2669,10 @@
         "Cape Town",
         "Durban",
         "Pietermaritzburg"
+      ],
+      "obs": [
+        "Rashid Motala",
+        "Dr. Abdurrazak Ebrahim"
       ],
       "src": [
         "mcw",
@@ -2385,6 +2701,10 @@
         "Johannesburg",
         "Signal Hill"
       ],
+      "obs": [
+        "Rashid Motala",
+        "Dr. Abdurrazak Ebrahim"
+      ],
       "src": [
         "mcw",
         "icop"
@@ -2410,6 +2730,10 @@
         "Cape Town",
         "Durban"
       ],
+      "obs": [
+        "Rashid Motala",
+        "Dr. Abdurrazak Ebrahim"
+      ],
       "src": [
         "mcw",
         "icop"
@@ -2434,6 +2758,9 @@
       "cities": [
         "Cape Town"
       ],
+      "obs": [
+        "Dr. Abdurrazak Ebrahim"
+      ],
       "src": [
         "icop"
       ]
@@ -2457,6 +2784,9 @@
       "cities": [
         "Cape Town",
         "Durban"
+      ],
+      "obs": [
+        "Dr. Abdurrazak Ebrahim"
       ],
       "src": [
         "mcw",
@@ -2483,6 +2813,9 @@
         "Cape Town",
         "Durban"
       ],
+      "obs": [
+        "Dr. Abdurrazak Ebrahim"
+      ],
       "src": [
         "mcw",
         "icop"
@@ -2507,6 +2840,9 @@
       "cities": [
         "Cape Town",
         "Durban"
+      ],
+      "obs": [
+        "Dr. Abdurrazak Ebrahim"
       ],
       "src": [
         "mcw",
@@ -2533,6 +2869,10 @@
         "Cape Town",
         "Durban"
       ],
+      "obs": [
+        "Rashid Motala",
+        "Dr. Abdurrazak Ebrahim"
+      ],
       "src": [
         "mcw",
         "icop"
@@ -2556,6 +2896,10 @@
       "age": 32.74,
       "cities": [
         "Cape Town"
+      ],
+      "obs": [
+        "Rashid Motala",
+        "Dr. Abdurrazak Ebrahim"
       ],
       "src": [
         "mcw",
@@ -2582,6 +2926,10 @@
         "Cape Town",
         "Durban"
       ],
+      "obs": [
+        "Rashid Motala",
+        "Dr. Abdurrazak Ebrahim"
+      ],
       "src": [
         "mcw",
         "icop"
@@ -2607,6 +2955,10 @@
         "Cape Town",
         "Durban"
       ],
+      "obs": [
+        "Rashid Motala",
+        "Dr. Abdurrazak Ebrahim"
+      ],
       "src": [
         "mcw",
         "icop"
@@ -2631,6 +2983,10 @@
       "cities": [
         "Cape Town",
         "Durban"
+      ],
+      "obs": [
+        "Rashid Motala",
+        "Dr. Abdurrazak Ebrahim"
       ],
       "src": [
         "mcw",
@@ -2658,6 +3014,9 @@
         "Durban",
         "Three Anchor Bay"
       ],
+      "obs": [
+        "Dr. Abdurrazak Ebrahim"
+      ],
       "src": [
         "mcw",
         "icop"
@@ -2681,6 +3040,9 @@
       "age": 29.62,
       "cities": [
         "Cape Town"
+      ],
+      "obs": [
+        "Dr. Abdurrazak Ebrahim"
       ],
       "src": [
         "icop"
@@ -2706,6 +3068,10 @@
         "Cape Town",
         "Johannesburg"
       ],
+      "obs": [
+        "Rashid Motala",
+        "Dr. Abdurrazak Ebrahim"
+      ],
       "src": [
         "mcw",
         "icop"
@@ -2730,6 +3096,10 @@
       "cities": [
         "Cape Town",
         "Durban"
+      ],
+      "obs": [
+        "Rashid Motala",
+        "Dr. Abdurrazak Ebrahim"
       ],
       "src": [
         "mcw",
@@ -2757,6 +3127,10 @@
         "Durban",
         "Signal Hill"
       ],
+      "obs": [
+        "Rashid Motala",
+        "Dr. Abdurrazak Ebrahim"
+      ],
       "src": [
         "mcw",
         "icop"
@@ -2782,10 +3156,15 @@
         "Cape Town",
         "Durban"
       ],
+      "obs": [
+        "Rashid Motala",
+        "Dr. Abdurrazak Ebrahim"
+      ],
       "src": [
         "mcw",
         "icop"
-      ]
+      ],
+      "conflict": "sighted mismatch: mcw=False, icop=True | date mismatch: mcw=2012-01-26, icop=2012-01-25"
     },
     {
       "hy": 1433,
@@ -2807,6 +3186,10 @@
         "Cape Town",
         "Durban",
         "Johannesburg"
+      ],
+      "obs": [
+        "Rashid Motala",
+        "Dr. Abdurrazak Ebrahim"
       ],
       "src": [
         "mcw",
@@ -2831,6 +3214,9 @@
       "age": 25.61,
       "cities": [
         "Durban"
+      ],
+      "obs": [
+        "Rashid Motala"
       ],
       "src": [
         "mcw"
@@ -2858,6 +3244,9 @@
         "Johannesburg",
         "Rustenburg"
       ],
+      "obs": [
+        "Dr. Abdurrazak Ebrahim"
+      ],
       "src": [
         "mcw",
         "icop"
@@ -2882,6 +3271,10 @@
       "cities": [
         "Cape Town",
         "Durban"
+      ],
+      "obs": [
+        "Rashid Motala",
+        "Dr. Abdurrazak Ebrahim"
       ],
       "src": [
         "mcw",
@@ -2909,6 +3302,9 @@
         "Durban",
         "Signal Hill"
       ],
+      "obs": [
+        "Dr. Abdurrazak Ebrahim"
+      ],
       "src": [
         "mcw",
         "icop"
@@ -2933,6 +3329,10 @@
       "cities": [
         "Cape Town"
       ],
+      "obs": [
+        "Ammar Tahir",
+        "Dr. Abdurrazak Ebrahim"
+      ],
       "src": [
         "mcw",
         "icop"
@@ -2956,6 +3356,9 @@
       "age": 24.4,
       "cities": [
         "Cape Town"
+      ],
+      "obs": [
+        "Dr. Abdurrazak Ebrahim"
       ],
       "src": [
         "mcw",
@@ -2982,6 +3385,9 @@
         "Cape Town",
         "Durban"
       ],
+      "obs": [
+        "Dr. Abdurrazak Ebrahim"
+      ],
       "src": [
         "mcw",
         "icop"
@@ -3006,6 +3412,10 @@
       "cities": [
         "Cape Town",
         "Durban"
+      ],
+      "obs": [
+        "Rashid Motala",
+        "Dr. Abdurrazak Ebrahim"
       ],
       "src": [
         "mcw",
@@ -3032,6 +3442,9 @@
         "Cape Town",
         "Durban"
       ],
+      "obs": [
+        "Dr. Abdurrazak Ebrahim"
+      ],
       "src": [
         "mcw",
         "icop"
@@ -3056,6 +3469,10 @@
       "cities": [
         "Cape Town",
         "Durban"
+      ],
+      "obs": [
+        "Rashid Motala",
+        "Dr. Abdurrazak Ebrahim"
       ],
       "src": [
         "mcw",
@@ -3082,6 +3499,10 @@
         "Cape Town",
         "Durban"
       ],
+      "obs": [
+        "Rashid Motala",
+        "Dr. Abdurrazak Ebrahim"
+      ],
       "src": [
         "mcw",
         "icop"
@@ -3106,6 +3527,10 @@
       "cities": [
         "Cape Town",
         "Durban"
+      ],
+      "obs": [
+        "Rashid Motala",
+        "Dr. Abdurrazak Ebrahim"
       ],
       "src": [
         "mcw",
@@ -3132,6 +3557,10 @@
         "Cape Town",
         "Durban"
       ],
+      "obs": [
+        "Rashid Motala",
+        "Dr. Abdurrazak Ebrahim"
+      ],
       "src": [
         "mcw",
         "icop"
@@ -3157,6 +3586,10 @@
         "Cape Town",
         "Durban"
       ],
+      "obs": [
+        "Rashid Motala",
+        "Dr. Abdurrazak Ebrahim"
+      ],
       "src": [
         "mcw",
         "icop"
@@ -3181,6 +3614,10 @@
       "cities": [
         "Cape Town",
         "Durban"
+      ],
+      "obs": [
+        "Rashid Motala",
+        "Dr. Abdurrazak Ebrahim"
       ],
       "src": [
         "mcw",
@@ -3208,6 +3645,10 @@
         "Durban",
         "Johannesburg"
       ],
+      "obs": [
+        "Rashid Motala",
+        "Dr. Abdurrazak Ebrahim"
+      ],
       "src": [
         "mcw",
         "icop"
@@ -3232,6 +3673,9 @@
       "cities": [
         "Cape Town",
         "Durban"
+      ],
+      "obs": [
+        "Dr. Abdurrazak Ebrahim"
       ],
       "src": [
         "mcw",
@@ -3259,6 +3703,10 @@
         "Durban",
         "Witbank"
       ],
+      "obs": [
+        "Shakil Vayani",
+        "Dr. Abdurrazak Ebrahim"
+      ],
       "src": [
         "mcw",
         "icop"
@@ -3283,6 +3731,9 @@
       "cities": [
         "Cape Town",
         "Durban"
+      ],
+      "obs": [
+        "Dr. Abdurrazak Ebrahim"
       ],
       "src": [
         "mcw",
@@ -3309,6 +3760,10 @@
         "Cape Town",
         "Durban"
       ],
+      "obs": [
+        "Rashid Motala",
+        "Hashim Salie"
+      ],
       "src": [
         "mcw",
         "icop"
@@ -3333,6 +3788,9 @@
       "cities": [
         "Durban"
       ],
+      "obs": [
+        "Rashid Motala"
+      ],
       "src": [
         "mcw"
       ]
@@ -3355,6 +3813,10 @@
       "age": 16.39,
       "cities": [
         "Durban"
+      ],
+      "obs": [
+        "Rashid Motala",
+        "Dr. Abdurrazak Ebrahim"
       ],
       "src": [
         "mcw",
@@ -3382,6 +3844,10 @@
         "Durban",
         "Johannesburg"
       ],
+      "obs": [
+        "Rashid Motala",
+        "Dr. Abdurrazak Ebrahim"
+      ],
       "src": [
         "mcw",
         "icop"
@@ -3406,6 +3872,10 @@
       "cities": [
         "Cape Town",
         "Durban"
+      ],
+      "obs": [
+        "Rashid Motala",
+        "Dr. Abdurrazak Ebrahim"
       ],
       "src": [
         "mcw",
@@ -3432,6 +3902,9 @@
         "Durban",
         "Port Elizabeth"
       ],
+      "obs": [
+        "Rashid Motala"
+      ],
       "src": [
         "mcw"
       ]
@@ -3454,6 +3927,9 @@
       "age": 21.36,
       "cities": [
         "Durban"
+      ],
+      "obs": [
+        "Rashid Motala"
       ],
       "src": [
         "mcw"
@@ -3480,6 +3956,9 @@
         "Johannesburg",
         "Port Elizabeth"
       ],
+      "obs": [
+        "Rashid Motala"
+      ],
       "src": [
         "mcw"
       ]
@@ -3504,6 +3983,10 @@
         "Cape Town",
         "Durban",
         "Witbank"
+      ],
+      "obs": [
+        "Rashid Motala",
+        "Dr. Abdurrazak Ebrahim"
       ],
       "src": [
         "mcw",
@@ -3532,6 +4015,10 @@
         "Johannesburg",
         "Lagoon Beach"
       ],
+      "obs": [
+        "Abdullah Salie",
+        "Dr. Abdurrazak Ebrahim"
+      ],
       "src": [
         "mcw",
         "icop"
@@ -3559,6 +4046,9 @@
         "Johannesburg",
         "Lagoon Beach"
       ],
+      "obs": [
+        "Husain Sayanvala"
+      ],
       "src": [
         "mcw"
       ]
@@ -3580,6 +4070,7 @@
       "lag": 4.61,
       "age": 2.17,
       "cities": [],
+      "obs": [],
       "src": [
         "mcw"
       ]
@@ -3606,6 +4097,10 @@
         "Malabar",
         "Port Elizabeth",
         "Witbank"
+      ],
+      "obs": [
+        "Muhammad Choonara",
+        "Hashim Salie"
       ],
       "src": [
         "mcw",
@@ -3634,6 +4129,10 @@
         "Malabar",
         "Port Elizabeth"
       ],
+      "obs": [
+        "Muhammad Choonara",
+        "Dr. Abdurrazak Ebrahim"
+      ],
       "src": [
         "mcw",
         "icop"
@@ -3657,6 +4156,9 @@
       "age": 28.1,
       "cities": [
         "Cape Town"
+      ],
+      "obs": [
+        "Dr. Abdurrazak Ebrahim"
       ],
       "src": [
         "mcw",
@@ -3685,6 +4187,10 @@
         "Malabar",
         "Port Elizabeth"
       ],
+      "obs": [
+        "Rashid Motala",
+        "Dr. Abdurrazak Ebrahim"
+      ],
       "src": [
         "mcw",
         "icop"
@@ -3711,6 +4217,10 @@
         "Durban",
         "Johannesburg",
         "Pretoria"
+      ],
+      "obs": [
+        "Rashid Motala",
+        "Dr. Abdurrazak Ebrahim"
       ],
       "src": [
         "mcw",
@@ -3740,6 +4250,9 @@
         "Johannesburg",
         "Pretoria"
       ],
+      "obs": [
+        "Dr. Abdurrazak Ebrahim"
+      ],
       "src": [
         "mcw",
         "icop"
@@ -3764,6 +4277,10 @@
       "cities": [
         "Cape Town",
         "Durban"
+      ],
+      "obs": [
+        "Rashid Motala",
+        "Dr. Abdurrazak Ebrahim"
       ],
       "src": [
         "mcw",
@@ -3791,6 +4308,9 @@
         "Laudium",
         "Pretoria"
       ],
+      "obs": [
+        "Molvi Ashraf Dockrat"
+      ],
       "src": [
         "mcw"
       ]
@@ -3815,6 +4335,9 @@
         "Durban",
         "Pretoria"
       ],
+      "obs": [
+        "Molvi Ashraf Dockrat"
+      ],
       "src": [
         "mcw"
       ]
@@ -3837,6 +4360,9 @@
       "age": 25.3,
       "cities": [
         "Cape Town"
+      ],
+      "obs": [
+        "Dr. Abdurrazak Ebrahim"
       ],
       "src": [
         "icop"
@@ -3861,6 +4387,9 @@
       "cities": [
         "Cape Town"
       ],
+      "obs": [
+        "Dr. Abdurrazak Ebrahim"
+      ],
       "src": [
         "icop"
       ]
@@ -3884,6 +4413,9 @@
       "cities": [
         "Cape Town"
       ],
+      "obs": [
+        "Dr. Abdurrazak Ebrahim"
+      ],
       "src": [
         "mcw"
       ]
@@ -3906,6 +4438,9 @@
       "age": 16.88,
       "cities": [
         "Cape Town"
+      ],
+      "obs": [
+        "Dr. Abdurrazak Ebrahim"
       ],
       "src": [
         "mcw"
@@ -3931,6 +4466,10 @@
         "Cape Town",
         "Durban"
       ],
+      "obs": [
+        "Dr. Abdurrazak Ebrahim",
+        "Rashid Motala"
+      ],
       "src": [
         "mcw"
       ]
@@ -3955,6 +4494,9 @@
         "Cape Town",
         "Durban"
       ],
+      "obs": [
+        "Rashid Motala"
+      ],
       "src": [
         "mcw"
       ]
@@ -3977,6 +4519,9 @@
       "age": 27.4,
       "cities": [
         "Durban"
+      ],
+      "obs": [
+        "Rashid Motala"
       ],
       "src": [
         "mcw"
@@ -4001,6 +4546,9 @@
       "cities": [
         "Cape Town",
         "Durban"
+      ],
+      "obs": [
+        "Rashid Motala"
       ],
       "src": [
         "mcw"
@@ -4028,6 +4576,11 @@
         "Durban",
         "Witbank"
       ],
+      "obs": [
+        "Shakil Vayani",
+        "Dr. Abdurrazak Ebrahim",
+        "Shaykh Suliman Gani"
+      ],
       "src": [
         "mcw",
         "icop",
@@ -4054,6 +4607,10 @@
         "Cape Town",
         "Durban"
       ],
+      "obs": [
+        "Dr. Abdurrazak Ebrahim",
+        "Rashid Motala"
+      ],
       "src": [
         "mcw"
       ]
@@ -4079,6 +4636,9 @@
         "Durban",
         "Johannesburg"
       ],
+      "obs": [
+        "Rashid Motala"
+      ],
       "src": [
         "mcw"
       ]
@@ -4102,6 +4662,9 @@
       "cities": [
         "Cape Town",
         "Durban"
+      ],
+      "obs": [
+        "Rashid Motala"
       ],
       "src": [
         "mcw"
@@ -4128,6 +4691,9 @@
         "Durban",
         "Johannesburg"
       ],
+      "obs": [
+        "Rashid Motala"
+      ],
       "src": [
         "mcw"
       ]
@@ -4151,6 +4717,9 @@
       "cities": [
         "Cape Town",
         "Durban"
+      ],
+      "obs": [
+        "Rashid Motala"
       ],
       "src": [
         "mcw"
@@ -4176,6 +4745,10 @@
         "Cape Town",
         "Durban"
       ],
+      "obs": [
+        "Rashid Motala",
+        "Dr. Abdurrazak Ebrahim"
+      ],
       "src": [
         "mcw",
         "icop"
@@ -4200,6 +4773,10 @@
       "cities": [
         "Cape Town",
         "Durban"
+      ],
+      "obs": [
+        "Rashid Motala",
+        "Dr. Abdurrazak Ebrahim"
       ],
       "src": [
         "mcw",
@@ -4227,6 +4804,9 @@
         "Cape Town",
         "Durban"
       ],
+      "obs": [
+        "Rashid Motala"
+      ],
       "src": [
         "mcw"
       ]
@@ -4249,6 +4829,9 @@
       "age": 3.82,
       "cities": [
         "Durban"
+      ],
+      "obs": [
+        "Rashid Motala"
       ],
       "src": [
         "mcw"
@@ -4273,6 +4856,9 @@
       "cities": [
         "Durban"
       ],
+      "obs": [
+        "Rashid Motala"
+      ],
       "src": [
         "mcw"
       ]
@@ -4296,6 +4882,10 @@
       "cities": [
         "Cape Town",
         "Durban"
+      ],
+      "obs": [
+        "Rashid Motala",
+        "Dr. Abdurrazak Ebrahim"
       ],
       "src": [
         "mcw",
@@ -4322,6 +4912,10 @@
         "Cape Town",
         "Durban"
       ],
+      "obs": [
+        "Rashid Motala",
+        "Dr. Abdurrazak Ebrahim"
+      ],
       "src": [
         "mcw",
         "icop"
@@ -4347,11 +4941,17 @@
         "Cape Town",
         "Durban"
       ],
+      "obs": [
+        "Rashid Motala",
+        "Dr. Abdurrazak Ebrahim",
+        "Hafiz Dr. Ayyub Patel"
+      ],
       "src": [
         "mcw",
         "icop",
         "icouk"
-      ]
+      ],
+      "conflict": "sighted mismatch: mcw=False, icouk=True"
     },
     {
       "hy": 1439,
@@ -4373,6 +4973,11 @@
         "Cape Town",
         "Durban",
         "Witbank"
+      ],
+      "obs": [
+        "Shakil Vayani",
+        "Rashid Motala",
+        "Dr. Abdurrazak Ebrahim"
       ],
       "src": [
         "mcw",
@@ -4399,6 +5004,10 @@
         "Cape Town",
         "Durban"
       ],
+      "obs": [
+        "Rashid Motala",
+        "Dr. Abdurrazak Ebrahim"
+      ],
       "src": [
         "mcw",
         "icop"
@@ -4423,6 +5032,10 @@
       "cities": [
         "Cape Town",
         "Durban"
+      ],
+      "obs": [
+        "Rashid Motala",
+        "Dr. Abdurrazak Ebrahim"
       ],
       "src": [
         "mcw",
@@ -4449,6 +5062,10 @@
         "Cape Town",
         "Durban"
       ],
+      "obs": [
+        "Rashid Motala",
+        "Dr. Abdurrazak Ebrahim"
+      ],
       "src": [
         "mcw",
         "icop"
@@ -4474,6 +5091,10 @@
         "Cape Town",
         "Durban"
       ],
+      "obs": [
+        "Rashid Motala",
+        "Dr. Abdurrazak Ebrahim"
+      ],
       "src": [
         "mcw",
         "icop"
@@ -4497,6 +5118,9 @@
       "age": 15.57,
       "cities": [
         "Cape Town"
+      ],
+      "obs": [
+        "Dr. Abdurrazak Ebrahim"
       ],
       "src": [
         "mcw",
@@ -4523,6 +5147,9 @@
         "Cape Town",
         "Durban"
       ],
+      "obs": [
+        "Dr. Abdurrazak Ebrahim"
+      ],
       "src": [
         "mcw",
         "icop"
@@ -4547,6 +5174,9 @@
       "cities": [
         "Durban"
       ],
+      "obs": [
+        "Rashid Motala"
+      ],
       "src": [
         "mcw"
       ]
@@ -4569,6 +5199,9 @@
       "age": 31.16,
       "cities": [
         "Durban"
+      ],
+      "obs": [
+        "Rashid Motala"
       ],
       "src": [
         "mcw"
@@ -4595,6 +5228,10 @@
         "Durban",
         "Witbank"
       ],
+      "obs": [
+        "Shakil Vayani",
+        "Dr. Abdurrazak Ebrahim"
+      ],
       "src": [
         "mcw",
         "icop"
@@ -4619,6 +5256,10 @@
       "cities": [
         "Cape Town",
         "Durban"
+      ],
+      "obs": [
+        "Rashid Motala",
+        "Dr. Abdurrazak Ebrahim"
       ],
       "src": [
         "mcw",
@@ -4645,6 +5286,10 @@
         "Durban",
         "Johannesburg"
       ],
+      "obs": [
+        "Rashid Motala",
+        "Dr. Abdurrazak Ebrahim"
+      ],
       "src": [
         "mcw",
         "icop"
@@ -4669,6 +5314,10 @@
       "cities": [
         "Cape Town",
         "Durban"
+      ],
+      "obs": [
+        "Rashid Motala",
+        "Dr. Abdurrazak Ebrahim"
       ],
       "src": [
         "mcw",
@@ -4695,6 +5344,10 @@
         "Cape Town",
         "Durban"
       ],
+      "obs": [
+        "Rashid Motala",
+        "Dr. Abdurrazak Ebrahim"
+      ],
       "src": [
         "mcw",
         "icop"
@@ -4719,6 +5372,9 @@
       "cities": [
         "Durban"
       ],
+      "obs": [
+        "Rashid Motala"
+      ],
       "src": [
         "mcw"
       ]
@@ -4741,6 +5397,9 @@
       "age": 12.7,
       "cities": [
         "Durban"
+      ],
+      "obs": [
+        "Rashid Motala"
       ],
       "src": [
         "mcw"
@@ -4765,6 +5424,10 @@
       "cities": [
         "Cape Town",
         "Durban"
+      ],
+      "obs": [
+        "Rashid Motala",
+        "Dr. Abdurrazak Ebrahim"
       ],
       "src": [
         "mcw",
@@ -4791,6 +5454,10 @@
         "Cape Town",
         "Durban"
       ],
+      "obs": [
+        "Rashid Motala",
+        "Dr. Abdurrazak Ebrahim"
+      ],
       "src": [
         "mcw",
         "icop"
@@ -4815,6 +5482,10 @@
       "cities": [
         "Cape Town",
         "Durban"
+      ],
+      "obs": [
+        "Rashid Motala",
+        "Dr. Abdurrazak Ebrahim"
       ],
       "src": [
         "mcw",
@@ -4841,6 +5512,10 @@
         "Cape Town",
         "Durban"
       ],
+      "obs": [
+        "Rashid Motala",
+        "Dr. Abdurrazak Ebrahim"
+      ],
       "src": [
         "mcw",
         "icop"
@@ -4864,6 +5539,9 @@
       "age": 7.38,
       "cities": [
         "Cape Town"
+      ],
+      "obs": [
+        "Dr. Abdurrazak Ebrahim"
       ],
       "src": [
         "mcw",
@@ -4889,6 +5567,10 @@
       "cities": [
         "Cape Town",
         "Durban"
+      ],
+      "obs": [
+        "Rashid Motala",
+        "Dr. Abdurrazak Ebrahim"
       ],
       "src": [
         "mcw",
@@ -4916,6 +5598,10 @@
         "Durban",
         "Rustenburg"
       ],
+      "obs": [
+        "Tehseen Raza Hamdani",
+        "Dr. Abdurrazak Ebrahim"
+      ],
       "src": [
         "mcw",
         "icop"
@@ -4940,6 +5626,9 @@
       "cities": [
         "Durban"
       ],
+      "obs": [
+        "Rashid Motala"
+      ],
       "src": [
         "mcw"
       ]
@@ -4962,6 +5651,9 @@
       "age": 22.05,
       "cities": [
         "Durban"
+      ],
+      "obs": [
+        "Rashid Motala"
       ],
       "src": [
         "mcw"
@@ -4986,6 +5678,9 @@
       "cities": [
         "Durban"
       ],
+      "obs": [
+        "Rashid Motala"
+      ],
       "src": [
         "mcw"
       ]
@@ -5008,6 +5703,9 @@
       "age": 29.02,
       "cities": [
         "Durban"
+      ],
+      "obs": [
+        "Rashid Motala"
       ],
       "src": [
         "mcw"
@@ -5032,6 +5730,9 @@
       "cities": [
         "Durban"
       ],
+      "obs": [
+        "Rashid Motala"
+      ],
       "src": [
         "mcw"
       ]
@@ -5054,6 +5755,9 @@
       "age": 12.34,
       "cities": [
         "Durban"
+      ],
+      "obs": [
+        "Rashid Motala"
       ],
       "src": [
         "mcw"
@@ -5078,6 +5782,9 @@
       "cities": [
         "Durban"
       ],
+      "obs": [
+        "Rashid Motala"
+      ],
       "src": [
         "mcw"
       ]
@@ -5100,6 +5807,9 @@
       "age": 21.76,
       "cities": [
         "Durban"
+      ],
+      "obs": [
+        "Rashid Motala"
       ],
       "src": [
         "wifaq_sa",
@@ -5125,6 +5835,9 @@
       "cities": [
         "Durban"
       ],
+      "obs": [
+        "Rashid Motala"
+      ],
       "src": [
         "mcw"
       ]
@@ -5147,6 +5860,9 @@
       "age": 20.5,
       "cities": [
         "Durban"
+      ],
+      "obs": [
+        "Rashid Motala"
       ],
       "src": [
         "mcw"
@@ -5172,6 +5888,9 @@
         "Durban",
         "Zeerust"
       ],
+      "obs": [
+        "Rashid Motala"
+      ],
       "src": [
         "wifaq_sa",
         "mcw"
@@ -5196,6 +5915,9 @@
       "cities": [
         "Durban"
       ],
+      "obs": [
+        "Rashid Motala"
+      ],
       "src": [
         "mcw"
       ]
@@ -5218,6 +5940,9 @@
       "age": 25.91,
       "cities": [
         "Durban"
+      ],
+      "obs": [
+        "Rashid Motala"
       ],
       "src": [
         "mcw"
@@ -5242,6 +5967,7 @@
       "cities": [
         "Durban"
       ],
+      "obs": [],
       "src": [
         "mcw"
       ]
@@ -5265,6 +5991,9 @@
       "cities": [
         "Durban"
       ],
+      "obs": [
+        "Rashid Motala"
+      ],
       "src": [
         "mcw"
       ]
@@ -5287,6 +6016,9 @@
       "age": 20.05,
       "cities": [
         "Durban"
+      ],
+      "obs": [
+        "Rashid Motala"
       ],
       "src": [
         "mcw"
@@ -5312,6 +6044,9 @@
         "Durban",
         "Pretoria"
       ],
+      "obs": [
+        "Rashid Motala"
+      ],
       "src": [
         "mcw"
       ]
@@ -5335,6 +6070,9 @@
       "cities": [
         "Durban",
         "Pretoria"
+      ],
+      "obs": [
+        "Rashid Motala"
       ],
       "src": [
         "mcw"
@@ -5360,6 +6098,9 @@
         "Durban",
         "Pretoria"
       ],
+      "obs": [
+        "Rashid Motala"
+      ],
       "src": [
         "mcw"
       ]
@@ -5384,6 +6125,9 @@
         "Durban",
         "Pretoria"
       ],
+      "obs": [
+        "Rashid Motala"
+      ],
       "src": [
         "mcw"
       ]
@@ -5407,6 +6151,9 @@
       "cities": [
         "Durban",
         "Pretoria"
+      ],
+      "obs": [
+        "Rashid Motala"
       ],
       "src": [
         "wifaq_sa",
@@ -5433,6 +6180,7 @@
         "Durban",
         "Pretoria"
       ],
+      "obs": [],
       "src": [
         "wifaq_sa",
         "mcw"
@@ -5458,6 +6206,7 @@
         "Durban",
         "Pretoria"
       ],
+      "obs": [],
       "src": [
         "wifaq_sa",
         "mcw"
@@ -5482,6 +6231,9 @@
       "cities": [
         "Durban",
         "Pretoria"
+      ],
+      "obs": [
+        "Rashid Motala"
       ],
       "src": [
         "wifaq_sa",
@@ -5509,6 +6261,7 @@
         "Durban",
         "Pretoria"
       ],
+      "obs": [],
       "src": [
         "wifaq_sa",
         "mcw"
@@ -5533,6 +6286,9 @@
       "cities": [
         "Durban",
         "Pretoria"
+      ],
+      "obs": [
+        "Rashid Motala"
       ],
       "src": [
         "wifaq_sa",
@@ -5560,6 +6316,7 @@
         "Durban",
         "Pretoria"
       ],
+      "obs": [],
       "src": [
         "wifaq_sa",
         "mcw"
@@ -5584,6 +6341,9 @@
       "cities": [
         "Durban",
         "Pretoria"
+      ],
+      "obs": [
+        "Rashid Motala"
       ],
       "src": [
         "wifaq_sa",
@@ -5611,6 +6371,9 @@
         "Durban",
         "Pretoria"
       ],
+      "obs": [
+        "Rashid Motala"
+      ],
       "src": [
         "wifaq_sa",
         "mcw"
@@ -5636,6 +6399,7 @@
         "Durban",
         "Pretoria"
       ],
+      "obs": [],
       "src": [
         "wifaq_sa",
         "mcw",
@@ -5662,6 +6426,7 @@
         "Durban",
         "Pretoria"
       ],
+      "obs": [],
       "src": [
         "wifaq_sa",
         "mcw"
@@ -5687,6 +6452,9 @@
         "Durban",
         "Pretoria"
       ],
+      "obs": [
+        "Rashid Motala"
+      ],
       "src": [
         "wifaq_sa",
         "mcw"
@@ -5711,6 +6479,9 @@
       "cities": [
         "Durban",
         "Pretoria"
+      ],
+      "obs": [
+        "Rashid Motala"
       ],
       "src": [
         "wifaq_sa",
@@ -5738,6 +6509,9 @@
         "Pretoria",
         "Rustenburg"
       ],
+      "obs": [
+        "Rashid Motala"
+      ],
       "src": [
         "wifaq_sa",
         "mcw",
@@ -5764,6 +6538,9 @@
         "Durban",
         "Pretoria"
       ],
+      "obs": [
+        "Rashid Motala"
+      ],
       "src": [
         "wifaq_sa",
         "mcw"
@@ -5788,6 +6565,9 @@
       "cities": [
         "Durban"
       ],
+      "obs": [
+        "Rashid Motala"
+      ],
       "src": [
         "wifaq_sa",
         "mcw"
@@ -5810,6 +6590,7 @@
       "lag": 36.08,
       "age": 21.04,
       "cities": [],
+      "obs": [],
       "src": [
         "wifaq_sa"
       ]
@@ -5831,6 +6612,9 @@
       "lag": 58.5,
       "age": 30.17,
       "cities": [],
+      "obs": [
+        "Rashid Motala"
+      ],
       "src": [
         "wifaq_sa",
         "mcw",
@@ -5855,6 +6639,9 @@
       "age": 14.33,
       "cities": [
         "Durban"
+      ],
+      "obs": [
+        "Rashid Motala"
       ],
       "src": [
         "wifaq_sa",
@@ -5881,6 +6668,9 @@
         "Durban",
         "Pretoria"
       ],
+      "obs": [
+        "Rashid Motala"
+      ],
       "src": [
         "wifaq_sa",
         "mcw"
@@ -5904,6 +6694,9 @@
       "age": 31.97,
       "cities": [
         "Durban"
+      ],
+      "obs": [
+        "Rashid Motala"
       ],
       "src": [
         "wifaq_sa",
@@ -5929,6 +6722,9 @@
       "cities": [
         "Durban"
       ],
+      "obs": [
+        "Rashid Motala"
+      ],
       "src": [
         "wifaq_sa",
         "mcw"
@@ -5951,6 +6747,7 @@
       "lag": 74.73,
       "age": 29.1,
       "cities": [],
+      "obs": [],
       "src": [
         "wifaq_sa"
       ]
@@ -5974,6 +6771,7 @@
       "cities": [
         "Pretoria"
       ],
+      "obs": [],
       "src": [
         "wifaq_sa",
         "mcw",
@@ -5997,6 +6795,7 @@
       "lag": 29.5,
       "age": 21.59,
       "cities": [],
+      "obs": [],
       "src": [
         "wifaq_sa"
       ]
@@ -6018,6 +6817,7 @@
       "lag": 58.54,
       "age": 36.16,
       "cities": [],
+      "obs": [],
       "src": [
         "wifaq_sa",
         "hilalwatch_za"
@@ -6040,6 +6840,7 @@
       "lag": 45.31,
       "age": 26.75,
       "cities": [],
+      "obs": [],
       "src": [
         "wifaq_sa",
         "icop",
@@ -6063,6 +6864,7 @@
       "lag": 26.9,
       "age": 16.53,
       "cities": [],
+      "obs": [],
       "src": [
         "wifaq_sa"
       ]
@@ -6084,6 +6886,7 @@
       "lag": 57.82,
       "age": 28.5,
       "cities": [],
+      "obs": [],
       "src": [
         "wifaq_sa",
         "hilalwatch_za"
@@ -6106,6 +6909,7 @@
       "lag": 24.91,
       "age": 14,
       "cities": [],
+      "obs": [],
       "src": [
         "wifaq_sa",
         "hilalwatch_za"
@@ -6128,6 +6932,7 @@
       "lag": 45.87,
       "age": 22.02,
       "cities": [],
+      "obs": [],
       "src": [
         "wifaq_sa",
         "hilalwatch_za"
@@ -6150,10 +6955,12 @@
       "lag": 69.42,
       "age": 28.47,
       "cities": [],
+      "obs": [],
       "src": [
         "wifaq_sa",
         "hilalwatch_za"
-      ]
+      ],
+      "conflict": "sighted mismatch: wifaq_sa=True, hilalwatch_za=False | date mismatch: wifaq_sa=2024-11-03, hilalwatch_za=2024-11-04"
     },
     {
       "hy": 1446,
@@ -6172,6 +6979,7 @@
       "lag": 36.04,
       "age": 11.35,
       "cities": [],
+      "obs": [],
       "src": [
         "wifaq_sa",
         "hilalwatch_za"
@@ -6194,6 +7002,7 @@
       "lag": 54.67,
       "age": 19.55,
       "cities": [],
+      "obs": [],
       "src": [
         "wifaq_sa"
       ]
@@ -6215,6 +7024,7 @@
       "lag": 19.72,
       "age": 5.28,
       "cities": [],
+      "obs": [],
       "src": [
         "wifaq_sa",
         "hilalwatch_za"
@@ -6237,6 +7047,7 @@
       "lag": 25.39,
       "age": 15.88,
       "cities": [],
+      "obs": [],
       "src": [
         "wifaq_sa",
         "hilalwatch_za"
@@ -6259,6 +7070,7 @@
       "lag": 39.03,
       "age": 29.15,
       "cities": [],
+      "obs": [],
       "src": [
         "wifaq_sa",
         "hilalwatch_za"
@@ -6281,6 +7093,7 @@
       "lag": 22.6,
       "age": 20.14,
       "cities": [],
+      "obs": [],
       "src": [
         "wifaq_sa",
         "hilalwatch_za"
@@ -6303,6 +7116,7 @@
       "lag": 72.68,
       "age": 36.36,
       "cities": [],
+      "obs": [],
       "src": [
         "wifaq_sa",
         "hilalwatch_za"
@@ -6325,6 +7139,7 @@
       "lag": 64.26,
       "age": 28.9,
       "cities": [],
+      "obs": [],
       "src": [
         "wifaq_sa",
         "hilalwatch_za"
@@ -6347,6 +7162,7 @@
       "lag": 44.84,
       "age": 20.44,
       "cities": [],
+      "obs": [],
       "src": [
         "wifaq_sa",
         "hilalwatch_za"
@@ -6369,6 +7185,7 @@
       "lag": 79.36,
       "age": 34.27,
       "cities": [],
+      "obs": [],
       "src": [
         "wifaq_sa",
         "hilalwatch_za"
@@ -6391,6 +7208,7 @@
       "lag": 45.48,
       "age": 20.8,
       "cities": [],
+      "obs": [],
       "src": [
         "wifaq_sa",
         "hilalwatch_za"
@@ -6413,6 +7231,7 @@
       "lag": 67.88,
       "age": 28.67,
       "cities": [],
+      "obs": [],
       "src": [
         "wifaq_sa",
         "hilalwatch_za"
@@ -6435,6 +7254,7 @@
       "lag": 31.7,
       "age": 10.75,
       "cities": [],
+      "obs": [],
       "src": [
         "wifaq_sa",
         "hilalwatch_za"
@@ -6457,6 +7277,7 @@
       "lag": 45.25,
       "age": 16.21,
       "cities": [],
+      "obs": [],
       "src": [
         "wifaq_sa",
         "hilalwatch_za"
@@ -6479,6 +7300,7 @@
       "lag": 41.39,
       "age": 21.17,
       "cities": [],
+      "obs": [],
       "src": [
         "wifaq_sa",
         "hilalwatch_za"
@@ -6501,6 +7323,7 @@
       "lag": 39.3,
       "age": 28.76,
       "cities": [],
+      "obs": [],
       "src": [
         "wifaq_sa",
         "hilalwatch_za"
@@ -6523,6 +7346,7 @@
       "lag": 11.12,
       "age": 14.92,
       "cities": [],
+      "obs": [],
       "src": [
         "wifaq_sa",
         "hilalwatch_za"
@@ -6545,6 +7369,7 @@
       "lag": 32.65,
       "age": 27.94,
       "cities": [],
+      "obs": [],
       "src": [
         "wifaq_sa",
         "hilalwatch_za"
@@ -6567,6 +7392,7 @@
       "lag": 24.24,
       "age": 19.45,
       "cities": [],
+      "obs": [],
       "src": [
         "wifaq_sa"
       ]
@@ -6588,6 +7414,7 @@
       "lag": 89.34,
       "age": 36.49,
       "cities": [],
+      "obs": [],
       "src": [
         "wifaq_sa",
         "hilalwatch_za"
@@ -6610,6 +7437,7 @@
       "lag": 77.12,
       "age": 29.82,
       "cities": [],
+      "obs": [],
       "src": [
         "wifaq_sa",
         "hilalwatch_za"
@@ -6632,6 +7460,7 @@
       "lag": 58.84,
       "age": 22.63,
       "cities": [],
+      "obs": [],
       "src": [
         "wifaq_sa",
         "hilalwatch_za"
@@ -6654,6 +7483,7 @@
       "lag": 31.66,
       "age": 13.13,
       "cities": [],
+      "obs": [],
       "src": [
         "wifaq_sa",
         "hilalwatch_za"
@@ -6676,6 +7506,7 @@
       "lag": 63.39,
       "age": 25.1,
       "cities": [],
+      "obs": [],
       "src": [
         "wifaq_sa",
         "hilalwatch_za"
@@ -6698,6 +7529,7 @@
       "lag": 29.89,
       "age": 10.32,
       "cities": [],
+      "obs": [],
       "src": [
         "wifaq_sa",
         "hilalwatch_za"
@@ -6720,6 +7552,7 @@
       "lag": 45.73,
       "age": 16.94,
       "cities": [],
+      "obs": [],
       "src": [
         "wifaq_sa"
       ]

@@ -91,7 +91,10 @@ function main() {
       pretoria: perStation.pretoria,
       durban: perStation.durban,
       observer_cities: row.observer_cities || [],
+      observers: row.observers || [],
       sources: row.sources || [],
+      cross_source_conflict: Boolean(row.cross_source_conflict),
+      conflict_note: row.conflict_note || '',
     });
   }
 
