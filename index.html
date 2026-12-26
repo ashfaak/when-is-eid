@@ -121,6 +121,9 @@
               <span class="mono-pill" id="simple-sky-date-pill">—</span>
             </div>
             <div id="simple-sky-grid" class="simple-sky-grid"></div>
+            <button id="btn-open-3d-simple" class="btn-3d-launch" type="button">
+              🔭 3D Horizon View (Interactive Sky)
+            </button>
             <button id="btn-expand-expert" class="expand-expert-btn" type="button">
               Show Astronomy, Scatter Plot &amp; Station Details ▾
             </button>
@@ -141,7 +144,10 @@
           <section class="card expert-only">
             <div class="card-header">
               <h3>Local Sunset &amp; Crescent Metrics</h3>
-              <span class="mono-pill" id="yallop-pill">—</span>
+              <div class="card-header-actions">
+                <button id="btn-open-3d-expert" class="ghost-btn compact-btn btn-3d-inline" type="button" title="Open interactive 3D horizon simulation for this evening">🔭 3D View</button>
+                <span class="mono-pill" id="yallop-pill">—</span>
+              </div>
             </div>
             <div class="metrics-grid" id="metrics-grid"></div>
           </section>
@@ -306,6 +312,64 @@
           <button id="ack-close-btn" class="icon-btn" type="button">✕</button>
         </div>
         <div class="modal-body" id="acknowledgements-body"></div>
+      </div>
+    </div>
+
+    <!-- Simulated 3D Horizon View Modal (Lazy-loaded sky3d engine) -->
+    <div id="horizon3d-modal" class="modal hidden" role="dialog" aria-modal="true" aria-labelledby="h3d-title">
+      <div class="modal-backdrop" id="h3d-close-bg"></div>
+      <div class="modal-card horizon3d-modal-card">
+        <div class="modal-header h3d-header">
+          <div class="h3d-title-wrap">
+            <h2 id="h3d-title">3D Horizon Simulation</h2>
+            <span class="mono-pill" id="h3d-date-pill">—</span>
+          </div>
+          <div class="h3d-header-controls">
+            <select id="h3d-station-select" aria-label="Choose observation station"></select>
+            <button id="h3d-close-btn" class="icon-btn" type="button" aria-label="Close 3D view">✕</button>
+          </div>
+        </div>
+        <div class="h3d-stage">
+          <div id="h3d-viewport" class="h3d-viewport"></div>
+          <div id="h3d-labels" class="h3d-labels" aria-hidden="true"></div>
+          <div id="h3d-bino-overlay" class="h3d-bino-overlay hidden" aria-hidden="true">
+            <div class="h3d-reticle-ring"></div>
+            <div class="h3d-reticle-cross"></div>
+            <span class="h3d-reticle-tag">10× Binoculars · 6° FOV</span>
+          </div>
+          <div id="h3d-historic-badge" class="h3d-historic-badge hidden"></div>
+          <div id="h3d-loading" class="h3d-loading hidden">Loading 3D horizon engine…</div>
+          <div class="h3d-drag-hint">Drag to scan horizon · Scroll to zoom</div>
+        </div>
+        <div class="h3d-controls">
+          <div class="h3d-time-row">
+            <button id="h3d-play-btn" class="ghost-btn compact-btn" type="button" title="Play/Pause twilight animation">▶ Play</button>
+            <input id="h3d-time-slider" type="range" min="-5" max="90" step="1" value="20" aria-label="Minutes after sunset" />
+            <span id="h3d-time-readout" class="mono-pill">T+20m</span>
+          </div>
+          <div class="h3d-action-row">
+            <div class="h3d-btn-group">
+              <button id="h3d-jump-sunset" class="ghost-btn compact-btn" type="button">Sunset</button>
+              <button id="h3d-jump-best" class="ghost-btn compact-btn" type="button">Best Time</button>
+              <button id="h3d-snap-moon" class="ghost-btn compact-btn" type="button">◎ Snap to Moon</button>
+            </div>
+            <div class="segmented small-inline" role="group" aria-label="Optical mode">
+              <button id="h3d-opt-1x" class="seg-btn" type="button">1× Eye</button>
+              <button id="h3d-opt-5x" class="seg-btn active" type="button">5× Assist</button>
+              <button id="h3d-opt-10x" class="seg-btn" type="button">10× Binos</button>
+            </div>
+            <div class="h3d-env-group">
+              <label class="h3d-inline-label" for="h3d-haze-slider">Haze
+                <input id="h3d-haze-slider" type="range" min="0" max="1" step="0.05" value="0.35" />
+              </label>
+              <label class="check-row compact">
+                <input type="checkbox" id="h3d-grid-chk" checked />
+                <span>Az/Alt Grid</span>
+              </label>
+            </div>
+          </div>
+        </div>
+        <div class="h3d-telemetry" id="h3d-telemetry"></div>
       </div>
     </div>
 

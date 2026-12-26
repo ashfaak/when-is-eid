@@ -4,6 +4,7 @@ import jurisdictionsData from './data/jurisdictions_map.json';
 import citiesData from './data/cities.json';
 import saStations from './data/sa_stations.json';
 import saReports from './data/sa_reports.json';
+import saHorizonProfiles from './data/sa_horizon_profiles.json';
 import {
   addDaysIso,
   buildHijriYearMonths,
@@ -993,7 +994,20 @@ function renderHistoryInspector(obs) {
     </div>
     <p class="rule-note">${obsLine}<strong>Logged Cities:</strong> ${citiesStr} · <strong>Sources:</strong> ${sourcesText}</p>
     ${conflictHtml}
+    <button id="btn-open-3d-history" class="btn-3d-launch" type="button">
+      🔭 View Historic Sky in 3D (${obs.ev})
+    </button>
   `;
+  document.getElementById('btn-open-3d-history')?.addEventListener('click', () => {
+    const matched = saHorizonProfiles.profiles.find((p) => p.name === obs.best_st)
+      || saHorizonProfiles.profiles.find((p) => p.station_id === 'three_anchor_bay')
+      || saHorizonProfiles.profiles[0];
+    openHorizon3dModal({
+      dateIso: obs.ev,
+      site: matched,
+      historicalOutcome: { sighted: Boolean(obs.sighted), label: `${obs.hname} ${obs.hy} AH` },
+    });
+  });
 
   const pointMetrics = { valid: true, wArcmin: obs.w, arcvDeg: obs.arcv, q: obs.sa_best_q };
   renderEmpiricalScatter(dom.historyScatterContainer, sortedHistory, pointMetrics, { usedWindow: 0.05, analogs: [obs] });
@@ -1325,6 +1339,249 @@ document.addEventListener('mouseout', (e) => {
   }
 });
 document.addEventListener('scroll', hideTooltip, true);
+
+// ---------------------------------------------------------------------------
+// Simulated 3D Horizon View Modal (Lazy-loaded sky3d engine)
+// ---------------------------------------------------------------------------
+const h3dDom = {
+  modal: document.getElementById('horizon3d-modal'),
+  closeBtn: document.getElementById('h3d-close-btn'),
+  closeBg: document.getElementById('h3d-close-bg'),
+  title: document.getElementById('h3d-title'),
+  datePill: document.getElementById('h3d-date-pill'),
+  stationSelect: document.getElementById('h3d-station-select'),
+  viewport: document.getElementById('h3d-viewport'),
+  labels: document.getElementById('h3d-labels'),
+  binoOverlay: document.getElementById('h3d-bino-overlay'),
+  historicBadge: document.getElementById('h3d-historic-badge'),
+  loading: document.getElementById('h3d-loading'),
+  playBtn: document.getElementById('h3d-play-btn'),
+  timeSlider: document.getElementById('h3d-time-slider'),
+  timeReadout: document.getElementById('h3d-time-readout'),
+  jumpSunset: document.getElementById('h3d-jump-sunset'),
+  jumpBest: document.getElementById('h3d-jump-best'),
+  snapMoon: document.getElementById('h3d-snap-moon'),
+  opt1x: document.getElementById('h3d-opt-1x'),
+  opt5x: document.getElementById('h3d-opt-5x'),
+  opt10x: document.getElementById('h3d-opt-10x'),
+  hazeSlider: document.getElementById('h3d-haze-slider'),
+  gridChk: document.getElementById('h3d-grid-chk'),
+  telemetry: document.getElementById('h3d-telemetry'),
+  btnOpenSimple: document.getElementById('btn-open-3d-simple'),
+  btnOpenExpert: document.getElementById('btn-open-3d-expert'),
+};
+
+const h3dState = {
+  viewer: null,
+  dateIso: null,
+  activeSite: null,
+  localMetrics: null,
+  historicalOutcome: null,
+  bestOffsetMin: 20,
+  playing: false,
+  playTimer: null,
+  opticalMode: '5x',
+};
+
+function populateH3dStations(customLoc = null) {
+  h3dDom.stationSelect.innerHTML = '';
+  if (customLoc) {
+    const opt = document.createElement('option');
+    opt.value = '__custom__';
+    opt.textContent = `Current Map Point: ${customLoc.name}`;
+    h3dDom.stationSelect.appendChild(opt);
+  }
+  for (const prof of saHorizonProfiles.profiles) {
+    const opt = document.createElement('option');
+    opt.value = prof.station_id;
+    opt.textContent = `${prof.name} (${prof.elevation_m}m · ${prof.city})`;
+    h3dDom.stationSelect.appendChild(opt);
+  }
+}
+
+function stopH3dPlayback() {
+  h3dState.playing = false;
+  if (h3dState.playTimer) {
+    clearInterval(h3dState.playTimer);
+    h3dState.playTimer = null;
+  }
+  if (h3dDom.playBtn) h3dDom.playBtn.textContent = '▶ Play';
+}
+
+function updateH3dTelemetry(tel) {
+  if (!h3dDom.telemetry || !tel) return;
+  const m = h3dState.localMetrics;
+  const { stationProb } = m ? predictNakedEyeProb(m, empiricalData.model) : { stationProb: 0 };
+  const localClock = formatLocalTime({ date: tel.utcDate }, h3dState.activeSite);
+  const offsetMin = Math.round(Number(h3dDom.timeSlider.value) || 0);
+  h3dDom.timeReadout.textContent = `T${offsetMin >= 0 ? '+' : ''}${offsetMin}m · ${localClock.text}`;
+
+  const clearCls = tel.occluded ? 'is-warn' : tel.clearanceDeg > 2 ? 'is-good' : '';
+  const clearText = tel.occluded
+    ? `Blocked (${tel.clearanceDeg.toFixed(1)}°)`
+    : `+${tel.clearanceDeg.toFixed(1)}° clear`;
+
+  h3dDom.telemetry.innerHTML = `
+    <div class="h3d-tel-box"><div class="h3d-tel-label">Moon Alt / Az</div><div class="h3d-tel-val">${tel.moonAlt.toFixed(1)}° / ${tel.moonAz.toFixed(1)}°</div></div>
+    <div class="h3d-tel-box"><div class="h3d-tel-label">DEM Horizon / Clearance</div><div class="h3d-tel-val ${clearCls}">${tel.horizonElevAtMoon.toFixed(2)}° · ${clearText}</div></div>
+    <div class="h3d-tel-box"><div class="h3d-tel-label">W′ / ARCV / ARCL</div><div class="h3d-tel-val">${m?.valid ? `${m.wArcmin.toFixed(2)}' / ${m.arcvDeg.toFixed(1)}° / ${m.arclDeg.toFixed(1)}°` : '—'}</div></div>
+    <div class="h3d-tel-box"><div class="h3d-tel-label">Lag / Sun Alt</div><div class="h3d-tel-val">${m?.valid ? `${m.lagMin.toFixed(0)}m` : '—'} · ${tel.sunAlt.toFixed(1)}°</div></div>
+    <div class="h3d-tel-box"><div class="h3d-tel-label">Yallop q / Site Prob</div><div class="h3d-tel-val">${m?.valid ? `${m.q.toFixed(2)} · ${(stationProb * 100).toFixed(0)}%` : '—'}</div></div>
+  `;
+}
+
+function setH3dOpticalUi(mode) {
+  h3dState.opticalMode = mode;
+  h3dDom.opt1x.classList.toggle('active', mode === '1x');
+  h3dDom.opt5x.classList.toggle('active', mode === '5x');
+  h3dDom.opt10x.classList.toggle('active', mode === '10x');
+  h3dDom.binoOverlay.classList.toggle('hidden', mode !== '10x');
+  h3dState.viewer?.setOpticalMode(mode);
+}
+
+function applyH3dSite(siteObj) {
+  if (!siteObj || !h3dState.viewer) return;
+  h3dState.activeSite = siteObj;
+  const metrics = evaluateCrescent(h3dState.dateIso, siteObj.lat, siteObj.lon, siteObj.elevation_m || 0);
+  h3dState.localMetrics = metrics;
+
+  const lag = metrics.valid && metrics.lagMin > 0 ? metrics.lagMin : 45;
+  const maxMin = Math.max(45, Math.min(140, Math.round(lag + 12)));
+  const bestMin = Math.max(0, Math.min(maxMin, Math.round((4 / 9) * lag)));
+  h3dState.bestOffsetMin = bestMin;
+  h3dDom.timeSlider.min = '-5';
+  h3dDom.timeSlider.max = String(maxMin);
+  h3dDom.timeSlider.value = String(bestMin);
+
+  h3dDom.title.textContent = `3D Horizon · ${siteObj.name}`;
+  h3dDom.datePill.textContent = formatDisplayDate(h3dState.dateIso);
+
+  const profile = siteObj.horizon_elev_deg ? siteObj : null;
+  h3dState.viewer.setSceneContext({
+    dateIso: h3dState.dateIso,
+    lat: siteObj.lat,
+    lon: siteObj.lon,
+    elevation_m: siteObj.elevation_m || 0,
+    name: siteObj.name,
+    profile,
+    localMetrics: metrics,
+    historicalOutcome: h3dState.historicalOutcome,
+  });
+  h3dState.viewer.setTimeOffsetMin(bestMin);
+  h3dState.viewer.setOpticalMode(h3dState.opticalMode);
+}
+
+async function openHorizon3dModal({ dateIso, site, historicalOutcome = null }) {
+  stopH3dPlayback();
+  h3dState.dateIso = dateIso;
+  h3dState.historicalOutcome = historicalOutcome;
+
+  if (historicalOutcome) {
+    h3dDom.historicBadge.classList.remove('hidden', 'is-yes', 'is-no');
+    h3dDom.historicBadge.classList.add(historicalOutcome.sighted ? 'is-yes' : 'is-no');
+    h3dDom.historicBadge.textContent = historicalOutcome.sighted
+      ? `Historical SA Outcome: Sighted ✓ (${historicalOutcome.label})`
+      : `Historical SA Outcome: Not Sighted · 30d (${historicalOutcome.label})`;
+  } else {
+    h3dDom.historicBadge.classList.add('hidden');
+  }
+
+  const isKnownProfile = Boolean(site && site.station_id);
+  populateH3dStations(isKnownProfile ? null : site);
+  h3dDom.stationSelect.value = isKnownProfile ? site.station_id : '__custom__';
+
+  h3dDom.modal.classList.remove('hidden');
+  h3dDom.loading.classList.remove('hidden');
+
+  if (!h3dState.viewer) {
+    const { HorizonViewer } = await import('./sky3d/HorizonViewer.js');
+    h3dState.viewer = new HorizonViewer(h3dDom.viewport, {
+      labelsEl: h3dDom.labels,
+      onTelemetry: updateH3dTelemetry,
+    });
+  }
+  h3dDom.loading.classList.add('hidden');
+  requestAnimationFrame(() => {
+    h3dState.viewer?.resize();
+    applyH3dSite(site || saHorizonProfiles.profiles[0]);
+  });
+}
+
+function closeHorizon3dModal() {
+  stopH3dPlayback();
+  h3dDom.modal.classList.add('hidden');
+}
+
+function openForecast3d() {
+  const ev = getCurrentEvent();
+  const activeDate = state.eveningIdx === 0 ? ev.evening1 : ev.evening2;
+  const sel = state.selection;
+  const matched = saHorizonProfiles.profiles.find((p) => p.name === sel.name);
+  const targetSite = matched
+    || (sel.name?.startsWith('South Africa')
+      ? saHorizonProfiles.profiles.find((p) => p.station_id === 'three_anchor_bay')
+      : sel);
+  openHorizon3dModal({ dateIso: activeDate, site: targetSite });
+}
+
+h3dDom.btnOpenSimple?.addEventListener('click', openForecast3d);
+h3dDom.btnOpenExpert?.addEventListener('click', openForecast3d);
+h3dDom.closeBtn?.addEventListener('click', closeHorizon3dModal);
+h3dDom.closeBg?.addEventListener('click', closeHorizon3dModal);
+document.addEventListener('keydown', (e) => {
+  if (e.key === 'Escape' && !h3dDom.modal.classList.contains('hidden')) closeHorizon3dModal();
+});
+
+h3dDom.stationSelect?.addEventListener('change', (e) => {
+  const val = e.target.value;
+  if (val === '__custom__') {
+    applyH3dSite(state.selection);
+    return;
+  }
+  const prof = saHorizonProfiles.profiles.find((p) => p.station_id === val);
+  if (prof) applyH3dSite(prof);
+});
+
+h3dDom.timeSlider?.addEventListener('input', (e) => {
+  h3dState.viewer?.setTimeOffsetMin(Number(e.target.value));
+});
+
+h3dDom.playBtn?.addEventListener('click', () => {
+  if (h3dState.playing) {
+    stopH3dPlayback();
+    return;
+  }
+  h3dState.playing = true;
+  h3dDom.playBtn.textContent = '⏸ Pause';
+  h3dState.playTimer = setInterval(() => {
+    const cur = Number(h3dDom.timeSlider.value);
+    const max = Number(h3dDom.timeSlider.max);
+    const next = cur >= max ? Number(h3dDom.timeSlider.min) : cur + 1;
+    h3dDom.timeSlider.value = String(next);
+    h3dState.viewer?.setTimeOffsetMin(next);
+  }, 140);
+});
+
+h3dDom.jumpSunset?.addEventListener('click', () => {
+  stopH3dPlayback();
+  h3dDom.timeSlider.value = '0';
+  h3dState.viewer?.setTimeOffsetMin(0);
+  h3dState.viewer?.snapToSunset();
+});
+h3dDom.jumpBest?.addEventListener('click', () => {
+  stopH3dPlayback();
+  h3dDom.timeSlider.value = String(h3dState.bestOffsetMin);
+  h3dState.viewer?.setTimeOffsetMin(h3dState.bestOffsetMin);
+  h3dState.viewer?.snapToMoon();
+});
+h3dDom.snapMoon?.addEventListener('click', () => h3dState.viewer?.snapToMoon());
+
+h3dDom.opt1x?.addEventListener('click', () => setH3dOpticalUi('1x'));
+h3dDom.opt5x?.addEventListener('click', () => setH3dOpticalUi('5x'));
+h3dDom.opt10x?.addEventListener('click', () => setH3dOpticalUi('10x'));
+
+h3dDom.hazeSlider?.addEventListener('input', (e) => h3dState.viewer?.setHaze(Number(e.target.value)));
+h3dDom.gridChk?.addEventListener('change', (e) => h3dState.viewer?.setGridVisible(e.target.checked));
 
 // Initial boot
 applyUiModeLabels();
